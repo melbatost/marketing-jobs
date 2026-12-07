@@ -59,7 +59,7 @@
     <input class="search" id="q" type="search" placeholder="Search roles, companies or cities" aria-label="Search">
     <button class="chip" data-key="startupsOnly" aria-pressed="false">Startups only</button>
     <button class="chip" data-key="hideRemote" aria-pressed="true">Hide remote-only</button>
-    <button class="chip" data-key="hideUnderFloor" aria-pressed="true">Hide under $20/hr</button>
+    <button class="chip" data-key="hideUnderFloor" aria-pressed="false">Hide under $20/hr</button>
     <button class="chip" data-key="hideB2BFinance" aria-pressed="true">Hide B2B finance</button>
     <button class="chip" data-key="hideB2B" aria-pressed="false">Hide B2B</button>
     <button class="chip" data-key="hideGrad" aria-pressed="true">Hide MBA/PhD</button>
@@ -80,10 +80,10 @@
 </main>
 
 <script>
-const DEFAULTS = { startupsOnly: false, hideRemote: true, hideUnderFloor: true, hideB2BFinance: true, hideB2B: false, hideGrad: true, window: "all" };
+const DEFAULTS = { startupsOnly: false, hideRemote: true, hideUnderFloor: false, hideB2BFinance: true, hideB2B: false, hideGrad: true, window: "all" };
 let prefs = { ...DEFAULTS };
-try { prefs = { ...DEFAULTS, ...JSON.parse(localStorage.getItem("mj-prefs") || "{}") }; } catch (e) {}
-const save = () => { try { localStorage.setItem("mj-prefs", JSON.stringify(prefs)); } catch (e) {} };
+try { prefs = { ...DEFAULTS, ...JSON.parse(localStorage.getItem("mj-prefs-v2") || "{}") }; } catch (e) {}
+const save = () => { try { localStorage.setItem("mj-prefs-v2", JSON.stringify(prefs)); } catch (e) {} };
 
 let data = { jobs: [] };
 

@@ -37,4 +37,4 @@ Companies can also come from a Notion database. Add repository secrets named `NO
 
 ## Filters
 
-"Startups only" shows roles from companies tagged startup, plus every YC role. By default the page hides remote-only roles, roles paying under $20/hr, MBA and PhD roles, and B2B finance companies. Each filter can be switched off on the page.
+"Startups only" shows roles from companies tagged startup, plus every YC role. By default the page hides remote-only roles, MBA and PhD roles, and B2B finance companies. Roles under $20/hr show with a flag, and there's a filter to hide them. Each filter can be switched off on the page.

@@ -83,6 +83,9 @@ US_CODE_RE = re.compile(
     r"(?:^|[\s,(])(US|AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|"
     r"NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC|SF)(?=$|[\s,)\-])"
 )
+# Design roles (product, graphic, UX) aren't marketing roles, unless the title also says marketing.
+DESIGN_ONLY_RE = re.compile(r"\bdesign(er|ers)?\b", re.I)
+DESIGN_OK_RE = re.compile(r"marketing|communications|social|content|campaign", re.I)
 GRAD_RE = re.compile(r"\b(mba|phd|ph\.d|master'?s|graduate student)\b", re.I)
 SYMBOLS = {"USD": "$", "EUR": "€", "GBP": "£", "CAD": "CA$", "AUD": "A$", "SGD": "S$", "JPY": "¥", "INR": "₹"}
 HOURLY_RE = re.compile(
@@ -134,6 +137,8 @@ def is_marketing(title, departments):
     dept_says_marketing = any(MARKETING_DEPT_RE.search(d or "") for d in departments)
     if TECH_RE.search(title) and not re.search(r"marketing", title, re.I):
         return False
+    if DESIGN_ONLY_RE.search(title) and not DESIGN_OK_RE.search(title):
+        return False
     return title_says_marketing or dept_says_marketing
 
 
@@ -175,7 +180,7 @@ def season_of(*texts):
 
 def pay_from_range(lo, hi, interval, currency="USD"):
     """Return (min_hourly, max_hourly, label, currency) from a numeric range and an interval word."""
-    if lo is None and hi is None:
+    if not lo and not hi:
         return None
     lo = lo if lo is not None else hi
     hi = hi if hi is not None else lo
@@ -471,6 +476,8 @@ TRACKING_PARAM_RE = re.compile(r"^(utm_\w+|ref|source|gh_src)$", re.I)
 
 def list_is_marketing(title):
     if not INTERN_RE.search(title) or not LIST_MARKETING_RE.search(title):
+        return False
+    if DESIGN_ONLY_RE.search(title) and not DESIGN_OK_RE.search(title):
         return False
     return not LIST_EXCLUDE_RE.search(title) or bool(re.search(r"marketing", title, re.I))
 
