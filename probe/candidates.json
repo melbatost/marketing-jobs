@@ -1,0 +1,1168 @@
+{
+ "companies": [
+  {
+   "name": "OpenAI"
+  },
+  {
+   "name": "Runway",
+   "slugs": [
+    "runwayml"
+   ]
+  },
+  {
+   "name": "Captions"
+  },
+  {
+   "name": "Gamma"
+  },
+  {
+   "name": "beehiiv"
+  },
+  {
+   "name": "Character.AI",
+   "slugs": [
+    "character",
+    "characterai"
+   ]
+  },
+  {
+   "name": "Krea"
+  },
+  {
+   "name": "Framer"
+  },
+  {
+   "name": "The Browser Company",
+   "slugs": [
+    "thebrowsercompany"
+   ]
+  },
+  {
+   "name": "Raycast"
+  },
+  {
+   "name": "Superhuman"
+  },
+  {
+   "name": "Airtable"
+  },
+  {
+   "name": "Canva"
+  },
+  {
+   "name": "Liquid Death"
+  },
+  {
+   "name": "Athletic Brewing"
+  },
+  {
+   "name": "SKIMS"
+  },
+  {
+   "name": "Warby Parker"
+  },
+  {
+   "name": "Allbirds"
+  },
+  {
+   "name": "Away"
+  },
+  {
+   "name": "Hims & Hers",
+   "slugs": [
+    "himshers"
+   ]
+  },
+  {
+   "name": "Ro"
+  },
+  {
+   "name": "Noom"
+  },
+  {
+   "name": "Headspace"
+  },
+  {
+   "name": "WHOOP"
+  },
+  {
+   "name": "Oura"
+  },
+  {
+   "name": "Nextdoor"
+  },
+  {
+   "name": "Bumble"
+  },
+  {
+   "name": "Hinge"
+  },
+  {
+   "name": "Tinder"
+  },
+  {
+   "name": "SoundCloud"
+  },
+  {
+   "name": "Genius"
+  },
+  {
+   "name": "Vox Media"
+  },
+  {
+   "name": "BuzzFeed"
+  },
+  {
+   "name": "The Atlantic"
+  },
+  {
+   "name": "A24"
+  },
+  {
+   "name": "Overtime"
+  },
+  {
+   "name": "Cameo"
+  },
+  {
+   "name": "Beacons"
+  },
+  {
+   "name": "Linktree"
+  },
+  {
+   "name": "Opus Clip"
+  },
+  {
+   "name": "Mistral AI",
+   "slugs": [
+    "mistral"
+   ]
+  },
+  {
+   "name": "Vercel"
+  },
+  {
+   "name": "Supabase"
+  },
+  {
+   "name": "Retool"
+  },
+  {
+   "name": "Clay",
+   "slugs": [
+    "claylabs"
+   ]
+  },
+  {
+   "name": "Speak"
+  },
+  {
+   "name": "Quizlet"
+  },
+  {
+   "name": "Brilliant"
+  },
+  {
+   "name": "Whatnot"
+  },
+  {
+   "name": "StockX"
+  },
+  {
+   "name": "GOAT",
+   "slugs": [
+    "goatgroup"
+   ]
+  },
+  {
+   "name": "Fanatics"
+  },
+  {
+   "name": "Rare Beauty"
+  },
+  {
+   "name": "Rhode"
+  },
+  {
+   "name": "Summer Fridays"
+  },
+  {
+   "name": "Our Place"
+  },
+  {
+   "name": "Graza"
+  },
+  {
+   "name": "Poppi"
+  },
+  {
+   "name": "Magic Spoon"
+  },
+  {
+   "name": "Mejuri"
+  },
+  {
+   "name": "SSENSE"
+  },
+  {
+   "name": "Gymshark"
+  },
+  {
+   "name": "Alo Yoga",
+   "slugs": [
+    "alo"
+   ]
+  },
+  {
+   "name": "Vuori"
+  },
+  {
+   "name": "Parachute"
+  },
+  {
+   "name": "Brooklinen"
+  },
+  {
+   "name": "Cometeer"
+  },
+  {
+   "name": "Blue Bottle"
+  },
+  {
+   "name": "Sweetgreen"
+  },
+  {
+   "name": "CAVA"
+  },
+  {
+   "name": "Hipcamp"
+  },
+  {
+   "name": "Turo"
+  },
+  {
+   "name": "Lime"
+  },
+  {
+   "name": "Flighty"
+  },
+  {
+   "name": "Hopper"
+  },
+  {
+   "name": "Eventbrite"
+  },
+  {
+   "name": "DICE"
+  },
+  {
+   "name": "SeatGeek"
+  },
+  {
+   "name": "StubHub"
+  },
+  {
+   "name": "Vivid Seats"
+  },
+  {
+   "name": "Fever"
+  },
+  {
+   "name": "Bandsintown"
+  },
+  {
+   "name": "Splice"
+  },
+  {
+   "name": "DistroKid"
+  },
+  {
+   "name": "UnitedMasters"
+  },
+  {
+   "name": "Audiomack"
+  },
+  {
+   "name": "iHeartMedia"
+  },
+  {
+   "name": "Letterboxd"
+  },
+  {
+   "name": "Fable"
+  },
+  {
+   "name": "Wattpad"
+  },
+  {
+   "name": "WEBTOON"
+  },
+  {
+   "name": "Crunchyroll"
+  },
+  {
+   "name": "Niantic"
+  },
+  {
+   "name": "Unity"
+  },
+  {
+   "name": "Kabam"
+  },
+  {
+   "name": "Jam City"
+  },
+  {
+   "name": "Moon Active"
+  },
+  {
+   "name": "Playtika"
+  },
+  {
+   "name": "Voodoo"
+  },
+  {
+   "name": "Mythical Games"
+  },
+  {
+   "name": "HoYoverse"
+  },
+  {
+   "name": "Bungie"
+  },
+  {
+   "name": "Valve"
+  },
+  {
+   "name": "Wizards of the Coast"
+  },
+  {
+   "name": "Mojang"
+  },
+  {
+   "name": "Netflix"
+  },
+  {
+   "name": "Snap"
+  },
+  {
+   "name": "Discord"
+  },
+  {
+   "name": "Tumblr"
+  },
+  {
+   "name": "Medium"
+  },
+  {
+   "name": "VSCO"
+  },
+  {
+   "name": "Picsart"
+  },
+  {
+   "name": "Lightricks"
+  },
+  {
+   "name": "Locket"
+  },
+  {
+   "name": "Lapse"
+  },
+  {
+   "name": "Retro"
+  },
+  {
+   "name": "Fizz"
+  },
+  {
+   "name": "Sidechat"
+  },
+  {
+   "name": "Saturn"
+  },
+  {
+   "name": "Timeleft"
+  },
+  {
+   "name": "Luma"
+  },
+  {
+   "name": "Posh"
+  },
+  {
+   "name": "HeyGen"
+  },
+  {
+   "name": "Synthesia"
+  },
+  {
+   "name": "Ideogram"
+  },
+  {
+   "name": "Leonardo AI"
+  },
+  {
+   "name": "Tome"
+  },
+  {
+   "name": "Pitch"
+  },
+  {
+   "name": "Anysphere"
+  },
+  {
+   "name": "Cursor"
+  },
+  {
+   "name": "Codeium"
+  },
+  {
+   "name": "Windsurf"
+  },
+  {
+   "name": "StackBlitz"
+  },
+  {
+   "name": "Bolt"
+  },
+  {
+   "name": "Rabbit"
+  },
+  {
+   "name": "Limitless"
+  },
+  {
+   "name": "Plaud"
+  },
+  {
+   "name": "Sesame"
+  },
+  {
+   "name": "Hume AI"
+  },
+  {
+   "name": "Cartesia"
+  },
+  {
+   "name": "Mem"
+  },
+  {
+   "name": "Reflect"
+  },
+  {
+   "name": "Shortwave"
+  },
+  {
+   "name": "Opal"
+  },
+  {
+   "name": "Flo Health"
+  },
+  {
+   "name": "Clue"
+  },
+  {
+   "name": "Ladder"
+  },
+  {
+   "name": "Tonal"
+  },
+  {
+   "name": "Hevy"
+  },
+  {
+   "name": "AllTrails"
+  },
+  {
+   "name": "Strava"
+  },
+  {
+   "name": "Balance"
+  },
+  {
+   "name": "Finch"
+  },
+  {
+   "name": "Rosebud"
+  },
+  {
+   "name": "Lemon8"
+  },
+  {
+   "name": "Pinterest"
+  },
+  {
+   "name": "Reddit"
+  },
+  {
+   "name": "Patreon"
+  },
+  {
+   "name": "Substack"
+  },
+  {
+   "name": "Kickstarter"
+  },
+  {
+   "name": "Squarespace"
+  },
+  {
+   "name": "Wix"
+  },
+  {
+   "name": "Webflow"
+  },
+  {
+   "name": "Shopify"
+  },
+  {
+   "name": "Etsy"
+  },
+  {
+   "name": "Depop"
+  },
+  {
+   "name": "Poshmark"
+  },
+  {
+   "name": "ThredUp"
+  },
+  {
+   "name": "The RealReal"
+  },
+  {
+   "name": "Vinted"
+  },
+  {
+   "name": "Grailed"
+  },
+  {
+   "name": "Rent the Runway"
+  },
+  {
+   "name": "Stitch Fix"
+  },
+  {
+   "name": "Glossier"
+  },
+  {
+   "name": "Fenty Beauty"
+  },
+  {
+   "name": "Kylie Cosmetics"
+  },
+  {
+   "name": "e.l.f."
+  },
+  {
+   "name": "Ulta"
+  },
+  {
+   "name": "Sephora"
+  },
+  {
+   "name": "Olaplex"
+  },
+  {
+   "name": "Ouai"
+  },
+  {
+   "name": "Glow Recipe"
+  },
+  {
+   "name": "Tatcha"
+  },
+  {
+   "name": "Drunk Elephant"
+  },
+  {
+   "name": "Supergoop"
+  },
+  {
+   "name": "Topicals"
+  },
+  {
+   "name": "Starface"
+  },
+  {
+   "name": "Hero Cosmetics"
+  },
+  {
+   "name": "Bubble Skincare"
+  },
+  {
+   "name": "Native"
+  },
+  {
+   "name": "Dr. Squatch"
+  },
+  {
+   "name": "Harry's"
+  },
+  {
+   "name": "Billie"
+  },
+  {
+   "name": "Function of Beauty"
+  },
+  {
+   "name": "Prose"
+  },
+  {
+   "name": "Curology"
+  },
+  {
+   "name": "Hello Bello"
+  },
+  {
+   "name": "Momofuku"
+  },
+  {
+   "name": "Fly By Jing"
+  },
+  {
+   "name": "Omsom"
+  },
+  {
+   "name": "Siete"
+  },
+  {
+   "name": "Chobani"
+  },
+  {
+   "name": "Oatly"
+  },
+  {
+   "name": "Celsius"
+  },
+  {
+   "name": "Prime"
+  },
+  {
+   "name": "Liquid IV"
+  },
+  {
+   "name": "Olipop"
+  },
+  {
+   "name": "Spindrift"
+  },
+  {
+   "name": "Health-Ade"
+  },
+  {
+   "name": "Huel"
+  },
+  {
+   "name": "Athletic Greens"
+  },
+  {
+   "name": "AG1"
+  },
+  {
+   "name": "Seed"
+  },
+  {
+   "name": "Ritual"
+  },
+  {
+   "name": "Hydrow"
+  },
+  {
+   "name": "Peloton"
+  },
+  {
+   "name": "Equinox"
+  },
+  {
+   "name": "ClassPass"
+  },
+  {
+   "name": "Mindbody"
+  },
+  {
+   "name": "Barry's"
+  },
+  {
+   "name": "SoulCycle"
+  },
+  {
+   "name": "Spotify"
+  },
+  {
+   "name": "Duolingo"
+  },
+  {
+   "name": "Calm"
+  },
+  {
+   "name": "Figma"
+  },
+  {
+   "name": "Notion"
+  },
+  {
+   "name": "Linear"
+  },
+  {
+   "name": "Granola"
+  },
+  {
+   "name": "Perplexity"
+  },
+  {
+   "name": "Anthropic"
+  },
+  {
+   "name": "ElevenLabs"
+  },
+  {
+   "name": "Suno"
+  },
+  {
+   "name": "Pika"
+  },
+  {
+   "name": "Lovable"
+  },
+  {
+   "name": "Replit"
+  },
+  {
+   "name": "Cluely"
+  },
+  {
+   "name": "Partiful"
+  },
+  {
+   "name": "BeReal"
+  },
+  {
+   "name": "Endeavor"
+  },
+  {
+   "name": "WME"
+  },
+  {
+   "name": "IMG"
+  },
+  {
+   "name": "UFC"
+  },
+  {
+   "name": "TKO"
+  },
+  {
+   "name": "WWE"
+  },
+  {
+   "name": "UTA"
+  },
+  {
+   "name": "CAA"
+  },
+  {
+   "name": "Wieden+Kennedy",
+   "slugs": [
+    "wiedenkennedy"
+   ]
+  },
+  {
+   "name": "Droga5"
+  },
+  {
+   "name": "Mischief"
+  },
+  {
+   "name": "Ogilvy"
+  },
+  {
+   "name": "72andSunny"
+  },
+  {
+   "name": "R/GA",
+   "slugs": [
+    "rga"
+   ]
+  },
+  {
+   "name": "Collins"
+  },
+  {
+   "name": "Pentagram"
+  },
+  {
+   "name": "Gretel"
+  },
+  {
+   "name": "Red Antler"
+  },
+  {
+   "name": "Mother"
+  },
+  {
+   "name": "Barstool Sports"
+  },
+  {
+   "name": "Complex"
+  },
+  {
+   "name": "Hypebeast"
+  },
+  {
+   "name": "Highsnobiety"
+  },
+  {
+   "name": "VICE"
+  },
+  {
+   "name": "Axios"
+  },
+  {
+   "name": "The Information"
+  },
+  {
+   "name": "Semafor"
+  },
+  {
+   "name": "Puck"
+  },
+  {
+   "name": "Morning Brew"
+  },
+  {
+   "name": "theSkimm"
+  },
+  {
+   "name": "The Ringer"
+  },
+  {
+   "name": "Dotdash Meredith"
+  },
+  {
+   "name": "Bustle Digital Group",
+   "slugs": [
+    "bdg"
+   ]
+  },
+  {
+   "name": "Group Nine"
+  },
+  {
+   "name": "Refinery29"
+  },
+  {
+   "name": "Cond\u00e9 Nast",
+   "slugs": [
+    "condenast"
+   ]
+  },
+  {
+   "name": "Hearst"
+  },
+  {
+   "name": "Vogue"
+  },
+  {
+   "name": "Teen Vogue"
+  },
+  {
+   "name": "NBCUniversal"
+  },
+  {
+   "name": "Paramount"
+  },
+  {
+   "name": "Warner Bros. Discovery"
+  },
+  {
+   "name": "Warner Music Group"
+  },
+  {
+   "name": "Universal Music Group"
+  },
+  {
+   "name": "Sony Music"
+  },
+  {
+   "name": "Live Nation"
+  },
+  {
+   "name": "AEG"
+  },
+  {
+   "name": "Roku"
+  },
+  {
+   "name": "Sonos"
+  },
+  {
+   "name": "Nothing"
+  },
+  {
+   "name": "Teenage Engineering"
+  },
+  {
+   "name": "Ramp"
+  },
+  {
+   "name": "Mercury"
+  },
+  {
+   "name": "Plaid"
+  },
+  {
+   "name": "Robinhood"
+  },
+  {
+   "name": "Cash App"
+  },
+  {
+   "name": "Venmo"
+  },
+  {
+   "name": "Klarna"
+  },
+  {
+   "name": "Affirm"
+  },
+  {
+   "name": "Chime"
+  },
+  {
+   "name": "Brex"
+  },
+  {
+   "name": "OnePay"
+  },
+  {
+   "name": "Perchwell"
+  },
+  {
+   "name": "Duetti"
+  },
+  {
+   "name": "Kalshi"
+  },
+  {
+   "name": "Polymarket"
+  },
+  {
+   "name": "Whop"
+  },
+  {
+   "name": "Fourthwall"
+  },
+  {
+   "name": "Spring"
+  },
+  {
+   "name": "Shopmy"
+  },
+  {
+   "name": "LTK"
+  },
+  {
+   "name": "Agentio"
+  },
+  {
+   "name": "Superfiliate"
+  },
+  {
+   "name": "Grin"
+  },
+  {
+   "name": "Aspire"
+  },
+  {
+   "name": "CreatorIQ"
+  },
+  {
+   "name": "Later"
+  },
+  {
+   "name": "Hootsuite"
+  },
+  {
+   "name": "Sprout Social"
+  },
+  {
+   "name": "Buffer"
+  },
+  {
+   "name": "Planoly"
+  },
+  {
+   "name": "Kajabi"
+  },
+  {
+   "name": "Teachable"
+  },
+  {
+   "name": "Circle"
+  },
+  {
+   "name": "Skool"
+  },
+  {
+   "name": "Maven"
+  },
+  {
+   "name": "Gumroad"
+  },
+  {
+   "name": "Stan"
+  },
+  {
+   "name": "Koji"
+  },
+  {
+   "name": "Passes"
+  },
+  {
+   "name": "Fanfix"
+  },
+  {
+   "name": "Twitch"
+  },
+  {
+   "name": "YouTube"
+  },
+  {
+   "name": "Kick"
+  },
+  {
+   "name": "Rumble"
+  },
+  {
+   "name": "Triller"
+  },
+  {
+   "name": "Clubhouse"
+  },
+  {
+   "name": "Airchat"
+  },
+  {
+   "name": "Bluesky"
+  },
+  {
+   "name": "Threads"
+  },
+  {
+   "name": "Mastodon"
+  },
+  {
+   "name": "Farcaster"
+  },
+  {
+   "name": "Lens"
+  },
+  {
+   "name": "Zora"
+  },
+  {
+   "name": "OpenSea"
+  },
+  {
+   "name": "Coinbase"
+  },
+  {
+   "name": "Phantom"
+  },
+  {
+   "name": "MoonPay"
+  },
+  {
+   "name": "Rainbow"
+  }
+ ],
+ "urls": [
+  {
+   "url": "https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29365?s=gh-internships-2027"
+  },
+  {
+   "url": "https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94507?s=gh-internships-2027"
+  },
+  {
+   "url": "https://zapply.jobs/l/d/greenhouse-podium81-8396524"
+  },
+  {
+   "url": "https://careers.endeavor.org/jobs"
+  },
+  {
+   "url": "https://careers.endeavor.org/jobs.rss"
+  },
+  {
+   "url": "https://careers.endeavor.org/jobs.json"
+  },
+  {
+   "url": "https://www.endeavorco.com/careers"
+  },
+  {
+   "url": "https://heyclicky.com/careers"
+  },
+  {
+   "url": "https://wmg.wd1.myworkdayjobs.com/wday/cxs/wmg/WMGUS/jobs",
+   "method": "POST",
+   "body": {
+    "appliedFacets": {},
+    "limit": 5,
+    "offset": 0,
+    "searchText": "marketing intern"
+   }
+  },
+  {
+   "url": "https://fox.wd1.myworkdayjobs.com/wday/cxs/fox/domestic/jobs",
+   "method": "POST",
+   "body": {
+    "appliedFacets": {},
+    "limit": 5,
+    "offset": 0,
+    "searchText": "marketing intern"
+   }
+  },
+  {
+   "url": "https://amcn.wd5.myworkdayjobs.com/wday/cxs/amcn/amcnetworks/jobs",
+   "method": "POST",
+   "body": {
+    "appliedFacets": {},
+    "limit": 5,
+    "offset": 0,
+    "searchText": "marketing intern"
+   }
+  },
+  {
+   "url": "https://livenation.wd1.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs",
+   "method": "POST",
+   "body": {
+    "appliedFacets": {},
+    "limit": 5,
+    "offset": 0,
+    "searchText": "marketing intern"
+   }
+  },
+  {
+   "url": "https://livenation.wd5.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs",
+   "method": "POST",
+   "body": {
+    "appliedFacets": {},
+    "limit": 5,
+    "offset": 0,
+    "searchText": "marketing intern"
+   }
+  },
+  {
+   "url": "https://tapestry.wd108.myworkdayjobs.com/wday/cxs/tapestry/tapestry_careers/jobs",
+   "method": "POST",
+   "body": {
+    "appliedFacets": {},
+    "limit": 5,
+    "offset": 0,
+    "searchText": "marketing intern"
+   }
+  }
+ ]
+}
