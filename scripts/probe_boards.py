@@ -111,7 +111,11 @@ def probe_url(u):
     req = Request(url, data=data, headers=headers, method=method)
     try:
         with NO_REDIRECT.open(req, timeout=30) as r:
-            text = r.read(400000).decode("utf-8", "replace")
+            raw = r.read(5000000)
+            text = raw.decode("utf-8", "replace")
+            if u.get("save"):
+                (ROOT / "probe" / "raw").mkdir(exist_ok=True)
+                (ROOT / "probe" / "raw" / u["save"]).write_bytes(raw)
             return {"url": url, "status": r.status, "type": r.headers.get("Content-Type"), "head": text[:1500], "links": sorted(set(re.findall(r"https?://[a-z0-9.-]+(?:/[A-Za-z0-9_./-]{0,40})?", text)))[:300], "mentions": [text[max(0, m.start()-200):m.start()+200] for m in re.finditer(r"(?i)intern|collection_?id|getro|data-page", text)][:15]}
     except HTTPError as e:
         return {"url": url, "status": e.code, "location": e.headers.get("Location"),
