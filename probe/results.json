@@ -1,447 +1,167 @@
 {
- "companies": [
-  {
-   "name": "Warby Parker",
-   "found": []
-  },
-  {
-   "name": "Whatnot",
-   "found": [
-    {
-     "board": "workable",
-     "slug": "whatnot",
-     "open_roles": 0,
-     "marketing_interns": []
-    }
-   ]
-  },
-  {
-   "name": "Rhode",
-   "found": []
-  },
-  {
-   "name": "Summer Fridays",
-   "found": []
-  },
-  {
-   "name": "Rare Beauty",
-   "found": []
-  },
-  {
-   "name": "Captions",
-   "found": []
-  },
-  {
-   "name": "Framer",
-   "found": []
-  },
-  {
-   "name": "The Browser Company",
-   "found": []
-  },
-  {
-   "name": "Superhuman",
-   "found": []
-  },
-  {
-   "name": "Tinder",
-   "found": [
-    {
-     "board": "lever",
-     "slug": "matchgroup",
-     "open_roles": 74,
-     "marketing_interns": [
-      "Product Marketing Intern",
-      "Social Marketing Intern"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Quizlet",
-   "found": []
-  },
-  {
-   "name": "Eventbrite",
-   "found": [
-    {
-     "board": "workable",
-     "slug": "eventbrite",
-     "open_roles": 0,
-     "marketing_interns": []
-    }
-   ]
-  },
-  {
-   "name": "StubHub",
-   "found": []
-  },
-  {
-   "name": "Vivid Seats",
-   "found": []
-  },
-  {
-   "name": "Fever",
-   "found": [
-    {
-     "board": "greenhouse",
-     "slug": "feverup",
-     "open_roles": 591,
-     "marketing_interns": [
-      "Content Creator Intern - São Paulo Secreto"
-     ]
-    },
-    {
-     "board": "workable",
-     "slug": "fever",
-     "open_roles": 0,
-     "marketing_interns": []
-    }
-   ]
-  },
-  {
-   "name": "Letterboxd",
-   "found": []
-  },
-  {
-   "name": "Unity",
-   "found": []
-  },
-  {
-   "name": "Snap",
-   "found": [
-    {
-     "board": "workable",
-     "slug": "snapchat",
-     "open_roles": 0,
-     "marketing_interns": []
-    }
-   ]
-  },
-  {
-   "name": "Tumblr",
-   "found": []
-  },
-  {
-   "name": "VSCO",
-   "found": [
-    {
-     "board": "workable",
-     "slug": "vsco",
-     "open_roles": 0,
-     "marketing_interns": []
-    }
-   ]
-  },
-  {
-   "name": "Luma",
-   "found": []
-  },
-  {
-   "name": "Locket",
-   "found": []
-  },
-  {
-   "name": "Lapse",
-   "found": []
-  },
-  {
-   "name": "Shopify",
-   "found": []
-  },
-  {
-   "name": "Depop",
-   "found": []
-  },
-  {
-   "name": "ThredUp",
-   "found": []
-  },
-  {
-   "name": "The RealReal",
-   "found": []
-  },
-  {
-   "name": "Red Bull",
-   "found": [
-    {
-     "board": "smartrecruiters",
-     "slug": "redbull",
-     "open_roles": 1209,
-     "marketing_interns": []
-    },
-    {
-     "board": "smartrecruiters",
-     "slug": "RedBull",
-     "open_roles": 1209,
-     "marketing_interns": []
-    }
-   ]
-  },
-  {
-   "name": "Live Nation",
-   "found": [
-    {
-     "board": "smartrecruiters",
-     "slug": "LiveNationEntertainment",
-     "open_roles": 6,
-     "marketing_interns": []
-    }
-   ]
-  },
-  {
-   "name": "WME",
-   "found": []
-  },
-  {
-   "name": "Condé Nast",
-   "found": []
-  },
-  {
-   "name": "NBCUniversal",
-   "found": []
-  },
-  {
-   "name": "Paramount",
-   "found": []
-  },
-  {
-   "name": "Netflix",
-   "found": []
-  },
-  {
-   "name": "Sonos",
-   "found": []
-  },
-  {
-   "name": "Klarna",
-   "found": []
-  },
-  {
-   "name": "Mischief",
-   "found": []
-  },
-  {
-   "name": "Droga5",
-   "found": []
-  },
-  {
-   "name": "72andSunny",
-   "found": []
-  },
-  {
-   "name": "Wieden+Kennedy",
-   "found": [
-    {
-     "board": "greenhouse",
-     "slug": "wk",
-     "open_roles": 15,
-     "marketing_interns": []
-    }
-   ]
-  },
-  {
-   "name": "Highsnobiety",
-   "found": []
-  },
-  {
-   "name": "Complex",
-   "found": []
-  },
-  {
-   "name": "theSkimm",
-   "found": []
-  },
-  {
-   "name": "Dotdash Meredith",
-   "found": []
-  },
-  {
-   "name": "Kajabi",
-   "found": []
-  },
-  {
-   "name": "Teachable",
-   "found": []
-  },
-  {
-   "name": "Gumroad",
-   "found": []
-  },
-  {
-   "name": "Stan",
-   "found": []
-  },
-  {
-   "name": "Fourthwall",
-   "found": []
-  },
-  {
-   "name": "LTK",
-   "found": []
-  },
-  {
-   "name": "Curology",
-   "found": []
-  },
-  {
-   "name": "Glow Recipe",
-   "found": []
-  },
-  {
-   "name": "Topicals",
-   "found": []
-  },
-  {
-   "name": "Starface",
-   "found": []
-  },
-  {
-   "name": "Function of Beauty",
-   "found": []
-  },
-  {
-   "name": "Momofuku",
-   "found": []
-  },
-  {
-   "name": "Fly By Jing",
-   "found": []
-  },
-  {
-   "name": "Chobani",
-   "found": []
-  },
-  {
-   "name": "Oatly",
-   "found": []
-  },
-  {
-   "name": "Spindrift",
-   "found": []
-  },
-  {
-   "name": "Huel",
-   "found": []
-  },
-  {
-   "name": "Athletic Brewing",
-   "found": []
-  },
-  {
-   "name": "Poppi",
-   "found": []
-  },
-  {
-   "name": "Graza",
-   "found": []
-  },
-  {
-   "name": "SoundCloud",
-   "found": [
-    {
-     "board": "greenhouse",
-     "slug": "soundcloud71",
-     "open_roles": 13,
-     "marketing_interns": []
-    }
-   ]
-  },
-  {
-   "name": "UnitedMasters",
-   "found": []
-  },
-  {
-   "name": "Audiomack",
-   "found": []
-  },
-  {
-   "name": "Hipcamp",
-   "found": []
-  },
-  {
-   "name": "Turo",
-   "found": []
-  },
-  {
-   "name": "Lime",
-   "found": []
-  },
-  {
-   "name": "DICE",
-   "found": []
-  },
-  {
-   "name": "Linktree",
-   "found": []
-  },
-  {
-   "name": "Retool",
-   "found": []
-  },
-  {
-   "name": "Mistral AI",
-   "found": []
-  },
-  {
-   "name": "Noom",
-   "found": []
-  },
-  {
-   "name": "Etsy",
-   "found": []
-  },
-  {
-   "name": "Wix",
-   "found": []
-  },
-  {
-   "name": "Kick",
-   "found": []
-  },
-  {
-   "name": "Pinterest",
-   "found": [
-    {
-     "board": "greenhouse",
-     "slug": "pinterest",
-     "open_roles": 145,
-     "marketing_interns": [
-      "Content Enablement Intern 2027 (USA)"
-     ]
-    }
-   ]
-  }
- ],
+ "companies": [],
  "urls": [
   {
-   "url": "https://www.heyclicky.com/careers",
+   "url": "https://jobs.a16z.com/jobs?internships=true",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "head": "<!DOCTYPE html><html data-dpl-id=\"dpl_9anAXvk6Ud4NNmq3iELekJzatcjm\" lang=\"en\" class=\"_0bjUvq_variable Gb1_vG_variable PQFJYW_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/immutable/media/797e433ab948586e-s.p.1v5bejj26fx9h.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/immutable/media/7ebf22b5a21034f8-s.p.3strvg7o-g5v2.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/immutable/media/83afe278b6a6bb3c-s.p.45535valc9rzk.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" as=\"image\" href=\"/assets/nav-wifi.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/status-check.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/nav-headphones.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/status-nowplaying.avif\"/><link rel=\"preload\" as=\"image\" href=\"/assets/nav-play.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/nav-bluetooth.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/status-headphones.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/nav-control-center.png\"/><link rel=\"preload\" as=\"image\" href=\"/assets/win-close.png\"/><link rel=\"preload\" as=\"image\" href=\"/assets/win-min.png\"/><link rel=\"stylesheet\" href=\"/_next/static/immutable/chunks/15yj80rs5sjw4.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/immutable/chunks/0iqvvfv77bnsr.css\" data-precedence",
+   "head": "<!DOCTYPE html><html lang=\"en\" class=\"r6tyWW_variable VtuiGq_variable wKSwCG_variable h-full\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/19qry4l0l17kz.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/16oq_fsxfn4an.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/2ozhws9x2h64l.js\"/><script src=\"/_next/static/chunks/0um-21bnb9t1x.js\" async=\"\"></script><script src=\"/_next/static/chunks/2c5rf88hd1n-t.js\" async=\"\"></script><script src=\"/_next/static/chunks/1oyw-fai6ag8u.js\" async=\"\"></script><script src=\"/_next/static/chunks/23tg20ejun1gf.js\" async=\"\"></script><script src=\"/_next/static/chunks/turbopack-077hmtqrhcoji.js\" async=\"\"></script><script src=\"/_next/static/chunks/0e5yeqgdcp1xc.js\" async=\"\"></script><script src=\"/_next/static/chunks/2o5q66jiqv1pk.js\" async=\"\"></script><script src=\"/_next/static/chunks/3-z_s_drq5nf6.js\" async=\"\"></script><script src=\"/_next/static/chunks/3g1gv3vsmy_v0.js\" async=\"\"></script><script src=\"/_next/static/chunks/3_-vw7qu9t1v6.js\" async=\"\"></script><link rel=\"preload\" href=\"https://www.googletagmanager.com/gtag/js?id=G-TDNC6XM13M\" as=\"script\"/><title>Jobs at Andreessen Horowitz Companies | Andreessen Horowitz</title><meta name=\"description\" content=\"Open roles across the a16z portfolio. Find your next role at one of the world&#x27;s most ambitious companies",
    "links": [
     "http://www.w3.org/2000/svg",
-    "https://github.com/farzaa/clicky-releases/releases/latest/d",
-    "https://instagram.com/_heyclicky",
-    "https://px.ads.linkedin.com/collect/",
-    "https://www.facebook.com/tr",
+    "https://a16z.com/",
+    "https://a16z.com/disclosures/",
+    "https://a16z.com/portfolio/",
+    "https://a16z.com/team/",
+    "https://a16z.substack.com",
+    "https://ats.rippling.com/opendoor/jobs/3cddc6d3-1839-402c-b51b-31",
+    "https://ats.rippling.com/opendoor/jobs/8b86ca16-79b0-45ae-b4dc-2a",
+    "https://ats.rippling.com/opendoor/jobs/cfbda6de-d254-4be0-826f-84",
+    "https://boards.greenhouse.io/andurilindustries/jobs/5317396007",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000000WizAM-202",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000000gl1Yx-202",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000001KnkuK-202",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000001WHX82-202",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_0018000000fwsmE-202",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_0018000001F8PxoAAF-",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/05/logo_00180000019ASMzAAO-",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/12/logo_0018b00002JcsL2AAJ-",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/05/logo_001Up00000M2aAoIAJ-",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/08/logo_001Up00000IcRJQIA3-",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/08/logo_001Up00000Qvh4VIAR-",
+    "https://dzh2zima160vx.cloudfront.net/logo/65b3042c4ff1f4730869167839c305a4_28",
+    "https://job-boards.greenhouse.io/boxinc/jobs/8157981",
+    "https://job-boards.greenhouse.io/tanium/jobs/8439566",
+    "https://job-boards.greenhouse.io/tanium/jobs/8439702",
+    "https://jobs.a16z.com",
+    "https://jobs.a16z.com/",
+    "https://jobs.a16z.com/andreessen-horowitz-jobs-og.png",
+    "https://jobs.a16z.com/jobs",
+    "https://jobs.ashbyhq.com/exa/913d2b71-39d5-4d3a-ab8d-ffffa34cd069",
+    "https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-304368520",
+    "https://jobs.ashbyhq.com/harvey/50a8df2a-c50e-4326-ae90-0c9f8ee0c",
+    "https://jobs.ashbyhq.com/harvey/694441dc-7637-43bb-81de-c3ac69fd8",
+    "https://jobs.ashbyhq.com/harvey/90421e4b-77d2-40a4-bb7f-80d2a0a9b",
+    "https://jobs.ashbyhq.com/harvey/963c030b-8f61-4fd9-bb4c-f3f45a4ed",
+    "https://jobs.ashbyhq.com/harvey/ba1dd03d-f8fa-4097-8aa1-757fe17b2",
+    "https://jobs.ashbyhq.com/harvey/d2aaaa58-eb59-42ba-9a62-ca6ce4cdf",
+    "https://jobs.ashbyhq.com/harvey/e791e8a0-10dc-4f6e-bcbd-8945c6884",
+    "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91",
+    "https://jobs.ashbyhq.com/shield/874e20d3-8485-4ee3-a4c1-186871d3c",
+    "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b",
+    "https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039f",
+    "https://schema.org",
+    "https://stripe.com/jobs/search",
+    "https://twitter.com/a16z",
+    "https://www.comeet.com/jobs/covenantindustries/3B.00F/director-",
+    "https://www.facebook.com/andreessenhorowitz",
     "https://www.googletagmanager.com/gtag/js",
-    "https://www.heyclicky.com/careers",
-    "https://www.heyclicky.com/opengraph-image.jpg",
-    "https://www.linkedin.com/company/heyclicky",
-    "https://www.youtube.com/",
-    "https://x.com/heyclicky"
+    "https://www.instagram.com/a16z/",
+    "https://www.linkedin.com/company/a16z",
+    "https://www.linkedin.com/company/a16z/",
+    "https://www.okta.com/company/careers/opportunity/8437968",
+    "https://www.youtube.com/"
    ],
    "mentions": [
-    "\" type=\"button\"><div class=\"gloss no-drag\"></div><span>reach out</span></button></div><div class=\"job-divider\" aria-hidden=\"true\"></div><div class=\"job-row\"><div class=\"job-info\"><p class=\"job-title\">intern</p><p class=\"job-blurb\">ship real stuff with us for a few months.</p><div class=\"job-meta\"><span>sf / remote</span><i class=\"job-dot\"></i><span>internship</span></div></div><button class=\"btn m",
-    "-row\"><div class=\"job-info\"><p class=\"job-title\">intern</p><p class=\"job-blurb\">ship real stuff with us for a few months.</p><div class=\"job-meta\"><span>sf / remote</span><i class=\"job-dot\"></i><span>internship</span></div></div><button class=\"btn mac grey-edge job-apply\" type=\"button\"><div class=\"gloss no-drag\"></div><span>reach out</span></button></div><div class=\"job-divider\" aria-hidden=\"true\""
+    ":ring-destructive/40 data-unchecked:bg-input dark:data-unchecked:bg-input/80 data-disabled:cursor-not-allowed data-disabled:opacity-50 bg-line data-checked:bg-green [&amp;&gt;*]:bg-white\" aria-label=\"Internships only\"><span data-state=\"unchecked\" data-slot=\"switch-thumb\" class=\"pointer-events-none block rounded-full bg-background ring-0 transition-transform group-data-[size=default]/switch:size-3.",
+    "checked:bg-foreground\"></span></button><input type=\"checkbox\" aria-hidden=\"true\" tabindex=\"-1\" style=\"position:absolute;pointer-events:none;opacity:0;margin:0;transform:translateX(-100%)\" value=\"on\"/>Internships only</label><div class=\"flex items-center gap-2 text-[13px] text-ink\"><span class=\"text-ink/60\">Remote options</span><div class=\"relative\"><button type=\"button\" aria-haspopup=\"listbox\" ari",
+    "lateScripts\\\":\\\"$undefined\\\",\\\"notFound\\\":\\\"$undefined\\\",\\\"forbidden\\\":\\\"$undefined\\\",\\\"unauthorized\\\":\\\"$undefined\\\"}]]}],\\\"p\\\":false,\\\"v\\\":\\\"$a\\\"},\\\"c\\\":\\\"$Qb\\\"}]]\\n0:{\\\"P\\\":null,\\\"c\\\":[\\\"\\\",\\\"jobs?internships=true\\\"],\\\"q\\\":\\\"?internships=true\\\",\\\"i\\\":false,\\\"t\\\":{\\\"t\\\":{\\\"s\\\":\\\"\\\",\\\"h\\\":16,\\\"d\\\":{\\\"r\\\":[\\\"$\\\",\\\"$1\\\",\\\"c\\\",{\\\"children\\\":[[[\\\"$\\\",\\\"link\\\",\\\"0\\\",{\\\"rel\\\":\\\"stylesheet\\\",\\\"href\\\":\\\"",
+    "\\\"notFound\\\":\\\"$undefined\\\",\\\"forbidden\\\":\\\"$undefined\\\",\\\"unauthorized\\\":\\\"$undefined\\\"}]]}],\\\"p\\\":false,\\\"v\\\":\\\"$a\\\"},\\\"c\\\":\\\"$Qb\\\"}]]\\n0:{\\\"P\\\":null,\\\"c\\\":[\\\"\\\",\\\"jobs?internships=true\\\"],\\\"q\\\":\\\"?internships=true\\\",\\\"i\\\":false,\\\"t\\\":{\\\"t\\\":{\\\"s\\\":\\\"\\\",\\\"h\\\":16,\\\"d\\\":{\\\"r\\\":[\\\"$\\\",\\\"$1\\\",\\\"c\\\",{\\\"children\\\":[[[\\\"$\\\",\\\"link\\\",\\\"0\\\",{\\\"rel\\\":\\\"stylesheet\\\",\\\"href\\\":\\\"/_next/static/chunks/19qry4l0",
+    ":[\\\"$\\\",\\\"$L24\\\",\\\"{\\\\\\\"q\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"roles\\\\\\\":[],\\\\\\\"markets\\\\\\\":[],\\\\\\\"stages\\\\\\\":[],\\\\\\\"companySizes\\\\\\\":[],\\\\\\\"locations\\\\\\\":[],\\\\\\\"salary\\\\\\\":[],\\\\\\\"posted\\\\\\\":[],\\\\\\\"remoteMode\\\\\\\":[],\\\\\\\"internships\\\\\\\":false,\\\\\\\"sort\\\\\\\":\\\\\\\"recent\\\\\\\"}\\\",{\\\"initialData\\\":{\\\"jobs\\\":[{\\\"id\\\":\\\"ats:mn7fzjws2v7v1ny49qtp6hgs3h8kmc86\\\",\\\"ats_posting_id\\\":\\\"bffebf59-65b7-4f4f-805e-a9cdf0d2b252\\\",\\\"company_",
+    "an Dynamism\\\",\\\"value\\\":\\\"american-dynamism\\\"},{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":82320,\\\"salary_max\\\":123480,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$82,320 – $123,480\\\",\\\"description_html\\\":null,\\\"posted",
+    "\\\",\\\"value\\\":\\\"Bengaluru\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Fintech\\\",\\\"value\\\":\\\"fintech\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T04:59:35.0",
+    "ican-dynamism\\\"},{\\\"label\\\":\\\"CLF\\\",\\\"value\\\":\\\"clf\\\"},{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":33.18,\\\"salary_max\\\":44.24,\\\"salary_period\\\":null,\\\"compensation_summary\\\":\\\"USD 33.18–44.24 (US Salary Range)\\\",\\\"description_html\\\":null",
+    ",\\\"value\\\":\\\"Tokyo\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T02:43:09.0",
+    ",\\\"value\\\":\\\"Japan\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T02:17:03.0",
+    "New York, New York, USA\\\",\\\"value\\\":\\\"New York, New York, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":220000,\\\"salary_max\\\":330000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$220K – $330K • Offers Equity • Offers Bonus\\\",\\\"descr",
+    "New York, New York, USA\\\",\\\"value\\\":\\\"New York, New York, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":220000,\\\"salary_max\\\":330000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$220K – $330K • Offers Equity • Offers Bonus\\\",\\\"descr",
+    "New York, New York, USA\\\",\\\"value\\\":\\\"New York, New York, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":231000,\\\"salary_max\\\":340000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$231K – $340K • Offers Equity • Offers Bonus\\\",\\\"descr",
+    " California, USA\\\",\\\"value\\\":\\\"San Francisco, California, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":231000,\\\"salary_max\\\":340000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$231K – $340K • Offers Equity • Offers Bonus\\\",\\\"descr",
+    "\\\",\\\"value\\\":\\\"Singapore\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Fintech\\\",\\\"value\\\":\\\"fintech\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T00:17:18.0"
+   ]
+  },
+  {
+   "url": "https://jobs.a16z.com/jobs?internships=true&roles=marketing",
+   "status": 200,
+   "type": "text/html; charset=utf-8",
+   "head": "<!DOCTYPE html><html lang=\"en\" class=\"r6tyWW_variable VtuiGq_variable wKSwCG_variable h-full\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/19qry4l0l17kz.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/16oq_fsxfn4an.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/2ozhws9x2h64l.js\"/><script src=\"/_next/static/chunks/0um-21bnb9t1x.js\" async=\"\"></script><script src=\"/_next/static/chunks/2c5rf88hd1n-t.js\" async=\"\"></script><script src=\"/_next/static/chunks/1oyw-fai6ag8u.js\" async=\"\"></script><script src=\"/_next/static/chunks/23tg20ejun1gf.js\" async=\"\"></script><script src=\"/_next/static/chunks/turbopack-077hmtqrhcoji.js\" async=\"\"></script><script src=\"/_next/static/chunks/0e5yeqgdcp1xc.js\" async=\"\"></script><script src=\"/_next/static/chunks/2o5q66jiqv1pk.js\" async=\"\"></script><script src=\"/_next/static/chunks/3-z_s_drq5nf6.js\" async=\"\"></script><script src=\"/_next/static/chunks/3g1gv3vsmy_v0.js\" async=\"\"></script><script src=\"/_next/static/chunks/3_-vw7qu9t1v6.js\" async=\"\"></script><link rel=\"preload\" href=\"https://www.googletagmanager.com/gtag/js?id=G-TDNC6XM13M\" as=\"script\"/><title>Jobs at Andreessen Horowitz Companies | Andreessen Horowitz</title><meta name=\"description\" content=\"Open roles across the a16z portfolio. Find your next role at one of the world&#x27;s most ambitious companies",
+   "links": [
+    "http://www.w3.org/2000/svg",
+    "https://a16z.com/",
+    "https://a16z.com/disclosures/",
+    "https://a16z.com/portfolio/",
+    "https://a16z.com/team/",
+    "https://a16z.substack.com",
+    "https://ats.rippling.com/opendoor/jobs/3cddc6d3-1839-402c-b51b-31",
+    "https://ats.rippling.com/opendoor/jobs/8b86ca16-79b0-45ae-b4dc-2a",
+    "https://ats.rippling.com/opendoor/jobs/cfbda6de-d254-4be0-826f-84",
+    "https://boards.greenhouse.io/andurilindustries/jobs/5317396007",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000000WizAM-202",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000000gl1Yx-202",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000001KnkuK-202",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000001WHX82-202",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_0018000000fwsmE-202",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_0018000001F8PxoAAF-",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/05/logo_00180000019ASMzAAO-",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/12/logo_0018b00002JcsL2AAJ-",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/05/logo_001Up00000M2aAoIAJ-",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/08/logo_001Up00000IcRJQIA3-",
+    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/08/logo_001Up00000Qvh4VIAR-",
+    "https://dzh2zima160vx.cloudfront.net/logo/65b3042c4ff1f4730869167839c305a4_28",
+    "https://job-boards.greenhouse.io/boxinc/jobs/8157981",
+    "https://job-boards.greenhouse.io/tanium/jobs/8439566",
+    "https://job-boards.greenhouse.io/tanium/jobs/8439702",
+    "https://jobs.a16z.com",
+    "https://jobs.a16z.com/",
+    "https://jobs.a16z.com/andreessen-horowitz-jobs-og.png",
+    "https://jobs.a16z.com/jobs",
+    "https://jobs.ashbyhq.com/exa/913d2b71-39d5-4d3a-ab8d-ffffa34cd069",
+    "https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-304368520",
+    "https://jobs.ashbyhq.com/harvey/50a8df2a-c50e-4326-ae90-0c9f8ee0c",
+    "https://jobs.ashbyhq.com/harvey/694441dc-7637-43bb-81de-c3ac69fd8",
+    "https://jobs.ashbyhq.com/harvey/90421e4b-77d2-40a4-bb7f-80d2a0a9b",
+    "https://jobs.ashbyhq.com/harvey/963c030b-8f61-4fd9-bb4c-f3f45a4ed",
+    "https://jobs.ashbyhq.com/harvey/ba1dd03d-f8fa-4097-8aa1-757fe17b2",
+    "https://jobs.ashbyhq.com/harvey/d2aaaa58-eb59-42ba-9a62-ca6ce4cdf",
+    "https://jobs.ashbyhq.com/harvey/e791e8a0-10dc-4f6e-bcbd-8945c6884",
+    "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91",
+    "https://jobs.ashbyhq.com/shield/874e20d3-8485-4ee3-a4c1-186871d3c",
+    "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b",
+    "https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039f",
+    "https://schema.org",
+    "https://stripe.com/jobs/search",
+    "https://twitter.com/a16z",
+    "https://www.comeet.com/jobs/covenantindustries/3B.00F/director-",
+    "https://www.facebook.com/andreessenhorowitz",
+    "https://www.googletagmanager.com/gtag/js",
+    "https://www.instagram.com/a16z/",
+    "https://www.linkedin.com/company/a16z",
+    "https://www.linkedin.com/company/a16z/",
+    "https://www.okta.com/company/careers/opportunity/8437968",
+    "https://www.youtube.com/"
+   ],
+   "mentions": [
+    ":ring-destructive/40 data-unchecked:bg-input dark:data-unchecked:bg-input/80 data-disabled:cursor-not-allowed data-disabled:opacity-50 bg-line data-checked:bg-green [&amp;&gt;*]:bg-white\" aria-label=\"Internships only\"><span data-state=\"unchecked\" data-slot=\"switch-thumb\" class=\"pointer-events-none block rounded-full bg-background ring-0 transition-transform group-data-[size=default]/switch:size-3.",
+    "checked:bg-foreground\"></span></button><input type=\"checkbox\" aria-hidden=\"true\" tabindex=\"-1\" style=\"position:absolute;pointer-events:none;opacity:0;margin:0;transform:translateX(-100%)\" value=\"on\"/>Internships only</label><div class=\"flex items-center gap-2 text-[13px] text-ink\"><span class=\"text-ink/60\">Remote options</span><div class=\"relative\"><button type=\"button\" aria-haspopup=\"listbox\" ari",
+    "lateScripts\\\":\\\"$undefined\\\",\\\"notFound\\\":\\\"$undefined\\\",\\\"forbidden\\\":\\\"$undefined\\\",\\\"unauthorized\\\":\\\"$undefined\\\"}]]}],\\\"p\\\":false,\\\"v\\\":\\\"$a\\\"},\\\"c\\\":\\\"$Qb\\\"}]]\\n0:{\\\"P\\\":null,\\\"c\\\":[\\\"\\\",\\\"jobs?internships=true\\u0026roles=marketing\\\"],\\\"q\\\":\\\"?internships=true\\u0026roles=marketing\\\",\\\"i\\\":false,\\\"t\\\":{\\\"t\\\":{\\\"s\\\":\\\"\\\",\\\"h\\\":16,\\\"d\\\":{\\\"r\\\":[\\\"$\\\",\\\"$1\\\",\\\"c\\\",{\\\"children\\\":[[[\\\"$\\\",\\\"link\\\"",
+    "ined\\\",\\\"forbidden\\\":\\\"$undefined\\\",\\\"unauthorized\\\":\\\"$undefined\\\"}]]}],\\\"p\\\":false,\\\"v\\\":\\\"$a\\\"},\\\"c\\\":\\\"$Qb\\\"}]]\\n0:{\\\"P\\\":null,\\\"c\\\":[\\\"\\\",\\\"jobs?internships=true\\u0026roles=marketing\\\"],\\\"q\\\":\\\"?internships=true\\u0026roles=marketing\\\",\\\"i\\\":false,\\\"t\\\":{\\\"t\\\":{\\\"s\\\":\\\"\\\",\\\"h\\\":16,\\\"d\\\":{\\\"r\\\":[\\\"$\\\",\\\"$1\\\",\\\"c\\\",{\\\"children\\\":[[[\\\"$\\\",\\\"link\\\",\\\"0\\\",{\\\"rel\\\":\\\"stylesheet\\\",\\\"href\\\":\\\"/_next/s",
+    ":[\\\"$\\\",\\\"$L24\\\",\\\"{\\\\\\\"q\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"roles\\\\\\\":[],\\\\\\\"markets\\\\\\\":[],\\\\\\\"stages\\\\\\\":[],\\\\\\\"companySizes\\\\\\\":[],\\\\\\\"locations\\\\\\\":[],\\\\\\\"salary\\\\\\\":[],\\\\\\\"posted\\\\\\\":[],\\\\\\\"remoteMode\\\\\\\":[],\\\\\\\"internships\\\\\\\":false,\\\\\\\"sort\\\\\\\":\\\\\\\"recent\\\\\\\"}\\\",{\\\"initialData\\\":{\\\"jobs\\\":[{\\\"id\\\":\\\"ats:mn7fzjws2v7v1ny49qtp6hgs3h8kmc86\\\",\\\"ats_posting_id\\\":\\\"bffebf59-65b7-4f4f-805e-a9cdf0d2b252\\\",\\\"company_",
+    "an Dynamism\\\",\\\"value\\\":\\\"american-dynamism\\\"},{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":82320,\\\"salary_max\\\":123480,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$82,320 – $123,480\\\",\\\"description_html\\\":null,\\\"posted",
+    "\\\",\\\"value\\\":\\\"Bengaluru\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Fintech\\\",\\\"value\\\":\\\"fintech\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T04:59:35.0",
+    "ican-dynamism\\\"},{\\\"label\\\":\\\"CLF\\\",\\\"value\\\":\\\"clf\\\"},{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":33.18,\\\"salary_max\\\":44.24,\\\"salary_period\\\":null,\\\"compensation_summary\\\":\\\"USD 33.18–44.24 (US Salary Range)\\\",\\\"description_html\\\":null",
+    ",\\\"value\\\":\\\"Tokyo\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T02:43:09.0",
+    ",\\\"value\\\":\\\"Japan\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T02:17:03.0",
+    "New York, New York, USA\\\",\\\"value\\\":\\\"New York, New York, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":220000,\\\"salary_max\\\":330000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$220K – $330K • Offers Equity • Offers Bonus\\\",\\\"descr",
+    "New York, New York, USA\\\",\\\"value\\\":\\\"New York, New York, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":220000,\\\"salary_max\\\":330000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$220K – $330K • Offers Equity • Offers Bonus\\\",\\\"descr",
+    "New York, New York, USA\\\",\\\"value\\\":\\\"New York, New York, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":231000,\\\"salary_max\\\":340000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$231K – $340K • Offers Equity • Offers Bonus\\\",\\\"descr",
+    " California, USA\\\",\\\"value\\\":\\\"San Francisco, California, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":231000,\\\"salary_max\\\":340000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$231K – $340K • Offers Equity • Offers Bonus\\\",\\\"descr",
+    "\\\",\\\"value\\\":\\\"Singapore\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Fintech\\\",\\\"value\\\":\\\"fintech\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T00:17:18.0"
    ]
   },
   {
    "url": "https://www.ycombinator.com/jobs/role/marketing",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "head": "<!DOCTYPE html><html lang=\"en\"><head><title>Marketing jobs at Y Combinator startups | Y Combinator</title><meta name=\"csrf-param\" content=\"authenticity_token\" />\n<meta name=\"csrf-token\" content=\"JvHuSziS-yXmZjvn4j2SJijCba4QK7BrMQdvzG6ASznrZCBAk0aNJyVoOcBKpY0PmzE3cKd3v_QLor_9bNr3gg\" /><meta charset=\"utf-8\" /><meta content=\"IE=edge;chrome=1\" http-equiv=\"X-UA-Compatible\" /><script nonce=\"BjZrzuwbcPre0uTDTZPkgg==\">(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){\n(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),\nm=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)\n})(window,document,'script','//www.google-analytics.com/analytics.js','ga');\n\nga('create', 'UA-51714649-1', 'auto');\nga('require', 'linkid', 'linkid.js');\nga('send', 'pageview');\n\nfunction parseUrl(url){\n  var a = document.createElement('a');\n  a.href = url;\n  return {\n    href: a.href,\n    host: a.host || location.host,\n    port: ('0' === a.port || '' === a.port) ? port(a.protocol) : a.port,\n    hash: a.hash,\n    hostname: a.hostname || location.hostname,\n    pathname: a.pathname.charAt(0) != '/' ? '/' + a.pathname : a.pathname,\n    protocol: !a.protocol || ':' == a.protocol ? location.protocol : a.protocol,\n    search: a.search,\n    query: a.search.slice(1)\n  };\n};\n\nfunction canonical() {\n  var tags = document.getElementsByTagName('link');\n  for (var i = 0, tag; tag = tags[i]; i++) {\n    if (tag.getAttribute('rel') === 'canonical') {\n  ",
+   "head": "<!DOCTYPE html><html lang=\"en\"><head><title>Marketing jobs at Y Combinator startups | Y Combinator</title><meta name=\"csrf-param\" content=\"authenticity_token\" />\n<meta name=\"csrf-token\" content=\"25KykJ2YrHsP5s3s4awvrq5KYg4gihmrh1LrbZ3hud2hvujhnGUdLBPl8-t43UbPoR0JyEt2T1PWktexAipwTg\" /><meta charset=\"utf-8\" /><meta content=\"IE=edge;chrome=1\" http-equiv=\"X-UA-Compatible\" /><script nonce=\"SQVLwoDNUxInwEpmm87+yA==\">(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){\n(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),\nm=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)\n})(window,document,'script','//www.google-analytics.com/analytics.js','ga');\n\nga('create', 'UA-51714649-1', 'auto');\nga('require', 'linkid', 'linkid.js');\nga('send', 'pageview');\n\nfunction parseUrl(url){\n  var a = document.createElement('a');\n  a.href = url;\n  return {\n    href: a.href,\n    host: a.host || location.host,\n    port: ('0' === a.port || '' === a.port) ? port(a.protocol) : a.port,\n    hash: a.hash,\n    hostname: a.hostname || location.hostname,\n    pathname: a.pathname.charAt(0) != '/' ? '/' + a.pathname : a.pathname,\n    protocol: !a.protocol || ':' == a.protocol ? location.protocol : a.protocol,\n    search: a.search,\n    query: a.search.slice(1)\n  };\n};\n\nfunction canonical() {\n  var tags = document.getElementsByTagName('link');\n  for (var i = 0, tag; tag = tags[i]; i++) {\n    if (tag.getAttribute('rel') === 'canonical') {\n  ",
    "links": [
     "http://www.w3.org/2000/svg",
     "https://account.ycombinator.com",
@@ -745,232 +465,28 @@
     "https://bookface-static.ycombinator.com/vite/assets/dist-SfC7briO.js"
    ],
    "mentions": [
-    "inator.com/vite/assets/differenceInMonths-BNGqqGNh.js\" as=\"script\" crossorigin=\"\" nonce=\"BjZrzuwbcPre0uTDTZPkgg==\">\n<link rel=\"modulepreload\" href=\"https://bookface-static.ycombinator.com/vite/assets/getRoundingMethod-Cdtrc3EH.js\" as=\"script\" crossorigin=\"\" nonce=\"BjZrzuwbcPre0uTDTZPkgg==\">\n<link rel=\"modulepreload\" href=\"https://bookface-static.ycombinator.com/vite/assets/differenceInMilliseconds",
-    "as=\"image\" href=\"https://bookface-images.s3.amazonaws.com/small_logos/2f7369d2ab1e0977978b9b94c89d862359ae83ed.png\"/><div id=\"WaasJobListingsPage-react-component-1e64394f-6961-4859-b6a9-782ef812bdb0\" data-page=\"{&quot;component&quot;:&quot;WaasJobListingsPage&quot;,&quot;props&quot;:{&quot;debugInfo&quot;:null,&quot;createProfileUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue",
-    "w.workatastartup.com%2Fapplication%3Fsignup_job_id%3D105453&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=29646&quot;},{&quot;id&quot;:100479,&quot;title&quot;:&quot;Social Media Intern&quot;,&quot;url&quot;:&quot;/companies/loopfour/jobs/j8cWw7Z-social-media-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workata",
-    "Active%5D=true&amp;defaults%5Bwaas_company%5D=29646&quot;},{&quot;id&quot;:100479,&quot;title&quot;:&quot;Social Media Intern&quot;,&quot;url&quot;:&quot;/companies/loopfour/jobs/j8cWw7Z-social-media-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D100479&amp;defaults%5BsignUpActive%5D",
+    "inator.com/vite/assets/differenceInMonths-BNGqqGNh.js\" as=\"script\" crossorigin=\"\" nonce=\"SQVLwoDNUxInwEpmm87+yA==\">\n<link rel=\"modulepreload\" href=\"https://bookface-static.ycombinator.com/vite/assets/getRoundingMethod-Cdtrc3EH.js\" as=\"script\" crossorigin=\"\" nonce=\"SQVLwoDNUxInwEpmm87+yA==\">\n<link rel=\"modulepreload\" href=\"https://bookface-static.ycombinator.com/vite/assets/differenceInMilliseconds",
+    "as=\"image\" href=\"https://bookface-images.s3.amazonaws.com/small_logos/7a94c5b6ca35db4a8ecda083bd02671f8be5393f.png\"/><div id=\"WaasJobListingsPage-react-component-eacee450-2542-4f45-9403-5c11d52d2075\" data-page=\"{&quot;component&quot;:&quot;WaasJobListingsPage&quot;,&quot;props&quot;:{&quot;debugInfo&quot;:null,&quot;createProfileUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue",
+    "w.workatastartup.com%2Fapplication%3Fsignup_job_id%3D118649&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=25152&quot;},{&quot;id&quot;:100479,&quot;title&quot;:&quot;Social Media Intern&quot;,&quot;url&quot;:&quot;/companies/loopfour/jobs/j8cWw7Z-social-media-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workata",
+    "Active%5D=true&amp;defaults%5Bwaas_company%5D=25152&quot;},{&quot;id&quot;:100479,&quot;title&quot;:&quot;Social Media Intern&quot;,&quot;url&quot;:&quot;/companies/loopfour/jobs/j8cWw7Z-social-media-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D100479&amp;defaults%5BsignUpActive%5D",
     "F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D100479&amp;defaults%5BsignUpActive%5D=true&quot;,&quot;location&quot;:&quot;Remote (US)&quot;,&quot;askUs&quot;:false,&quot;type&quot;:&quot;Internship&quot;,&quot;role&quot;:&quot;marketing&quot;,&quot;roleSpecificType&quot;:null,&quot;prettyRole&quot;:&quot;Marketing&quot;,&quot;salaryRange&quot;:&quot;$25 / hourly&quot;,&quot;equityRang",
-    "%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D108064&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=833&quot;},{&quot;id&quot;:106317,&quot;title&quot;:&quot;Growth Intern — Run Autonomous Businesses&quot;,&quot;url&quot;:&quot;/companies/deep24/jobs/HkRxr8x-growth-intern-run-autonomous-businesses&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/a",
-    "ue&amp;defaults%5Bwaas_company%5D=833&quot;},{&quot;id&quot;:106317,&quot;title&quot;:&quot;Growth Intern — Run Autonomous Businesses&quot;,&quot;url&quot;:&quot;/companies/deep24/jobs/HkRxr8x-growth-intern-run-autonomous-businesses&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D106317&amp;",
-    "F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D106317&amp;defaults%5BsignUpActive%5D=true&quot;,&quot;location&quot;:&quot;Remote (US)&quot;,&quot;askUs&quot;:false,&quot;type&quot;:&quot;Internship&quot;,&quot;role&quot;:&quot;marketing&quot;,&quot;roleSpecificType&quot;:null,&quot;prettyRole&quot;:&quot;Marketing&quot;,&quot;salaryRange&quot;:&quot;$25 / hourly&quot;,&quot;equityRang",
-    ".com%2Fapplication%3Fsignup_job_id%3D106317&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=29422&quot;},{&quot;id&quot;:85242,&quot;title&quot;:&quot;Influencer &amp; Partnerships Intern&quot;,&quot;url&quot;:&quot;/companies/hapi/jobs/L4UfwQN-influencer-partnerships-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.",
-    "ults%5Bwaas_company%5D=29422&quot;},{&quot;id&quot;:85242,&quot;title&quot;:&quot;Influencer &amp; Partnerships Intern&quot;,&quot;url&quot;:&quot;/companies/hapi/jobs/L4UfwQN-influencer-partnerships-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D85242&amp;defaults%5BsignUpActive%5D=",
-    "tastartup.com%2Fapplication%3Fsignup_job_id%3D85242&amp;defaults%5BsignUpActive%5D=true&quot;,&quot;location&quot;:&quot;CO / MX / Remote (CO; MX)&quot;,&quot;askUs&quot;:false,&quot;type&quot;:&quot;Internship&quot;,&quot;role&quot;:&quot;marketing&quot;,&quot;roleSpecificType&quot;:null,&quot;prettyRole&quot;:&quot;Marketing&quot;,&quot;salaryRange&quot;:&quot;$450 - $950 / monthly&quot;,&quot;e",
-    "m%2Fapplication%3Fsignup_job_id%3D85242&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22668&quot;},{&quot;id&quot;:125381,&quot;title&quot;:&quot;Copywriting and Content Creation Intern&quot;,&quot;url&quot;:&quot;/companies/cityfurnish/jobs/LgtpdoE-copywriting-and-content-creation-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=ht",
-    "5D=22668&quot;},{&quot;id&quot;:125381,&quot;title&quot;:&quot;Copywriting and Content Creation Intern&quot;,&quot;url&quot;:&quot;/companies/cityfurnish/jobs/LgtpdoE-copywriting-and-content-creation-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D125381&amp;defaults%5BsignUpActive%5D",
+    "com%2Fapplication%3Fsignup_job_id%3D92787&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=503&quot;},{&quot;id&quot;:125381,&quot;title&quot;:&quot;Copywriting and Content Creation Intern&quot;,&quot;url&quot;:&quot;/companies/cityfurnish/jobs/LgtpdoE-copywriting-and-content-creation-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=ht",
+    "y%5D=503&quot;},{&quot;id&quot;:125381,&quot;title&quot;:&quot;Copywriting and Content Creation Intern&quot;,&quot;url&quot;:&quot;/companies/cityfurnish/jobs/LgtpdoE-copywriting-and-content-creation-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D125381&amp;defaults%5BsignUpActive%5D",
     "application%3Fsignup_job_id%3D125381&amp;defaults%5BsignUpActive%5D=true&quot;,&quot;location&quot;:&quot;Gurugram, HR, IN / Gurugram, Haryana, IN&quot;,&quot;askUs&quot;:false,&quot;type&quot;:&quot;Internship&quot;,&quot;role&quot;:&quot;marketing&quot;,&quot;roleSpecificType&quot;:null,&quot;prettyRole&quot;:&quot;Marketing&quot;,&quot;salaryRange&quot;:&quot;₹15K - ₹18K INR / monthly&quot;,&qu",
-    "ps%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D122015&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27813&quot;},{&quot;id&quot;:110901,&quot;title&quot;:&quot;Intern - Growth &amp; Partnerships&quot;,&quot;url&quot;:&quot;/companies/olympian-motors/jobs/8OmhQnt-intern-growth-partnerships&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authe"
+    ".com%2Fapplication%3Fsignup_job_id%3D108691&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=25273&quot;},{&quot;id&quot;:85242,&quot;title&quot;:&quot;Influencer &amp; Partnerships Intern&quot;,&quot;url&quot;:&quot;/companies/hapi/jobs/L4UfwQN-influencer-partnerships-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.",
+    "ults%5Bwaas_company%5D=25273&quot;},{&quot;id&quot;:85242,&quot;title&quot;:&quot;Influencer &amp; Partnerships Intern&quot;,&quot;url&quot;:&quot;/companies/hapi/jobs/L4UfwQN-influencer-partnerships-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D85242&amp;defaults%5BsignUpActive%5D=",
+    "tastartup.com%2Fapplication%3Fsignup_job_id%3D85242&amp;defaults%5BsignUpActive%5D=true&quot;,&quot;location&quot;:&quot;CO / MX / Remote (CO; MX)&quot;,&quot;askUs&quot;:false,&quot;type&quot;:&quot;Internship&quot;,&quot;role&quot;:&quot;marketing&quot;,&quot;roleSpecificType&quot;:null,&quot;prettyRole&quot;:&quot;Marketing&quot;,&quot;salaryRange&quot;:&quot;$450 - $950 / monthly&quot;,&quot;e",
+    "2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D46963&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24476&quot;},{&quot;id&quot;:106317,&quot;title&quot;:&quot;Growth Intern — Run Autonomous Businesses&quot;,&quot;url&quot;:&quot;/companies/deep24/jobs/HkRxr8x-growth-intern-run-autonomous-businesses&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/a",
+    "&amp;defaults%5Bwaas_company%5D=24476&quot;},{&quot;id&quot;:106317,&quot;title&quot;:&quot;Growth Intern — Run Autonomous Businesses&quot;,&quot;url&quot;:&quot;/companies/deep24/jobs/HkRxr8x-growth-intern-run-autonomous-businesses&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D106317&amp;",
+    "F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D106317&amp;defaults%5BsignUpActive%5D=true&quot;,&quot;location&quot;:&quot;Remote (US)&quot;,&quot;askUs&quot;:false,&quot;type&quot;:&quot;Internship&quot;,&quot;role&quot;:&quot;marketing&quot;,&quot;roleSpecificType&quot;:null,&quot;prettyRole&quot;:&quot;Marketing&quot;,&quot;salaryRange&quot;:&quot;$25 / hourly&quot;,&quot;equityRang",
+    "tps%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D99906&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=25059&quot;},{&quot;id&quot;:110901,&quot;title&quot;:&quot;Intern - Growth &amp; Partnerships&quot;,&quot;url&quot;:&quot;/companies/olympian-motors/jobs/8OmhQnt-intern-growth-partnerships&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authe"
    ]
   },
   {
-   "url": "https://jobs.a16z.com/jobs",
+   "url": "https://www.ycombinator.com/jobs/role/marketing?jobType=internship",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "head": "<!DOCTYPE html><html lang=\"en\" class=\"r6tyWW_variable VtuiGq_variable wKSwCG_variable h-full\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/19qry4l0l17kz.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/16oq_fsxfn4an.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/2ozhws9x2h64l.js\"/><script src=\"/_next/static/chunks/0um-21bnb9t1x.js\" async=\"\"></script><script src=\"/_next/static/chunks/2c5rf88hd1n-t.js\" async=\"\"></script><script src=\"/_next/static/chunks/1oyw-fai6ag8u.js\" async=\"\"></script><script src=\"/_next/static/chunks/23tg20ejun1gf.js\" async=\"\"></script><script src=\"/_next/static/chunks/turbopack-077hmtqrhcoji.js\" async=\"\"></script><script src=\"/_next/static/chunks/0e5yeqgdcp1xc.js\" async=\"\"></script><script src=\"/_next/static/chunks/2o5q66jiqv1pk.js\" async=\"\"></script><script src=\"/_next/static/chunks/3-z_s_drq5nf6.js\" async=\"\"></script><script src=\"/_next/static/chunks/3g1gv3vsmy_v0.js\" async=\"\"></script><script src=\"/_next/static/chunks/3_-vw7qu9t1v6.js\" async=\"\"></script><link rel=\"preload\" href=\"https://www.googletagmanager.com/gtag/js?id=G-TDNC6XM13M\" as=\"script\"/><title>Jobs at Andreessen Horowitz Companies | Andreessen Horowitz</title><meta name=\"description\" content=\"Open roles across the a16z portfolio. Find your next role at one of the world&#x27;s most ambitious companies",
-   "links": [
-    "http://www.w3.org/2000/svg",
-    "https://a16z.com/",
-    "https://a16z.com/disclosures/",
-    "https://a16z.com/portfolio/",
-    "https://a16z.com/team/",
-    "https://a16z.substack.com",
-    "https://ats.rippling.com/opendoor/jobs/3cddc6d3-1839-402c-b51b-31",
-    "https://ats.rippling.com/opendoor/jobs/8b86ca16-79b0-45ae-b4dc-2a",
-    "https://ats.rippling.com/opendoor/jobs/cfbda6de-d254-4be0-826f-84",
-    "https://boards.greenhouse.io/andurilindustries/jobs/5317396007",
-    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000000WizAM-202",
-    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000000gl1Yx-202",
-    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000001KnkuK-202",
-    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000001WHX82-202",
-    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_0018000000fwsmE-202",
-    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_0018000001F8PxoAAF-",
-    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/05/logo_00180000019ASMzAAO-",
-    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/12/logo_0018b00002JcsL2AAJ-",
-    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/05/logo_001Up00000M2aAoIAJ-",
-    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/08/logo_001Up00000IcRJQIA3-",
-    "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/08/logo_001Up00000Qvh4VIAR-",
-    "https://dzh2zima160vx.cloudfront.net/logo/65b3042c4ff1f4730869167839c305a4_28",
-    "https://job-boards.greenhouse.io/boxinc/jobs/8157981",
-    "https://job-boards.greenhouse.io/tanium/jobs/8439566",
-    "https://job-boards.greenhouse.io/tanium/jobs/8439702",
-    "https://jobs.a16z.com",
-    "https://jobs.a16z.com/",
-    "https://jobs.a16z.com/andreessen-horowitz-jobs-og.png",
-    "https://jobs.a16z.com/jobs",
-    "https://jobs.ashbyhq.com/exa/913d2b71-39d5-4d3a-ab8d-ffffa34cd069",
-    "https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-304368520",
-    "https://jobs.ashbyhq.com/harvey/50a8df2a-c50e-4326-ae90-0c9f8ee0c",
-    "https://jobs.ashbyhq.com/harvey/694441dc-7637-43bb-81de-c3ac69fd8",
-    "https://jobs.ashbyhq.com/harvey/90421e4b-77d2-40a4-bb7f-80d2a0a9b",
-    "https://jobs.ashbyhq.com/harvey/963c030b-8f61-4fd9-bb4c-f3f45a4ed",
-    "https://jobs.ashbyhq.com/harvey/ba1dd03d-f8fa-4097-8aa1-757fe17b2",
-    "https://jobs.ashbyhq.com/harvey/d2aaaa58-eb59-42ba-9a62-ca6ce4cdf",
-    "https://jobs.ashbyhq.com/harvey/e791e8a0-10dc-4f6e-bcbd-8945c6884",
-    "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91",
-    "https://jobs.ashbyhq.com/shield/874e20d3-8485-4ee3-a4c1-186871d3c",
-    "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b",
-    "https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039f",
-    "https://schema.org",
-    "https://stripe.com/jobs/search",
-    "https://twitter.com/a16z",
-    "https://www.comeet.com/jobs/covenantindustries/3B.00F/director-",
-    "https://www.facebook.com/andreessenhorowitz",
-    "https://www.googletagmanager.com/gtag/js",
-    "https://www.instagram.com/a16z/",
-    "https://www.linkedin.com/company/a16z",
-    "https://www.linkedin.com/company/a16z/",
-    "https://www.okta.com/company/careers/opportunity/8437968",
-    "https://www.youtube.com/"
-   ],
-   "mentions": [
-    ":ring-destructive/40 data-unchecked:bg-input dark:data-unchecked:bg-input/80 data-disabled:cursor-not-allowed data-disabled:opacity-50 bg-line data-checked:bg-green [&amp;&gt;*]:bg-white\" aria-label=\"Internships only\"><span data-state=\"unchecked\" data-slot=\"switch-thumb\" class=\"pointer-events-none block rounded-full bg-background ring-0 transition-transform group-data-[size=default]/switch:size-3.",
-    "checked:bg-foreground\"></span></button><input type=\"checkbox\" aria-hidden=\"true\" tabindex=\"-1\" style=\"position:absolute;pointer-events:none;opacity:0;margin:0;transform:translateX(-100%)\" value=\"on\"/>Internships only</label><div class=\"flex items-center gap-2 text-[13px] text-ink\"><span class=\"text-ink/60\">Remote options</span><div class=\"relative\"><button type=\"button\" aria-haspopup=\"listbox\" ari",
-    ":[\\\"$\\\",\\\"$L24\\\",\\\"{\\\\\\\"q\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"roles\\\\\\\":[],\\\\\\\"markets\\\\\\\":[],\\\\\\\"stages\\\\\\\":[],\\\\\\\"companySizes\\\\\\\":[],\\\\\\\"locations\\\\\\\":[],\\\\\\\"salary\\\\\\\":[],\\\\\\\"posted\\\\\\\":[],\\\\\\\"remoteMode\\\\\\\":[],\\\\\\\"internships\\\\\\\":false,\\\\\\\"sort\\\\\\\":\\\\\\\"recent\\\\\\\"}\\\",{\\\"initialData\\\":{\\\"jobs\\\":[{\\\"id\\\":\\\"ats:mn7fzjws2v7v1ny49qtp6hgs3h8kmc86\\\",\\\"ats_posting_id\\\":\\\"bffebf59-65b7-4f4f-805e-a9cdf0d2b252\\\",\\\"company_",
-    "an Dynamism\\\",\\\"value\\\":\\\"american-dynamism\\\"},{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":82320,\\\"salary_max\\\":123480,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$82,320 – $123,480\\\",\\\"description_html\\\":null,\\\"posted",
-    "\\\",\\\"value\\\":\\\"Bengaluru\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Fintech\\\",\\\"value\\\":\\\"fintech\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T04:59:35.0",
-    "ican-dynamism\\\"},{\\\"label\\\":\\\"CLF\\\",\\\"value\\\":\\\"clf\\\"},{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":33.18,\\\"salary_max\\\":44.24,\\\"salary_period\\\":null,\\\"compensation_summary\\\":\\\"USD 33.18–44.24 (US Salary Range)\\\",\\\"description_html\\\":null",
-    ",\\\"value\\\":\\\"Tokyo\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T02:43:09.0",
-    ",\\\"value\\\":\\\"Japan\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T02:17:03.0",
-    "New York, New York, USA\\\",\\\"value\\\":\\\"New York, New York, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":220000,\\\"salary_max\\\":330000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$220K – $330K • Offers Equity • Offers Bonus\\\",\\\"descr",
-    "New York, New York, USA\\\",\\\"value\\\":\\\"New York, New York, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":220000,\\\"salary_max\\\":330000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$220K – $330K • Offers Equity • Offers Bonus\\\",\\\"descr",
-    "New York, New York, USA\\\",\\\"value\\\":\\\"New York, New York, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":231000,\\\"salary_max\\\":340000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$231K – $340K • Offers Equity • Offers Bonus\\\",\\\"descr",
-    " California, USA\\\",\\\"value\\\":\\\"San Francisco, California, USA\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":231000,\\\"salary_max\\\":340000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$231K – $340K • Offers Equity • Offers Bonus\\\",\\\"descr",
-    "\\\",\\\"value\\\":\\\"Singapore\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Fintech\\\",\\\"value\\\":\\\"fintech\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-07T00:17:18.0",
-    "ates\\\",\\\"value\\\":\\\"San Francisco, California, United States\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Infra\\\",\\\"value\\\":\\\"infra\\\"}],\\\"funding_stage\\\":null,\\\"employment_type\\\":\\\"FullTime\\\",\\\"is_internship\\\":false,\\\"salary_currency\\\":\\\"USD\\\",\\\"salary_min\\\":120000,\\\"salary_max\\\":165000,\\\"salary_period\\\":\\\"year\\\",\\\"compensation_summary\\\":\\\"$$120K – $165K • Offers Equity\\\",\\\"description_html\\\":n",
-    "ka, Japan (Hybrid)\\\"}],\\\"regions\\\":[],\\\"job_markets\\\":[{\\\"label\\\":\\\"Enterprise\\\",\\\"value\\\":\\\"enterprise\\\"}],\\\"funding_stage\\\":{\\\"label\\\":\\\"Growth\\\",\\\"value\\\":\\\"growth\\\"},\\\"employment_type\\\":null,\\\"is_internship\\\":false,\\\"salary_currency\\\":null,\\\"salary_min\\\":null,\\\"salary_max\\\":null,\\\"salary_period\\\":null,\\\"compensation_summary\\\":null,\\\"description_html\\\":null,\\\"posted_at\\\":\\\"2026-12-06T23:44:52.0"
-   ]
-  },
-  {
-   "url": "https://jobs.generalcatalyst.com/jobs",
-   "status": 200,
-   "type": "text/html; charset=utf-8",
-   "head": "<!DOCTYPE html><html lang=\"en\"><head><link rel=\"shortcut icon\" href=\"https://cdn.filestackcontent.com/hiNUr1YTk28egFVRdESZ\" data-next-head=\"\"/><title data-next-head=\"\">Jobs | General Catalyst Job Board</title><meta name=\"description\" property=\"og:description\" content=\"Explore thousands of opportunities within the GC portfolio.\" data-next-head=\"\"/><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"initial-scale=1.0, width=device-width\" data-next-head=\"\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://cdn.filestackcontent.com/hiNUr1YTk28egFVRdESZ\" data-next-head=\"\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://cdn.filestackcontent.com/hiNUr1YTk28egFVRdESZ\" data-next-head=\"\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"https://cdn.filestackcontent.com/hiNUr1YTk28egFVRdESZ\" data-next-head=\"\"/><link rel=\"shortcut icon\" href=\"https://cdn.filestackcontent.com/hiNUr1YTk28egFVRdESZ\" data-next-head=\"\"/><meta name=\"url\" property=\"og:url\" content=\"https://jobs.generalcatalyst.com\" data-next-head=\"\"/><meta name=\"type\" property=\"og:type\" content=\"website\" data-next-head=\"\"/><meta name=\"title\" property=\"og:title\" content=\"Jobs at General Catalyst Companies | General Catalyst\" data-next-head=\"\"/><meta name=\"image\" property=\"og:image\" content=\"http://cdn.getro.com/collections/468b7f6f-311b-404f-984b-5d752d42368d-1781509698\" data-next-head=\"\"/><meta name=\"secure_url\" property=\"og:image:secure_url\" content=\"https://cdn.getro.com/collec",
-   "links": [
-    "http://cdn.getro.com/collections/468b7f6f-311b-404f-984b-5d75",
-    "http://www.w3.org/1999/xlink",
-    "http://www.w3.org/2000/svg",
-    "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
-    "https://an.getro.com/analytics.js/v1/",
-    "https://cdn-customers.getro.com/generalcatalyst/images/close-x.svg",
-    "https://cdn-customers.getro.com/generalcatalyst/images/general-nav-logo.",
-    "https://cdn-customers.getro.com/generalcatalyst/style.react.css",
-    "https://cdn.filestackcontent.com/hiNUr1YTk28egFVRdESZ",
-    "https://cdn.getro.com/assets/_next/static/chunks/07c2d338-8295",
-    "https://cdn.getro.com/assets/_next/static/chunks/3622-42507c16",
-    "https://cdn.getro.com/assets/_next/static/chunks/4000-933a6b5f",
-    "https://cdn.getro.com/assets/_next/static/chunks/4587-a52026e6",
-    "https://cdn.getro.com/assets/_next/static/chunks/4694-66f3d88a",
-    "https://cdn.getro.com/assets/_next/static/chunks/4945-aa76ec5c",
-    "https://cdn.getro.com/assets/_next/static/chunks/5397-9c6f158a",
-    "https://cdn.getro.com/assets/_next/static/chunks/6558-8e35f688",
-    "https://cdn.getro.com/assets/_next/static/chunks/8230-9c30c4ab",
-    "https://cdn.getro.com/assets/_next/static/chunks/8548-b050817b",
-    "https://cdn.getro.com/assets/_next/static/chunks/8572-f1879135",
-    "https://cdn.getro.com/assets/_next/static/chunks/883-817d1ba45",
-    "https://cdn.getro.com/assets/_next/static/chunks/8992-d17f43f4",
-    "https://cdn.getro.com/assets/_next/static/chunks/9605-ab1eefe8",
-    "https://cdn.getro.com/assets/_next/static/chunks/9801-359a4d07",
-    "https://cdn.getro.com/assets/_next/static/chunks/a86620fd-d73d",
-    "https://cdn.getro.com/assets/_next/static/chunks/framework-429",
-    "https://cdn.getro.com/assets/_next/static/chunks/main-4b93d18a",
-    "https://cdn.getro.com/assets/_next/static/chunks/pages/_app-f3",
-    "https://cdn.getro.com/assets/_next/static/chunks/pages/jobs-8c",
-    "https://cdn.getro.com/assets/_next/static/chunks/polyfills-423",
-    "https://cdn.getro.com/assets/_next/static/chunks/webpack-28e09",
-    "https://cdn.getro.com/assets/_next/static/css/b50c6aecb658f3e9",
-    "https://cdn.getro.com/assets/_next/static/snyAroTXPhYJ9nV8o46e",
-    "https://cdn.getro.com/collections/468b7f6f-311b-404f-984b-5d75",
-    "https://cdn.getro.com/companies/02c807b7-40dc-4f1f-99ba-5f495e",
-    "https://cdn.getro.com/companies/0381ed98-a371-52c0-9feb-d611c5",
-    "https://cdn.getro.com/companies/0ab447ed-d186-431f-8ad3-7bede8",
-    "https://cdn.getro.com/companies/198fdda3-9296-4dc5-a6e0-e99708",
-    "https://cdn.getro.com/companies/95520a34-33eb-5ffa-8223-f506c4",
-    "https://cdn.getro.com/companies/cfb7e2c4-1465-432a-8c00-e453a1",
-    "https://jobs.generalcatalyst.com",
-    "https://schema.org/JobPosting",
-    "https://schema.org/Organization",
-    "https://schema.org/Place",
-    "https://schema.org/PostalAddress",
-    "https://www.generalcatalyst.com/",
-    "https://www.generalcatalyst.com/capital",
-    "https://www.generalcatalyst.com/famiglia",
-    "https://www.generalcatalyst.com/gci",
-    "https://www.generalcatalyst.com/portfolio",
-    "https://www.generalcatalyst.com/solutions",
-    "https://www.generalcatalyst.com/stories",
-    "https://www.generalcatalyst.com/team",
-    "https://www.generalcatalyst.com/transformations",
-    "https://www.generalcatalyst.com/wealth",
-    "https://www.getro.com/getro-jobs",
-    "https://www.linkedin.com/company/general-catalyst/"
-   ],
-   "mentions": [
-    "data-next-head=\"\"/><meta name=\"title\" property=\"og:title\" content=\"Jobs at General Catalyst Companies | General Catalyst\" data-next-head=\"\"/><meta name=\"image\" property=\"og:image\" content=\"http://cdn.getro.com/collections/468b7f6f-311b-404f-984b-5d752d42368d-1781509698\" data-next-head=\"\"/><meta name=\"secure_url\" property=\"og:image:secure_url\" content=\"https://cdn.getro.com/collections/468b7f6f-311",
-    "ty=\"og:image\" content=\"http://cdn.getro.com/collections/468b7f6f-311b-404f-984b-5d752d42368d-1781509698\" data-next-head=\"\"/><meta name=\"secure_url\" property=\"og:image:secure_url\" content=\"https://cdn.getro.com/collections/468b7f6f-311b-404f-984b-5d752d42368d-1781509698\" data-next-head=\"\"/><meta name=\"twitter:card\" content=\"summary_large_image\" data-next-head=\"\"/><meta name=\"twitter:image\" content=",
-    "lections/468b7f6f-311b-404f-984b-5d752d42368d-1781509698\" data-next-head=\"\"/><meta name=\"twitter:card\" content=\"summary_large_image\" data-next-head=\"\"/><meta name=\"twitter:image\" content=\"https://cdn.getro.com/collections/468b7f6f-311b-404f-984b-5d752d42368d-1781509698\" data-next-head=\"\"/><meta name=\"twitter:title\" content=\"Jobs at General Catalyst Companies | General Catalyst\" data-next-head=\"\"/>",
-    "thousands of opportunities within the GC portfolio.\" data-next-head=\"\"/><meta name=\"google-site-verification\" content=\"CQNnZQRH0dvJgCqWABp64ULhLI69C53ULhWdJemAW_w\" data-next-head=\"\"/><script>window.__GETRO_BOARD_POLICY={\"network_id\":\"222\",\"base_path\":\"/\",\"mode\":\"legacy\"};</script><script>!function(){var analytics=window.analytics=window.analytics||[];if(!analytics.initialize)if(analytics.invoked)w",
-    "gth;i++){var key=analytics.methods[i];analytics[key]=analytics.factory(key)}analytics.load=function(key,i){var t=document.createElement(\"script\");t.type=\"text/javascript\";t.async=!0;t.src=\"https://an.getro.com/analytics.js/v1/\" + key + \"/analytics.min.js\";var n=document.getElementsByTagName(\"script\")[0];n.parentNode.insertBefore(t,n);analytics._loadOptions=i};analytics._writeKey=\"VKRqdgSBA3lFoZSlb",
-    "_writeKey=\"VKRqdgSBA3lFoZSlbeHbrzqQkLPBcP7W\";;analytics.SNIPPET_VERSION=\"4.16.1\";\nanalytics.load(\"VKRqdgSBA3lFoZSlbeHbrzqQkLPBcP7W\");\n\n}}();</script><link rel=\"stylesheet\" href=\"https://cdn-customers.getro.com/generalcatalyst/style.react.css??v=4d1fdb921e9443566d0d9e5a009be17d9a1b0b21\"/><link rel=\"preload\" href=\"https://cdn.getro.com/assets/_next/static/css/b50c6aecb658f3e9.css\" as=\"style\"/><link ",
-    "cP7W\");\n\n}}();</script><link rel=\"stylesheet\" href=\"https://cdn-customers.getro.com/generalcatalyst/style.react.css??v=4d1fdb921e9443566d0d9e5a009be17d9a1b0b21\"/><link rel=\"preload\" href=\"https://cdn.getro.com/assets/_next/static/css/b50c6aecb658f3e9.css\" as=\"style\"/><link rel=\"stylesheet\" href=\"https://cdn.getro.com/assets/_next/static/css/b50c6aecb658f3e9.css\" data-n-g=\"\"/><noscript data-n-css=\"",
-    "ct.css??v=4d1fdb921e9443566d0d9e5a009be17d9a1b0b21\"/><link rel=\"preload\" href=\"https://cdn.getro.com/assets/_next/static/css/b50c6aecb658f3e9.css\" as=\"style\"/><link rel=\"stylesheet\" href=\"https://cdn.getro.com/assets/_next/static/css/b50c6aecb658f3e9.css\" data-n-g=\"\"/><noscript data-n-css=\"\"></noscript><script defer=\"\" nomodule=\"\" src=\"https://cdn.getro.com/assets/_next/static/chunks/polyfills-423",
-    "\"style\"/><link rel=\"stylesheet\" href=\"https://cdn.getro.com/assets/_next/static/css/b50c6aecb658f3e9.css\" data-n-g=\"\"/><noscript data-n-css=\"\"></noscript><script defer=\"\" nomodule=\"\" src=\"https://cdn.getro.com/assets/_next/static/chunks/polyfills-42372ed130431b0a.js\"></script><script id=\"jquery\" src=\"https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js\" defer=\"\" data-nscript=\"beforeInt",
-    "ls-42372ed130431b0a.js\"></script><script id=\"jquery\" src=\"https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js\" defer=\"\" data-nscript=\"beforeInteractive\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/webpack-28e09ac3916cc342.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/framework-429dd477be51cc85.js\" defer=\"\"></script><scri",
-    "jquery.min.js\" defer=\"\" data-nscript=\"beforeInteractive\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/webpack-28e09ac3916cc342.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/framework-429dd477be51cc85.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/main-4b93d18a550eaecf.js\" defer=\"\"></script><script ",
-    "xt/static/chunks/webpack-28e09ac3916cc342.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/framework-429dd477be51cc85.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/main-4b93d18a550eaecf.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/pages/_app-f395867254a100be.js\" defer=\"\"></script><script",
-    "_next/static/chunks/framework-429dd477be51cc85.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/main-4b93d18a550eaecf.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/pages/_app-f395867254a100be.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/a86620fd-d73d5e11a5f4054d.js\" defer=\"\"></script><sc",
-    "next/static/chunks/main-4b93d18a550eaecf.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/pages/_app-f395867254a100be.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/a86620fd-d73d5e11a5f4054d.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/07c2d338-8295c4e04d4f3984.js\" defer=\"\"></script><scri",
-    "/static/chunks/pages/_app-f395867254a100be.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/a86620fd-d73d5e11a5f4054d.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/07c2d338-8295c4e04d4f3984.js\" defer=\"\"></script><script src=\"https://cdn.getro.com/assets/_next/static/chunks/8230-9c30c4abba160dbc.js\" defer=\"\"></script><script s"
-   ]
-  },
-  {
-   "url": "https://jobs.lsvp.com/jobs",
-   "status": 200,
-   "type": "text/html; charset=utf-8",
-   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\" />\n        <meta name=\"keywords\" content=\"Consider, Talent Sourcing, Recruiting\" />\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n        <title>Jobs at Lightspeed Venture Partners Companies | Lightspeed Venture Partners</title><meta property=\"og:title\" content=\"Jobs at Lightspeed Venture Partners Companies | Lightspeed Venture Partners\"></meta>\n        <meta name=\"description\" content=\"Jobs at Lightspeed Venture Partners Companies | Lightspeed Venture Partners\"></meta><meta property=\"og:description\" content=\"Jobs at Lightspeed Venture Partners Companies | Lightspeed Venture Partners\"></meta>\n        <link rel=\"apple-touch-icon\" href=\"/static/images/boards/icons/lightspeed-touch-icon.png\">\n        <link rel=\"icon\" type=\"image/png\" href=\"/static/images/boards/icons/lightspeed-favicon.png\" />\n        <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css?family=Lato:300,300i,400i,400,700,900\" />\n        <link rel=\"stylesheet\" href=\"/mendel/bWVuZGVsAgAAkwD_WQDGx_p4CT7Xvcq_8vUrCKfyQ9PZQg/boards-styles\" />\n        <meta name=\"twitter:card\" content=\"summary_large_image\"/>\n<meta property=\"og:image\" content=\"https://consider.com/static/images/boards/social/lightspeed.png\" />\n<meta property=\"og:image:width\" content=\"1200\" />\n<meta property=\"og:image:height\" content=\"630\" />\n        <meta property=\"",
-   "links": [
-    "http://browsehappy.com/",
-    "http://www.w3.org/2000/svg",
-    "https://consider.com/legal/privacy",
-    "https://consider.com/legal/terms",
-    "https://consider.com/static/images/boards/social/lightspeed.p",
-    "https://developers.google.com/tag-manager/devguide",
-    "https://fonts.googleapis.com/css",
-    "https://gaming.lsvp.com/",
-    "https://lighthouse.lsvp.com/user/login",
-    "https://lsvp.com/",
-    "https://lsvp.com/about",
-    "https://lsvp.com/companies",
-    "https://lsvp.com/events",
-    "https://lsvp.com/founder-experience",
-    "https://lsvp.com/global-presence",
-    "https://lsvp.com/launch",
-    "https://lsvp.com/lightspeed-team",
-    "https://lsvp.com/research-ai",
-    "https://lsvp.com/stories",
-    "https://product.consider.com/ctc/talent-circle",
-    "https://services.sungarddx.com/LogOn/2947033",
-    "https://twitter.com/lightspeedvp",
-    "https://www.facebook.com/Lightspeed",
-    "https://www.googletagmanager.com/gtm.js",
-    "https://www.instagram.com/lightspeed/",
-    "https://www.linkedin.com/company/lightspeed-venture-partners",
-    "https://www.tiktok.com/",
-    "https://www.youtube.com/"
-   ],
-   "mentions": [
-    ".4.3 1.1-.1 1.4L4 4.8l-3.6-3C-.1 1.4-.1.8.2.4z\"></path></g></svg></div></button></div></div><div class=\"job-list-controls-footer\"><div class=\"job-list-footer-controls-left\"><input type=\"checkbox\" id=\"Internships only\" class=\"boards-toggle-input\"/><label for=\"Internships only\" class=\"boards-toggle internships-only-toggle\"><span class=\"boards-toggle-track\"><span class=\"boards-toggle-thumb\"></span></",
-    "</svg></div></button></div></div><div class=\"job-list-controls-footer\"><div class=\"job-list-footer-controls-left\"><input type=\"checkbox\" id=\"Internships only\" class=\"boards-toggle-input\"/><label for=\"Internships only\" class=\"boards-toggle internships-only-toggle\"><span class=\"boards-toggle-track\"><span class=\"boards-toggle-thumb\"></span></span><span class=\"boards-toggle-text\">Internships only</spa",
-    "lass=\"job-list-controls-footer\"><div class=\"job-list-footer-controls-left\"><input type=\"checkbox\" id=\"Internships only\" class=\"boards-toggle-input\"/><label for=\"Internships only\" class=\"boards-toggle internships-only-toggle\"><span class=\"boards-toggle-track\"><span class=\"boards-toggle-thumb\"></span></span><span class=\"boards-toggle-text\">Internships only</span></label><span class=\"remote-only-togg",
-    "-input\"/><label for=\"Internships only\" class=\"boards-toggle internships-only-toggle\"><span class=\"boards-toggle-track\"><span class=\"boards-toggle-thumb\"></span></span><span class=\"boards-toggle-text\">Internships only</span></label><span class=\"remote-only-toggle\"><span>Remote options<!-- --> </span><span class=\"inline-tray\"><button type=\"button\" class=\"inline-tray-toggle\">All jobs<svg class=\"inlin",
-    "el\":\"Senior Director\\u002FDirector\",\"value\":\"director\"},{\"label\":\"SVP\\u002FVP\",\"value\":\"vp\"},{\"label\":\"C-level\\u002FExecutive\",\"value\":\"executive\"}]},{\"label\":\"Non-managerial Jobs\",\"items\":[{\"label\":\"Intern\",\"value\":\"intern\"},{\"label\":\"Junior\",\"value\":\"junior\"},{\"label\":\"Mid\",\"value\":\"mid\"},{\"label\":\"Senior\",\"value\":\"senior\"},{\"label\":\"Expert\",\"value\":\"expert\"}]}]},\"desiredTitle\":{\"label\":\"Ideal t",
-    "tor\\u002FDirector\",\"value\":\"director\"},{\"label\":\"SVP\\u002FVP\",\"value\":\"vp\"},{\"label\":\"C-level\\u002FExecutive\",\"value\":\"executive\"}]},{\"label\":\"Non-managerial Jobs\",\"items\":[{\"label\":\"Intern\",\"value\":\"intern\"},{\"label\":\"Junior\",\"value\":\"junior\"},{\"label\":\"Mid\",\"value\":\"mid\"},{\"label\":\"Senior\",\"value\":\"senior\"},{\"label\":\"Expert\",\"value\":\"expert\"}]}]},\"desiredTitle\":{\"label\":\"Ideal title\",\"cardLabel\""
-   ]
-  },
-  {
-   "url": "https://www.ycombinator.com/companies/heyclicky/jobs",
-   "status": 200,
-   "type": "text/html; charset=utf-8",
-   "head": "<!DOCTYPE html><html lang=\"en\"><head><title>Jobs at HeyClicky | Y Combinator</title><meta name=\"csrf-param\" content=\"authenticity_token\" />\n<meta name=\"csrf-token\" content=\"C-Ahr0IKEFWGEB1YZGF0mJBU8pOJqjdiEbiJFm0jMB4_j_GbOyD5TYRE0xIb2698l5LLaoH2BBy9yu7pwF3HUA\" /><meta charset=\"utf-8\" /><meta content=\"IE=edge;chrome=1\" http-equiv=\"X-UA-Compatible\" /><script nonce=\"3fsD3Am2XpW9RSuUFBNfng==\">(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){\n(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),\nm=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)\n})(window,document,'script','//www.google-analytics.com/analytics.js','ga');\n\nga('create', 'UA-51714649-1', 'auto');\nga('require', 'linkid', 'linkid.js');\nga('send', 'pageview');\n\nfunction parseUrl(url){\n  var a = document.createElement('a');\n  a.href = url;\n  return {\n    href: a.href,\n    host: a.host || location.host,\n    port: ('0' === a.port || '' === a.port) ? port(a.protocol) : a.port,\n    hash: a.hash,\n    hostname: a.hostname || location.hostname,\n    pathname: a.pathname.charAt(0) != '/' ? '/' + a.pathname : a.pathname,\n    protocol: !a.protocol || ':' == a.protocol ? location.protocol : a.protocol,\n    search: a.search,\n    query: a.search.slice(1)\n  };\n};\n\nfunction canonical() {\n  var tags = document.getElementsByTagName('link');\n  for (var i = 0, tag; tag = tags[i]; i++) {\n    if (tag.getAttribute('rel') === 'canonical') {\n      return tag.getAttr",
+   "head": "<!DOCTYPE html><html lang=\"en\"><head><title>Marketing jobs at Y Combinator startups | Y Combinator</title><meta name=\"csrf-param\" content=\"authenticity_token\" />\n<meta name=\"csrf-token\" content=\"F-N5fhdTUfZXjUlVb_28kBYLhW1pQM0gIYomKNMwJnnTdtQRWsZuz4A-cB9WDqimPhMdHg1C_dLn-10lWwwHFQ\" /><meta charset=\"utf-8\" /><meta content=\"IE=edge;chrome=1\" http-equiv=\"X-UA-Compatible\" /><script nonce=\"B+6TcHgwwajKbOmjB1N+FA==\">(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){\n(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),\nm=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)\n})(window,document,'script','//www.google-analytics.com/analytics.js','ga');\n\nga('create', 'UA-51714649-1', 'auto');\nga('require', 'linkid', 'linkid.js');\nga('send', 'pageview');\n\nfunction parseUrl(url){\n  var a = document.createElement('a');\n  a.href = url;\n  return {\n    href: a.href,\n    host: a.host || location.host,\n    port: ('0' === a.port || '' === a.port) ? port(a.protocol) : a.port,\n    hash: a.hash,\n    hostname: a.hostname || location.hostname,\n    pathname: a.pathname.charAt(0) != '/' ? '/' + a.pathname : a.pathname,\n    protocol: !a.protocol || ':' == a.protocol ? location.protocol : a.protocol,\n    search: a.search,\n    query: a.search.slice(1)\n  };\n};\n\nfunction canonical() {\n  var tags = document.getElementsByTagName('link');\n  for (var i = 0, tag; tag = tags[i]; i++) {\n    if (tag.getAttribute('rel') === 'canonical') {\n  ",
    "links": [
     "http://www.w3.org/2000/svg",
     "https://account.ycombinator.com",
@@ -978,10 +494,48 @@
     "https://account.ycombinator.com/authenticate",
     "https://app.posthog.com",
     "https://apply.ycombinator.com",
-    "https://bookface-images.s3.amazonaws.com/logos/567a421ebf9f748c86be7169544947fdcb",
-    "https://bookface-images.s3.amazonaws.com/small_logos/64ec16230f1dd8e0dac5872dd520",
-    "https://bookface-images.s3.us-west-2.amazonaws.com/logos/567a421ebf9f748c86be7169544947fdcb",
+    "https://bookface-images.s3.amazonaws.com/small_logos/01f2ed9f6b2573e18e28f42a8c26",
+    "https://bookface-images.s3.amazonaws.com/small_logos/0586276952946e7eb368770c1670",
+    "https://bookface-images.s3.amazonaws.com/small_logos/0e36b8395f7d2041a4dee857e320",
+    "https://bookface-images.s3.amazonaws.com/small_logos/16284384d06d6162a400238a8b4e",
+    "https://bookface-images.s3.amazonaws.com/small_logos/170a38c5489e5546c20519b88a72",
+    "https://bookface-images.s3.amazonaws.com/small_logos/1b1aed7099a4bf552ddb400d14fc",
+    "https://bookface-images.s3.amazonaws.com/small_logos/1beab1ed6c93966e61bb46b319be",
+    "https://bookface-images.s3.amazonaws.com/small_logos/1f29cfaa35ab3e5d69c3ad18e07f",
+    "https://bookface-images.s3.amazonaws.com/small_logos/295a828c811272d963b3ebd52d4f",
+    "https://bookface-images.s3.amazonaws.com/small_logos/2e739bf439400b44a89bc15e023c",
+    "https://bookface-images.s3.amazonaws.com/small_logos/2f7369d2ab1e0977978b9b94c89d",
+    "https://bookface-images.s3.amazonaws.com/small_logos/32c3e67d3146d4db5470d6b6731c",
+    "https://bookface-images.s3.amazonaws.com/small_logos/428feb2a5e495458be88abd1793e",
+    "https://bookface-images.s3.amazonaws.com/small_logos/5720d48d89fcdf16b2887231b425",
+    "https://bookface-images.s3.amazonaws.com/small_logos/6ab459fbbd7388fc0c0bce2a0543",
+    "https://bookface-images.s3.amazonaws.com/small_logos/75a10846675d9542c49737fd4555",
+    "https://bookface-images.s3.amazonaws.com/small_logos/7a94c5b6ca35db4a8ecda083bd02",
+    "https://bookface-images.s3.amazonaws.com/small_logos/7d66896afcf3127a39f735586c48",
+    "https://bookface-images.s3.amazonaws.com/small_logos/7f2575793e5340c7b238109e6ddb",
+    "https://bookface-images.s3.amazonaws.com/small_logos/86fe89dc40132aeb8f280105ad16",
+    "https://bookface-images.s3.amazonaws.com/small_logos/8f66899a62764756d799d5abc511",
+    "https://bookface-images.s3.amazonaws.com/small_logos/90694f4bdb7eb8f17b02f85faee3",
+    "https://bookface-images.s3.amazonaws.com/small_logos/959f8b12f65c728c10162e5fc682",
+    "https://bookface-images.s3.amazonaws.com/small_logos/98b76c25c75fac04ce234cc570b0",
+    "https://bookface-images.s3.amazonaws.com/small_logos/9e401a97dde3f7f88aeada95e5e8",
+    "https://bookface-images.s3.amazonaws.com/small_logos/a2dfb2adf611e11737fa14a1b9b4",
+    "https://bookface-images.s3.amazonaws.com/small_logos/a7d5b43cf42b46a6425da47dbd16",
+    "https://bookface-images.s3.amazonaws.com/small_logos/af60ab7f35a66c928467a7fc0641",
+    "https://bookface-images.s3.amazonaws.com/small_logos/b5efb6e4dabd2976ede40db2ef12",
+    "https://bookface-images.s3.amazonaws.com/small_logos/bb78f80434f450bb2cb261fa10cb",
+    "https://bookface-images.s3.amazonaws.com/small_logos/c2ca1df60e855a6b8cfddd28d710",
+    "https://bookface-images.s3.amazonaws.com/small_logos/c83e10451bd21c42a36788ca9798",
+    "https://bookface-images.s3.amazonaws.com/small_logos/d03c30b0113defcc8d68006b720c",
+    "https://bookface-images.s3.amazonaws.com/small_logos/d10be62025bd08a71a16a6b40cd4",
+    "https://bookface-images.s3.amazonaws.com/small_logos/d3f982deac62cf40f505362f3a64",
+    "https://bookface-images.s3.amazonaws.com/small_logos/e5465f36b202134eec8628c9e4cf",
+    "https://bookface-images.s3.amazonaws.com/small_logos/e6ef13c2cf09acf6a7b852519447",
+    "https://bookface-images.s3.amazonaws.com/small_logos/e8f02178e3ddf46bafbfb385e35e",
+    "https://bookface-images.s3.amazonaws.com/small_logos/fba2fe192898aad8d25d7bcb8cef",
+    "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615b",
     "https://bookface-static.ycombinator.com/assets/blog-54db898b518e809d1aaeaacf7e7c",
+    "https://bookface-static.ycombinator.com/assets/waas/slideshow/airbnb-2884cb23f0f",
     "https://bookface-static.ycombinator.com/assets/ycdc/favicon-c8a914eeeba9fe6f7a86",
     "https://bookface-static.ycombinator.com/vite",
     "https://bookface-static.ycombinator.com/vite/assets/AccessDeniedFlashSerializer-",
@@ -1233,110 +787,120 @@
     "https://bookface-static.ycombinator.com/vite/assets/dist-QcdJOrql.js",
     "https://bookface-static.ycombinator.com/vite/assets/dist-R5ZiHN0V.js",
     "https://bookface-static.ycombinator.com/vite/assets/dist-SQ2PYMhf.js",
-    "https://bookface-static.ycombinator.com/vite/assets/dist-SfC7briO.js",
-    "https://bookface-static.ycombinator.com/vite/assets/dist-ZX-n0DDT.js",
-    "https://bookface-static.ycombinator.com/vite/assets/dist-nkAxwm1H.js",
-    "https://bookface-static.ycombinator.com/vite/assets/dist-s7Sqrlys.js",
-    "https://bookface-static.ycombinator.com/vite/assets/dist-yEJMv5ai.js",
-    "https://bookface-static.ycombinator.com/vite/assets/dist-z0A6dFP2.js",
-    "https://bookface-static.ycombinator.com/vite/assets/editor-Cc7aQvRQ.css",
-    "https://bookface-static.ycombinator.com/vite/assets/emotion-is-prop-valid.esm-Dc",
-    "https://bookface-static.ycombinator.com/vite/assets/emotion-react-jsx-runtime.br",
-    "https://bookface-static.ycombinator.com/vite/assets/emotion-react.browser.esm-YV",
-    "https://bookface-static.ycombinator.com/vite/assets/emotion-styled.browser.esm-F",
-    "https://bookface-static.ycombinator.com/vite/assets/en-US-DXPGn5dg.js",
-    "https://bookface-static.ycombinator.com/vite/assets/endOfDay-CgY-Q_A_.js",
-    "https://bookface-static.ycombinator.com/vite/assets/endOfMonth-CHBI0O3-.js",
-    "https://bookface-static.ycombinator.com/vite/assets/endOfWeek-73yX7Y1b.js",
-    "https://bookface-static.ycombinator.com/vite/assets/envelope-xpG9VIrC.js",
-    "https://bookface-static.ycombinator.com/vite/assets/errors-CtuDDguI.js",
-    "https://bookface-static.ycombinator.com/vite/assets/errors-R6Y1m3XI.js",
-    "https://bookface-static.ycombinator.com/vite/assets/es-DGL-GNlQ.js",
-    "https://bookface-static.ycombinator.com/vite/assets/es-j7JCAMpp.js",
-    "https://bookface-static.ycombinator.com/vite/assets/es2015-Dz3qidRy.js",
-    "https://bookface-static.ycombinator.com/vite/assets/esm-CGR4lgJj.js",
-    "https://bookface-static.ycombinator.com/vite/assets/esm-CPFVjFun.js",
-    "https://bookface-static.ycombinator.com/vite/assets/esm-Idulr6QS.js",
-    "https://bookface-static.ycombinator.com/vite/assets/eventemitter3-XyUiqLdl.js",
-    "https://bookface-static.ycombinator.com/vite/assets/exports-Y-0yA49D.js",
-    "https://bookface-static.ycombinator.com/vite/assets/extends-CvVTau-c.js",
-    "https://bookface-static.ycombinator.com/vite/assets/extends-To_WgASY.js",
-    "https://bookface-static.ycombinator.com/vite/assets/fast-deep-equal-gvnWOPqA.js",
-    "https://bookface-static.ycombinator.com/vite/assets/fetchNetworkErrors-COggoeCJ.",
-    "https://bookface-static.ycombinator.com/vite/assets/floating-CWOtNlrv.js",
-    "https://bookface-static.ycombinator.com/vite/assets/floating-ui.dom-D-DhHX9p.js",
-    "https://bookface-static.ycombinator.com/vite/assets/floating-ui.react-dom-BXF4D5",
-    "https://bookface-static.ycombinator.com/vite/assets/floating-ui.utils.dom-BrMXAL",
-    "https://bookface-static.ycombinator.com/vite/assets/formFields-DZXzsh5X.js",
-    "https://bookface-static.ycombinator.com/vite/assets/format-DcJKyGp_.js",
-    "https://bookface-static.ycombinator.com/vite/assets/formatDistance-D2atTZIA.js",
-    "https://bookface-static.ycombinator.com/vite/assets/formatDistanceStrict-CF5lqB0",
-    "https://bookface-static.ycombinator.com/vite/assets/formatDistanceToNow-BcEPvfX8"
+    "https://bookface-static.ycombinator.com/vite/assets/dist-SfC7briO.js"
    ],
    "mentions": [
-    "inator.com/vite/assets/differenceInMonths-BNGqqGNh.js\" as=\"script\" crossorigin=\"\" nonce=\"3fsD3Am2XpW9RSuUFBNfng==\">\n<link rel=\"modulepreload\" href=\"https://bookface-static.ycombinator.com/vite/assets/getRoundingMethod-Cdtrc3EH.js\" as=\"script\" crossorigin=\"\" nonce=\"3fsD3Am2XpW9RSuUFBNfng==\">\n<link rel=\"modulepreload\" href=\"https://bookface-static.ycombinator.com/vite/assets/differenceInMilliseconds",
-    "bcaf8a7b9e7bd5951c83c18c188ff8e55aeb0348db4983e37786\"/><link rel=\"preload\" as=\"image\" href=\"/images/social/x-logo.svg\"/><div id=\"WaasShowJobsPage-react-component-346bc0fb-8a96-4101-9ca5-49270dd9933f\" data-page=\"{&quot;component&quot;:&quot;WaasShowJobsPage&quot;,&quot;props&quot;:{&quot;currentUser&quot;:null,&quot;publicFounderProfilesEnabled&quot;:true,&quot;company&quot;:{&quot;id&quot;:31574,&",
-    ";applyDeadlineShort&quot;:&quot;November  2&quot;,&quot;ycdcRetroMode&quot;:false,&quot;topCompaniesPreviewAllowed&quot;:false,&quot;accountUrl&quot;:&quot;https://account.ycombinator.com&quot;,&quot;internalRoot&quot;:null,&quot;bookfaceRoot&quot;:&quot;https://bookface.ycombinator.com&quot;,&quot;applyRoot&quot;:&quot;https://apply.ycombinator.com&quot;,&quot;investorsRoot&quot;:&quot;https://in"
+    "inator.com/vite/assets/differenceInMonths-BNGqqGNh.js\" as=\"script\" crossorigin=\"\" nonce=\"B+6TcHgwwajKbOmjB1N+FA==\">\n<link rel=\"modulepreload\" href=\"https://bookface-static.ycombinator.com/vite/assets/getRoundingMethod-Cdtrc3EH.js\" as=\"script\" crossorigin=\"\" nonce=\"B+6TcHgwwajKbOmjB1N+FA==\">\n<link rel=\"modulepreload\" href=\"https://bookface-static.ycombinator.com/vite/assets/differenceInMilliseconds",
+    "as=\"image\" href=\"https://bookface-images.s3.amazonaws.com/small_logos/01f2ed9f6b2573e18e28f42a8c260ee15a0a777a.png\"/><div id=\"WaasJobListingsPage-react-component-79c4edc3-966b-461f-80e1-4e53861fe20d\" data-page=\"{&quot;component&quot;:&quot;WaasJobListingsPage&quot;,&quot;props&quot;:{&quot;debugInfo&quot;:null,&quot;createProfileUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue",
+    "quot;most_active_only&quot;:true,&quot;slug&quot;:&quot;local&quot;},&quot;jobCategory&quot;:&quot;marketing&quot;,&quot;jobPostings&quot;:[{&quot;id&quot;:100479,&quot;title&quot;:&quot;Social Media Intern&quot;,&quot;url&quot;:&quot;/companies/loopfour/jobs/j8cWw7Z-social-media-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workata",
+    "egory&quot;:&quot;marketing&quot;,&quot;jobPostings&quot;:[{&quot;id&quot;:100479,&quot;title&quot;:&quot;Social Media Intern&quot;,&quot;url&quot;:&quot;/companies/loopfour/jobs/j8cWw7Z-social-media-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D100479&amp;defaults%5BsignUpActive%5D",
+    "F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D100479&amp;defaults%5BsignUpActive%5D=true&quot;,&quot;location&quot;:&quot;Remote (US)&quot;,&quot;askUs&quot;:false,&quot;type&quot;:&quot;Internship&quot;,&quot;role&quot;:&quot;marketing&quot;,&quot;roleSpecificType&quot;:null,&quot;prettyRole&quot;:&quot;Marketing&quot;,&quot;salaryRange&quot;:&quot;$25 / hourly&quot;,&quot;equityRang",
+    "om%2Fapplication%3Fsignup_job_id%3D108064&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=833&quot;},{&quot;id&quot;:125381,&quot;title&quot;:&quot;Copywriting and Content Creation Intern&quot;,&quot;url&quot;:&quot;/companies/cityfurnish/jobs/LgtpdoE-copywriting-and-content-creation-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=ht",
+    "y%5D=833&quot;},{&quot;id&quot;:125381,&quot;title&quot;:&quot;Copywriting and Content Creation Intern&quot;,&quot;url&quot;:&quot;/companies/cityfurnish/jobs/LgtpdoE-copywriting-and-content-creation-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D125381&amp;defaults%5BsignUpActive%5D",
+    "application%3Fsignup_job_id%3D125381&amp;defaults%5BsignUpActive%5D=true&quot;,&quot;location&quot;:&quot;Gurugram, HR, IN / Gurugram, Haryana, IN&quot;,&quot;askUs&quot;:false,&quot;type&quot;:&quot;Internship&quot;,&quot;role&quot;:&quot;marketing&quot;,&quot;roleSpecificType&quot;:null,&quot;prettyRole&quot;:&quot;Marketing&quot;,&quot;salaryRange&quot;:&quot;₹15K - ₹18K INR / monthly&quot;,&qu",
+    "ps%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D123900&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=30063&quot;},{&quot;id&quot;:110901,&quot;title&quot;:&quot;Intern - Growth &amp; Partnerships&quot;,&quot;url&quot;:&quot;/companies/olympian-motors/jobs/8OmhQnt-intern-growth-partnerships&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authe",
+    "=true&amp;defaults%5Bwaas_company%5D=30063&quot;},{&quot;id&quot;:110901,&quot;title&quot;:&quot;Intern - Growth &amp; Partnerships&quot;,&quot;url&quot;:&quot;/companies/olympian-motors/jobs/8OmhQnt-intern-growth-partnerships&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D110901&amp;defaul",
+    "2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D110901&amp;defaults%5BsignUpActive%5D=true&quot;,&quot;location&quot;:&quot;Irvine, CA, US&quot;,&quot;askUs&quot;:true,&quot;type&quot;:&quot;Internship&quot;,&quot;role&quot;:&quot;marketing&quot;,&quot;roleSpecificType&quot;:null,&quot;prettyRole&quot;:&quot;Marketing&quot;,&quot;salaryRange&quot;:&quot;&quot;,&quot;equityRange&quot;:&quo",
+    "F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D105462&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=29042&quot;},{&quot;id&quot;:106317,&quot;title&quot;:&quot;Growth Intern — Run Autonomous Businesses&quot;,&quot;url&quot;:&quot;/companies/deep24/jobs/HkRxr8x-growth-intern-run-autonomous-businesses&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/a",
+    "&amp;defaults%5Bwaas_company%5D=29042&quot;},{&quot;id&quot;:106317,&quot;title&quot;:&quot;Growth Intern — Run Autonomous Businesses&quot;,&quot;url&quot;:&quot;/companies/deep24/jobs/HkRxr8x-growth-intern-run-autonomous-businesses&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D106317&amp;",
+    "F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D106317&amp;defaults%5BsignUpActive%5D=true&quot;,&quot;location&quot;:&quot;Remote (US)&quot;,&quot;askUs&quot;:false,&quot;type&quot;:&quot;Internship&quot;,&quot;role&quot;:&quot;marketing&quot;,&quot;roleSpecificType&quot;:null,&quot;prettyRole&quot;:&quot;Marketing&quot;,&quot;salaryRange&quot;:&quot;$25 / hourly&quot;,&quot;equityRang",
+    "p.com%2Fapplication%3Fsignup_job_id%3D81105&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27874&quot;},{&quot;id&quot;:85242,&quot;title&quot;:&quot;Influencer &amp; Partnerships Intern&quot;,&quot;url&quot;:&quot;/companies/hapi/jobs/L4UfwQN-influencer-partnerships-intern&quot;,&quot;applyUrl&quot;:&quot;https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww."
    ]
   },
   {
-   "url": "https://wmegrp.com/careers",
-   "status": 403,
-   "location": null,
-   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-29GZuv4giFeWiEounVwgox&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges"
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/cursor",
-   "status": 404,
-   "location": null,
-   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n    <meta name=\"theme-color\" content=\"#473BCE\">\n    <meta name=\"csp-nonce\" id=\"csp-nonce\" content=\"zidiMm6BXJa7NGtV7Vb3TUvpKhSy6ur5B3Cwt7xkJ38\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"https://cdn.ashbyprd.com/cdn_assets/8afd7bd4524a8005ee23753036edb6c200e1db43/favicon.svg\">\n    <link rel=\"icon\" type=\"image/png\" href=\"https://cdn.ashbyprd.com/cdn_assets/8afd7bd4524a8005ee23753036edb6c200e1db43/favicon.png\" sizes=\"192x192\">\n    <"
-  },
-  {
-   "url": "https://cursor.com/careers",
+   "url": "https://www.heyclicky.com/careers",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "head": "<!DOCTYPE html><html data-dpl-id=\"dpl_z3zdpDoQjRqAQBvLngE2g62sCuAt\" lang=\"en-US\" data-os=\"mac\" data-device=\"default\" class=\"Sj65MG_variable OVgmOq_variable -Zg_XW_variable n0j89q_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/marketing-static/_next/static/immutable/chunks/41ysd8q4l75zg.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/marketing-static/_next/static/immutable/chunks/2p53yg18h6r7u.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/marketing-static/_next/static/immutable/chunks/3hh7vol9e777l.js\"/><script src=\"/marketing-static/_next/static/immutable/chunks/2z23jpardwp96.js\" async=\"\"></script><script src=\"/marketing-static/_next/static/immutable/chunks/0_bmfnaq_3k16.js\" async=\"\"></script><script src=\"/marketing-static/_next/static/immutable/chunks/00hkzzq7t1ilz.js\" async=\"\"></script><script src=\"/marketing-static/_next/static/immutable/chunks/turbopack-44f2pawupxu4m.js\" async=\"\"></script><script src=\"/marketing-static/_next/static/immutable/chunks/0l5zl0fqjhni2.js\" async=\"\"></script><script src=\"/marketing-static/_next/static/immutable/chunks/18u5fbq21thtt.js\" async=\"\"></script><script src=\"/marketing-static/_next/static/immutable/chunks/0pgvphigz-akw.js\" async=\"\"></script><script src=\"/marketing-static/_next/static/immutable/chunks/2_uf3hrg7haew.js\" async=\"\"></script><script src=\"/marketing-static/_next/static/immutable/chunks/1",
+   "head": "<!DOCTYPE html><html data-dpl-id=\"dpl_9anAXvk6Ud4NNmq3iELekJzatcjm\" lang=\"en\" class=\"_0bjUvq_variable Gb1_vG_variable PQFJYW_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/immutable/media/797e433ab948586e-s.p.1v5bejj26fx9h.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/immutable/media/7ebf22b5a21034f8-s.p.3strvg7o-g5v2.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/immutable/media/83afe278b6a6bb3c-s.p.45535valc9rzk.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" as=\"image\" href=\"/assets/nav-wifi.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/status-check.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/nav-headphones.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/status-nowplaying.avif\"/><link rel=\"preload\" as=\"image\" href=\"/assets/nav-play.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/nav-bluetooth.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/status-headphones.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/nav-control-center.png\"/><link rel=\"preload\" as=\"image\" href=\"/assets/win-close.png\"/><link rel=\"preload\" as=\"image\" href=\"/assets/win-min.png\"/><link rel=\"stylesheet\" href=\"/_next/static/immutable/chunks/15yj80rs5sjw4.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/immutable/chunks/0iqvvfv77bnsr.css\" data-precedence",
    "links": [
-    "http://www.w3.org/1999/xlink",
     "http://www.w3.org/2000/svg",
-    "https://0ay7zb.cursor.com/analytics/loader-v1.js",
-    "https://anysphere.inc",
-    "https://anysphere.inc/",
-    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
-    "https://cursor.com",
-    "https://cursor.com/",
-    "https://cursor.com/an/5NFOPZQoiC99Q/",
-    "https://cursor.com/an/UfoPFiz3bKlZcL0x/",
-    "https://cursor.com/careers",
-    "https://cursor.com/cn/careers",
-    "https://cursor.com/contact-sales",
-    "https://cursor.com/de/careers",
-    "https://cursor.com/es/careers",
-    "https://cursor.com/fr/careers",
-    "https://cursor.com/help",
-    "https://cursor.com/hi/careers",
-    "https://cursor.com/ja/careers",
-    "https://cursor.com/ko/careers",
-    "https://cursor.com/learn",
-    "https://cursor.com/marketplace",
-    "https://cursor.com/metrics/",
-    "https://cursor.com/pt-BR/careers",
-    "https://cursor.com/zh-Hant/careers",
-    "https://forum.cursor.com/",
-    "https://github.com/cursor",
-    "https://grok.com/product/build",
-    "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png",
-    "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/uploads/careers-at-cursor.png",
-    "https://runtime2.gtx.dev",
-    "https://schema.org",
-    "https://status.cursor.com/",
-    "https://www.googletagmanager.com/ns.html",
-    "https://www.linkedin.com/company/cursorai",
+    "https://github.com/farzaa/clicky-releases/releases/latest/d",
+    "https://instagram.com/_heyclicky",
+    "https://px.ads.linkedin.com/collect/",
+    "https://www.facebook.com/tr",
+    "https://www.googletagmanager.com/gtag/js",
+    "https://www.heyclicky.com/careers",
+    "https://www.heyclicky.com/opengraph-image.jpg",
+    "https://www.linkedin.com/company/heyclicky",
     "https://www.youtube.com/",
-    "https://x.ai/bot",
-    "https://x.com/cursor_ai"
+    "https://x.com/heyclicky"
    ],
-   "mentions": []
+   "mentions": [
+    "\" type=\"button\"><div class=\"gloss no-drag\"></div><span>reach out</span></button></div><div class=\"job-divider\" aria-hidden=\"true\"></div><div class=\"job-row\"><div class=\"job-info\"><p class=\"job-title\">intern</p><p class=\"job-blurb\">ship real stuff with us for a few months.</p><div class=\"job-meta\"><span>sf / remote</span><i class=\"job-dot\"></i><span>internship</span></div></div><button class=\"btn m",
+    "-row\"><div class=\"job-info\"><p class=\"job-title\">intern</p><p class=\"job-blurb\">ship real stuff with us for a few months.</p><div class=\"job-meta\"><span>sf / remote</span><i class=\"job-dot\"></i><span>internship</span></div></div><button class=\"btn mac grey-edge job-apply\" type=\"button\"><div class=\"gloss no-drag\"></div><span>reach out</span></button></div><div class=\"job-divider\" aria-hidden=\"true\""
+   ]
+  },
+  {
+   "url": "https://careers.endeavor.org/jobs.rss",
+   "status": 200,
+   "type": "application/rss+xml; charset=utf-8",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:tt=\"https://teamtailor.com/locations\">\n  <channel>\n    <title>Endeavor</title>\n    <description>Open Roles</description>\n    <link>https://careers.endeavor.org/jobs</link>\n    <item>\n      <title>Senior Events &amp; Programs Manager</title>\n      <description>&lt;h3&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;At Endeavor, we back the founders who will define the next decade of Ukraine's economy – not incrementally, and not from the sidelines.&lt;/p&gt;&lt;p&gt;Events are where that work becomes visible. A dinner for 30 in London, a networking evening for 300 in New York, a week-long program of connected sessions, company visits and evenings in California. This is where founders meet the investors, mentors and peers who change their trajectory, and where the world sees what Ukrainian tech is made of.&lt;/p&gt;&lt;p&gt;You'll own our events calendar and manage a small events team, from the first brief to the final retro. No two events run the same way: each has a different city, audience and goal. Success isn't measured in events delivered. It's measured in what happens in the room – a deal started, a new Endeavor Entrepreneur, a founder who finally meets the right investor – and in a network that plans its calendar around us.&lt;/p&gt;&lt;p&gt;We're looking for a hands-on operator with a sharp eye and steady nerves. You can move from strategy to the loading dock without losing a step, and you",
+   "links": [
+    "https://betakit.com/koho-becomes-canadas-latest-unicorn-foll",
+    "https://betakit.com/nesto-secures-nearly-1-5-billion-valuati",
+    "https://canada.endeavor.org/",
+    "https://careers.endeavor.org/departments/global-summer-internship-pro",
+    "https://careers.endeavor.org/jobs",
+    "https://careers.endeavor.org/jobs/3735019-endeavor-internships-mexico",
+    "https://careers.endeavor.org/jobs/7009255-senior-associate-entreprene",
+    "https://careers.endeavor.org/jobs/7652902-manager-entrepreneur-experi",
+    "https://careers.endeavor.org/jobs/7761411-global-events-manager",
+    "https://careers.endeavor.org/jobs/7914510-manager-entrepreneur-experi",
+    "https://careers.endeavor.org/jobs/8170637-senior-associate-manager-en",
+    "https://careers.endeavor.org/jobs/8198914-marcom-events-associate",
+    "https://careers.endeavor.org/jobs/8519996-manager-entrepreneur-experi",
+    "https://careers.endeavor.org/jobs/8554509-associate-de-comunidade-com",
+    "https://careers.endeavor.org/jobs/8559457-gerente-de-parcerias",
+    "https://careers.endeavor.org/jobs/8611848-entrepreneurs-experience-an",
+    "https://careers.endeavor.org/jobs/8646239-especialista-de-negocios",
+    "https://careers.endeavor.org/jobs/8684749-alumni-network-associate-pe",
+    "https://careers.endeavor.org/jobs/8779822-analyst-entrepreneur-experi",
+    "https://careers.endeavor.org/jobs/8783053-internal-communications-int",
+    "https://careers.endeavor.org/jobs/8831978-senior-events-programs-mana",
+    "https://drive.google.com/file/d/1QNvcaafzqw8ktHKueKACg8Wan2BR9KPO",
+    "https://endeavor.org/2026-global-events/",
+    "https://endeavor.org/about-us/",
+    "https://endeavor.org/stories/the-next-wave-of-ai-will-come-fr",
+    "https://endeavor.org/success-stories/",
+    "https://endeavor.org/wp-content/uploads/dlm_uploads/2024/03/2",
+    "https://endeavorcatalyst.docsend.com/view/5azqpyki39nbtqpe",
+    "https://growsari.com/",
+    "https://images.teamtailor-cdn.com/images/s3/teamtailor-production/original",
+    "https://multipliereffect.endeavor.org/",
+    "https://teamtailor.com/locations",
+    "https://techcrunch.com/2021/07/19/colombian-on-demand-delivery-",
+    "https://tonikbank.com/",
+    "https://www.forbes.com/sites/yessarrosendar/2022/04/20/malaysia",
+    "https://www.generalatlantic.com/media-article/jobber-raises-100-million-",
+    "https://www.inteluck.com/",
+    "https://www.linkedin.com/in/sashsabadan/",
+    "https://www.linkedin.com/in/sviatsviatnenko",
+    "https://www.ny.gov/new-york-states-minimum-wage/new-york-st",
+    "https://www.youtube.com/watch"
+   ],
+   "mentions": [
+    "t;h3&gt;&lt;strong&gt;Location&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;Being based in Kyiv matters for this role – it's where the relationships, the team, and the moments that count actually happen. Expect international travel at least once a quarter for our events abroad.&lt;/p&gt;&lt;h3&gt;&lt;strong&gt;Who you are&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;We don't just write our values down, we live by them.",
+    "Kyiv</tt:city>\n          <tt:country>Ukraine</tt:country>\n        </tt:location>\n      </tt:locations>\n      <tt:department>Events</tt:department>\n      <tt:role/>\n    </item>\n    <item>\n      <title>Internal Communications Internship | Undergraduate or Graduate - Summer 2027</title>\n      <description>&lt;p&gt;&lt;strong id=\"docs-internal-guid-ba5935c5-7fff-fcb3-42df-ae034d9f7539\"&gt;ABOUT THE RO",
+    " <tt:country>Ukraine</tt:country>\n        </tt:location>\n      </tt:locations>\n      <tt:department>Events</tt:department>\n      <tt:role/>\n    </item>\n    <item>\n      <title>Internal Communications Internship | Undergraduate or Graduate - Summer 2027</title>\n      <description>&lt;p&gt;&lt;strong id=\"docs-internal-guid-ba5935c5-7fff-fcb3-42df-ae034d9f7539\"&gt;ABOUT THE ROLE:&lt;/strong&gt;&lt;/p",
+    "t:department>\n      <tt:role/>\n    </item>\n    <item>\n      <title>Internal Communications Internship | Undergraduate or Graduate - Summer 2027</title>\n      <description>&lt;p&gt;&lt;strong id=\"docs-internal-guid-ba5935c5-7fff-fcb3-42df-ae034d9f7539\"&gt;ABOUT THE ROLE:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Endeavor's People team sits at the heart of how we grow, develop, and support our global organiz",
+    " nearly 500 colleagues across 45+ markets, we focus on building the capabilities that allow Endeavor to better serve high-impact entrepreneurs around the world.&lt;/p&gt;&lt;p&gt;We're looking for an intern who loves finding and telling people's stories, and who can turn them into communications that help our staff feel seen, connected and proud to work at Endeavor. This is not a shadowing role. Y",
+    "telling people's stories, and who can turn them into communications that help our staff feel seen, connected and proud to work at Endeavor. This is not a shadowing role. You'll work directly with our Internal Communications Senior Manager on how we recognize, engage and tell the story of nearly 500 colleagues across 45+ markets, and you'll own a project from start to finish that you present to our",
+    "EO at the end of the summer.&lt;/p&gt;&lt;p&gt;In this role, you'll interview colleagues across the world, write and produce stories about our people, and help shape how Endeavor celebrates its staff internally and shows future hires what it's like to work here. By the end of the internship, you'll have helped a global, geographically dispersed team feel more connected to each other and to the mis",
+    "leagues across the world, write and produce stories about our people, and help shape how Endeavor celebrates its staff internally and shows future hires what it's like to work here. By the end of the internship, you'll have helped a global, geographically dispersed team feel more connected to each other and to the mission.&lt;/p&gt;&lt;p&gt;This internship is ideal for someone excited by storytell",
+    "ires what it's like to work here. By the end of the internship, you'll have helped a global, geographically dispersed team feel more connected to each other and to the mission.&lt;/p&gt;&lt;p&gt;This internship is ideal for someone excited by storytelling, people and culture, and employer branding, who can run their own work independently and wants real ownership inside a mission-driven global org",
+    "rship inside a mission-driven global organization.&lt;/p&gt;&lt;p&gt;This role is about our people. It sits where communications meets engagement and change: as Endeavor grows and evolves, you'll use internal communications to help our staff around the world stay informed, feel connected to the mission, and find their place here.&lt;/p&gt;&lt;p&gt;&lt;strong id=\"docs-internal-guid-ba5935c5-7fff-fc",
+    "grows and evolves, you'll use internal communications to help our staff around the world stay informed, feel connected to the mission, and find their place here.&lt;/p&gt;&lt;p&gt;&lt;strong id=\"docs-internal-guid-ba5935c5-7fff-fcb3-42df-ae034d9f7539\"&gt;KEY RESPONSIBILITIES&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Responsibility #1: Find and Tell Staff Stories&lt;/p&gt;&lt;ul&gt;&lt;l",
+    "to work here, what we value, and where they fit, so the right people stay, grow, and do their best work with us.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Responsibility #4: Own an Internal Content Initiative&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Own an internal content initiative from research through launch, for example a staff story series, a recognition moment, or a campaign",
+    ", grow, and do their best work with us.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Responsibility #4: Own an Internal Content Initiative&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Own an internal content initiative from research through launch, for example a staff story series, a recognition moment, or a campaign that shows what it's like to work at Endeavor. You'll plan it, coordinat",
+    "at Endeavor. You'll plan it, coordinate with colleagues across teams and regions, and present the results to our CEO.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong id=\"docs-internal-guid-ba5935c5-7fff-fcb3-42df-ae034d9f7539\"&gt;SKILLS AND QUALIFICATIONS - WHO YOU ARE&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Student Status: Undergraduate or Graduate&lt;/p&gt;&",
+    "you've worked on and are excited about, such as a piece of writing, a story, a video or a project&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;strong id=\"docs-internal-guid-ba5935c5-7fff-fcb3-42df-ae034d9f7539\"&gt;Must be legally eligible to work in the U.S. We will not be able to interview or select candidates without valid U.S. work authorization for the "
+   ]
+  },
+  {
+   "url": "https://jobs.lsvp.com/api-boards/search-jobs",
+   "status": 412,
+   "location": null,
+   "head": "{\"error\":\"INVALID_CSRF\"}"
   }
  ]
 }
