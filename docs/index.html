@@ -57,6 +57,7 @@
 
   <div class="controls" role="group" aria-label="Filters">
     <input class="search" id="q" type="search" placeholder="Search roles, companies or cities" aria-label="Search">
+    <button class="chip" data-key="startupsOnly" aria-pressed="false">Startups only</button>
     <button class="chip" data-key="hideRemote" aria-pressed="true">Hide remote-only</button>
     <button class="chip" data-key="hideUnderFloor" aria-pressed="true">Hide under $20/hr</button>
     <button class="chip" data-key="hideB2BFinance" aria-pressed="true">Hide B2B finance</button>
@@ -79,7 +80,7 @@
 </main>
 
 <script>
-const DEFAULTS = { hideRemote: true, hideUnderFloor: true, hideB2BFinance: true, hideB2B: false, hideGrad: true, window: "all" };
+const DEFAULTS = { startupsOnly: false, hideRemote: true, hideUnderFloor: true, hideB2BFinance: true, hideB2B: false, hideGrad: true, window: "all" };
 let prefs = { ...DEFAULTS };
 try { prefs = { ...DEFAULTS, ...JSON.parse(localStorage.getItem("mj-prefs") || "{}") }; } catch (e) {}
 const save = () => { try { localStorage.setItem("mj-prefs", JSON.stringify(prefs)); } catch (e) {} };
@@ -101,6 +102,7 @@ function render() {
   const windowDays = prefs.window === "all" ? null : Number(prefs.window);
   const now = Date.now();
   const rows = data.jobs.filter((j) => {
+    if (prefs.startupsOnly && !j.tags.includes("startup")) return false;
     if (prefs.hideRemote && j.remote_only) return false;
     if (prefs.hideUnderFloor && j.under_floor) return false;
     if (prefs.hideB2BFinance && j.tags.includes("b2b-finance")) return false;
@@ -120,6 +122,7 @@ function render() {
   body.innerHTML = rows.map((j) => {
     const badges = [];
     if (now - new Date(j.first_seen).getTime() < 86400000) badges.push(`<span class="badge new">New</span>`);
+    if (j.tags.includes("startup")) badges.push(`<span class="badge">Startup</span>`);
     if (j.season) badges.push(`<span class="badge">${esc(j.season)}</span>`);
     if (j.remote_only) badges.push(`<span class="badge">Remote only</span>`);
     if (j.grad_only) badges.push(`<span class="badge">MBA/PhD</span>`);
@@ -153,12 +156,15 @@ fetch("jobs.json", { cache: "no-store" })
   .then((d) => {
     data = d;
     document.getElementById("sub").textContent =
-      `Paid US marketing internships from ${d.companies_checked} company job boards and two public internship lists. Updated ${ago(d.updated_at)}.`;
+      `US marketing internships from ${d.companies_checked} company job boards and five public lists. Every link goes to the company's own posting. Updated ${ago(d.updated_at)}.`;
     const errs = (d.errors || []).length;
     document.getElementById("foot").innerHTML =
       `Checks every few hours. US roles only. Also pulls from ` +
-      `<a href="https://github.com/SimplifyJobs/Summer2027-Internships">Simplify</a> and ` +
-      `<a href="https://github.com/zapplyjobs/Internships-2027">Zapply</a>.` +
+      `<a href="https://github.com/SimplifyJobs/Summer2027-Internships">Simplify</a>, ` +
+      `<a href="https://github.com/coawp-com/US-Business-Internships-2027">coawp</a>, ` +
+      `<a href="https://github.com/notify-careers/summer-2027-marketing-internships-us">Notify</a>, ` +
+      `<a href="https://github.com/zapplyjobs/Internships-2027">Zapply</a> and ` +
+      `<a href="https://www.ycombinator.com/jobs/role/marketing">YC</a>, keeping only roles with the company's own link.` +
       (errs ? ` ${errs} job board${errs > 1 ? "s" : ""} didn't respond on the last check.` : "");
     render();
   })

@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Check company job boards and two public internship lists for paid marketing
-internships in the US, and write docs/jobs.json.
+"""Check company job boards and public internship lists for paid marketing
+internships in the US, and write docs/jobs.json. Every link goes to the employer's own posting.
 
 Uses only the Python standard library, so GitHub Actions can run it with no installs.
 Companies come from companies.json, plus a Notion database if NOTION_TOKEN and
-NOTION_COMPANIES_DB are set. Extra roles come from SimplifyJobs/Summer2027-Internships
-and zapplyjobs/Internships-2027 (credited on the board).
+NOTION_COMPANIES_DB are set. Extra roles come from SimplifyJobs/Summer2027-Internships,
+coawp-com/US-Business-Internships-2027, notify-careers/summer-2027-marketing-internships-us
+and zapplyjobs/Internships-2027 (credited on the board). List roles are only kept when
+the list gives the employer's own link.
 """
 
 import html
@@ -14,7 +16,8 @@ import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -324,17 +327,131 @@ def from_ashby(company):
     return jobs
 
 
-BOARDS = {"greenhouse": from_greenhouse, "lever": from_lever, "ashby": from_ashby}
+def from_page(company):
+    """A startup careers page with no job board (like heyclicky.com/careers).
+
+    The slug is the page URL. Every internship on the page is kept, marketing or not,
+    since these are companies picked by hand. The link goes to the careers page itself.
+    """
+    text = fetch_text(company["slug"])
+    titles = re.findall(r'class="[^"]*job[-_]?title[^"]*"[^>]*>\s*([^<]{2,120}?)\s*<', text, re.I)
+    if not titles:  # no job-title markup, so fall back to short text blocks that say intern
+        blocks = [html.unescape(b).strip() for b in re.findall(r">([^<>]{2,90})<", text)]
+        titles = [b for b in blocks if INTERN_RE.search(b) and not re.search(r"[.!?]$", b)]
+    jobs, seen = [], set()
+    for title in (html.unescape(t).strip() for t in titles):
+        title = title[:1].upper() + title[1:]
+        if not INTERN_RE.search(title) or title.lower() in seen:
+            continue
+        seen.add(title.lower())
+        after = text[text.lower().find(title.lower()):][:1500]
+        meta = [html.unescape(m).strip() for m in re.findall(r'class="[^"]*job[-_]?meta[^"]*"[^>]*>(.*?)</div>', after, re.S)]
+        location = ""
+        if meta:
+            parts = [p.strip() for p in re.findall(r">([^<>]+)<", ">" + meta[0] + "<") if p.strip()]
+            location = parts[0] if parts else ""
+        jobs.append(make_job(company, "page", slugify(title), title, company["slug"], location,
+                             False, None, None, season_of(title)))
+    return jobs
+
+
+def from_workable(company):
+    url = f"https://apply.workable.com/api/v1/widget/accounts/{company['slug']}"
+    data = fetch_json(url)
+    jobs = []
+    for j in data.get("jobs", []):
+        title = j.get("title") or ""
+        check_title = title if INTERN_RE.search(title) or "intern" not in (j.get("employment_type") or "").lower() else f"{title} intern"
+        if not is_marketing(check_title, [j.get("department") or "", j.get("function") or ""]):
+            continue
+        location = ", ".join(x for x in (j.get("city"), j.get("state"), j.get("country")) if x)
+        jobs.append(make_job(
+            company, "workable", j.get("shortcode"), title, j.get("url") or j.get("application_url"), location,
+            bool(j.get("telecommuting")) and not j.get("city"),
+            to_iso(j.get("published_on") or j.get("created_at")), None, season_of(title),
+        ))
+    return jobs
+
+
+def from_smartrecruiters(company):
+    slug = company["slug"]
+    jobs, offset = [], 0
+    while True:
+        data = fetch_json(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?q=intern&limit=100&offset={offset}")
+        page = data.get("content", [])
+        for j in page:
+            title = j.get("name") or ""
+            kind = ((j.get("typeOfEmployment") or {}).get("label") or "") + " " + ((j.get("experienceLevel") or {}).get("label") or "")
+            check_title = title if INTERN_RE.search(title) or not INTERN_RE.search(kind) else f"{title} intern"
+            if not is_marketing(check_title, [(j.get("department") or {}).get("label") or "", (j.get("function") or {}).get("label") or ""]):
+                continue
+            loc = j.get("location") or {}
+            location = loc.get("fullLocation") or ", ".join(x for x in (loc.get("city"), loc.get("region"), loc.get("country")) if x)
+            if (loc.get("country") or "").lower() not in ("", "us", "usa"):
+                location = f"{location} ({loc.get('country').upper()})"
+            jobs.append(make_job(
+                company, "smartrecruiters", j.get("id"), title,
+                f"https://jobs.smartrecruiters.com/{(j.get('company') or {}).get('identifier') or slug}/{j.get('id')}",
+                location, bool(loc.get("remote")) and not loc.get("city"), to_iso(j.get("releasedDate")), None, season_of(title),
+            ))
+        offset += len(page)
+        if not page or offset >= min(data.get("totalFound", 0), 500):
+            break
+    return jobs
+
+
+def from_teamtailor(company):
+    """Teamtailor career sites publish an RSS feed at /jobs.rss. The slug is the site's host."""
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(fetch_text(f"https://{company['slug']}/jobs.rss"))
+    jobs = []
+    for item in root.iter("item"):
+        title = item.findtext("title") or ""
+        dept = " ".join(e.text or "" for e in item if e.tag.endswith("department"))
+        if not is_marketing(title, [dept]):
+            continue
+        cities = [e.text for e in item.iter() if e.tag.endswith("city") and e.text]
+        countries = [e.text for e in item.iter() if e.tag.endswith("country") and e.text]
+        location = " • ".join(f"{c}, {k}" for c, k in zip(cities, countries)) or " • ".join(countries)
+        remote = " ".join(e.text or "" for e in item.iter() if e.tag.lower().endswith("remotestatus")).lower()
+        posted = None
+        if item.findtext("pubDate"):
+            try:
+                posted = parsedate_to_datetime(item.findtext("pubDate")).astimezone(timezone.utc).replace(microsecond=0).isoformat()
+            except (TypeError, ValueError):
+                posted = None
+        link = item.findtext("link") or ""
+        jobs.append(make_job(company, "teamtailor", link.rstrip("/").rsplit("/", 1)[-1], title, link, location,
+                             remote == "fully" and not cities, posted, pay_from_text(strip_html(item.findtext("description"))),
+                             season_of(title, strip_html(item.findtext("description"))[:2000])))
+    return jobs
+
+
+BOARDS = {
+    "greenhouse": from_greenhouse,
+    "lever": from_lever,
+    "ashby": from_ashby,
+    "workable": from_workable,
+    "smartrecruiters": from_smartrecruiters,
+    "teamtailor": from_teamtailor,
+    "page": from_page,
+}
 
 
 # ---------- public internship lists ----------
 
 SIMPLIFY_URL = "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"
+COAWP_URL = "https://raw.githubusercontent.com/coawp-com/US-Business-Internships-2027/main/listings.json"
+NOTIFY_URL = "https://raw.githubusercontent.com/notify-careers/summer-2027-marketing-internships-us/main/README.md"
 ZAPPLY_URL = "https://raw.githubusercontent.com/zapplyjobs/Internships-2027/main/README.md"
 ZAPPLY_SECTIONS = {"Product, Design & Research", "Business & Operations", "Other Internships"}
 ZAPPLY_ROW = re.compile(
     r"^\|\s*\*\*(?P<company>.+?)\*\*\s*\|\s*(?P<title>.+?)\s*\|\s*(?P<location>.*?)\s*\|\s*(?P<age>\S*)\s*\|"
     r".*?\[<img[^\]]*\]\((?P<url>https?://[^)\s]+)\)\s*\|\s*$"
+)
+NOTIFY_ROW = re.compile(
+    r"^\|\s*(?:\*\*(?P<company>.+?)\*\*|↳)\s*\|\s*(?P<title>.+?)\s*\|\s*(?P<location>.*?)\s*\|\s*"
+    r"\[Apply\]\((?P<url>https?://[^)\s]+)\)\s*\|\s*(?P<date>[A-Z][a-z]{2} \d{1,2})\s*\|\s*$"
 )
 # Lists cover every field, so they need a clearer marketing signal than a company's own board.
 LIST_MARKETING_RE = re.compile(
@@ -348,12 +465,24 @@ LIST_EXCLUDE_RE = re.compile(
     r"technology intern|data scien\w*|software|hardware)\b",
     re.I,
 )
+# Tracking params that lists add to employer links. Everything else (like gh_jid) stays.
+TRACKING_PARAM_RE = re.compile(r"^(utm_\w+|ref|source|gh_src)$", re.I)
 
 
 def list_is_marketing(title):
     if not INTERN_RE.search(title) or not LIST_MARKETING_RE.search(title):
         return False
     return not LIST_EXCLUDE_RE.search(title) or bool(re.search(r"marketing", title, re.I))
+
+
+def clean_url(url):
+    """Drop tracking params a list added, so the link is the employer's own."""
+    if not url or "?" not in url:
+        return url
+    base, _, query = url.partition("?")
+    query, _, frag = query.partition("#")
+    keep = [p for p in query.split("&") if p and not TRACKING_PARAM_RE.match(p.split("=", 1)[0])]
+    return base + ("?" + "&".join(keep) if keep else "") + ("#" + frag if frag else "")
 
 
 AGE_UNITS = {"m": 60, "h": 3600, "d": 86400, "w": 604800, "mo": 2592000}
@@ -389,15 +518,98 @@ def from_simplify(data=None):
         posted = to_iso(x["date_posted"] * 1000) if x.get("date_posted") else None
         season = next((t for t in terms if "2027" in t), None) or season_of(title)
         job = make_job(list_company(x.get("company_name") or "", title), "simplify", x.get("id"), title,
-                       x.get("url"), location, remote_only_from_location(location), posted, None, season)
+                       clean_url(x.get("url")), location, remote_only_from_location(location), posted, None, season)
         job["source"] = "Simplify"
         jobs.append(job)
     return jobs
 
 
+def from_coawp(data=None):
+    """coawp.com's US business list. Its listings.json carries each employer's own apply link."""
+    data = data if data is not None else fetch_json(COAWP_URL)
+    jobs = []
+    for x in data:
+        title = (x.get("title") or "").strip()
+        url = x.get("apply_url") or ""
+        if not url or "coawp.com" in url:
+            continue
+        if x.get("category") == "marketing_communications":
+            if LIST_EXCLUDE_RE.search(title) and not re.search(r"marketing", title, re.I):
+                continue
+        elif not list_is_marketing(title):
+            continue
+        terms = " ".join(x.get("terms") or [])
+        if re.search(r"20(2[0-6])", terms):
+            continue
+        location = " • ".join(x.get("locations") or [])
+        remote_only = x.get("work_mode") == "remote" or remote_only_from_location(location)
+        job = make_job(list_company(x.get("company") or "", title), "coawp", x.get("id"), title, clean_url(url),
+                       location, remote_only, to_iso(x.get("posted")), None, season_of(title, terms))
+        job["source"] = "coawp"
+        jobs.append(job)
+    return jobs
+
+
+def notify_date(text, now=None):
+    now = now or datetime.now(timezone.utc)
+    try:
+        d = datetime.strptime(f"{text} {now.year}", "%b %d %Y").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return None
+    if d > now:
+        d = d.replace(year=now.year - 1)
+    return d.isoformat()
+
+
+def from_notify(text=None):
+    """Notify's Summer 2027 US marketing list. Every Apply link goes to the employer's posting."""
+    text = text if text is not None else fetch_text(NOTIFY_URL)
+    jobs, company = [], None
+    for line in text.splitlines():
+        r = NOTIFY_ROW.match(line)
+        if not r:
+            continue
+        company = html.unescape(r["company"]).strip() if r["company"] else company
+        title = html.unescape(r["title"]).strip()
+        if not company or not list_is_marketing(title):
+            continue
+        location = html.unescape(r["location"]).strip()
+        remote_only = location.lower() in ("remote", "remote (us)", "united states (remote)")
+        url = clean_url(r["url"])
+        job_id = re.sub(r"^https?://", "", url)[-120:]
+        job = make_job(list_company(company, title), "notify", job_id, title, url, location, remote_only,
+                       notify_date(r["date"]), None, season_of(title))
+        job["source"] = "Notify"
+        jobs.append(job)
+    return jobs
+
+
+ZAPPLY_DIRECT = [
+    (re.compile(r"^greenhouse-(?P<slug>.+)-(?P<id>\d+)$"), "https://job-boards.greenhouse.io/{slug}/jobs/{id}"),
+    (re.compile(r"^ashby-(?P<slug>.+)-(?P<id>[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$"),
+     "https://jobs.ashbyhq.com/{slug}/{id}"),
+    (re.compile(r"^lever-(?P<slug>.+)-(?P<id>[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$"),
+     "https://jobs.lever.co/{slug}/{id}"),
+]
+
+
+def zapply_original(link):
+    """Rebuild the employer's own link from a zapply.jobs link, or None.
+
+    Zapply links hide the employer link behind a Cloudflare check, so only Greenhouse,
+    Ashby and Lever links (which can be rebuilt from the slug) are kept.
+    """
+    key = link.split("/l/d/")[-1].split("?")[0]
+    for pattern, template in ZAPPLY_DIRECT:
+        m = pattern.match(key)
+        if m:
+            return template.format(**m.groupdict())
+    return None
+
+
 def from_zapply(text=None):
     text = text if text is not None else fetch_text(ZAPPLY_URL)
-    jobs, section, now = [], None, datetime.now(timezone.utc).timestamp()
+    rows, section, now = [], None, datetime.now(timezone.utc).timestamp()
     for line in text.splitlines():
         if "<summary>" in line:
             m = re.search(r"<strong>(.+?)</strong>", line)
@@ -417,14 +629,59 @@ def from_zapply(text=None):
             posted = datetime.fromtimestamp(now - int(a[1]) * AGE_UNITS[a[2]], tz=timezone.utc).replace(microsecond=0).isoformat()
         location = html.unescape(r["location"]).strip()
         job_id = r["url"].split("/l/d/")[-1].split("?")[0]
-        job = make_job(list_company(html.unescape(r["company"]), title), "zapply", job_id, title, r["url"],
-                       location, remote_only_from_location(location), posted, None, season_of(title))
+        company = list_company(html.unescape(r["company"]), title)
+        rows.append((company, job_id, title, r["url"], location, posted))
+
+    urls = [zapply_original(row[3]) for row in rows]
+    jobs = []
+    for (company, job_id, title, _, location, posted), url in zip(rows, urls):
+        if not url:  # no original link, so leave it out
+            continue
+        job = make_job(company, "zapply", job_id, title, url, location,
+                       remote_only_from_location(location), posted, None, season_of(title))
         job["source"] = "Zapply"
         jobs.append(job)
     return jobs
 
 
-LISTS = {"Simplify internship list": from_simplify, "Zapply internship list": from_zapply}
+YC_URL = "https://www.ycombinator.com/jobs/role/marketing"
+
+
+def from_yc(text=None):
+    """YC's marketing jobs page. YC startups post there directly, so the link is the posting itself."""
+    text = text if text is not None else fetch_text(YC_URL)
+    m = re.search(r'data-page="([^"]+)"', text)
+    if not m:
+        raise ValueError("YC page layout changed")
+    postings = json.loads(html.unescape(m.group(1))).get("props", {}).get("jobPostings", [])
+    jobs = []
+    for x in postings:
+        title = (x.get("title") or "").strip()
+        if x.get("type") != "Internship" and not INTERN_RE.search(title):
+            continue
+        location = x.get("location") or ""
+        # YC writes places as "City, ST, CC" or "Remote (US)", so read the country code.
+        if location and not re.search(r"(^|[\s,(;])US\b", location):
+            continue
+        company = {"name": x.get("companyName") or "", "slug": slugify(x.get("companyName")), "tags": ["startup"]}
+        salary = x.get("salaryRange") or ""
+        pay = pay_from_text(salary.replace(" / hourly", "/hr")) if "hour" in salary else None
+        job = make_job(company, "yc", x.get("id"), title, "https://www.ycombinator.com" + (x.get("url") or ""),
+                       location, location.startswith("Remote"), None, pay, season_of(title))
+        if salary and not pay:
+            job["pay"] = salary
+        job["source"] = "YC"
+        jobs.append(job)
+    return jobs
+
+
+LISTS = {
+    "Simplify internship list": from_simplify,
+    "coawp business list": from_coawp,
+    "Notify marketing list": from_notify,
+    "Zapply internship list": from_zapply,
+    "YC marketing jobs": from_yc,
+}
 
 
 def dedupe_key(job):
@@ -439,8 +696,9 @@ def notion_companies():
     """Read extra companies from a Notion database, if configured.
 
     The database needs a title property (company name), a select property called
-    "Job board" (Greenhouse, Lever or Ashby) and a text property called "Board slug".
-    An optional multi-select called "Feed tags" can hold b2b or b2b-finance.
+    "Job board" (Greenhouse, Lever, Ashby, Workable, SmartRecruiters or Teamtailor) and a
+    text property called "Board slug". An optional multi-select called "Feed tags" can hold
+    b2b or b2b-finance, and a "Type" select of Startup adds the startup tag.
     """
     token, db = os.environ.get("NOTION_TOKEN"), os.environ.get("NOTION_COMPANIES_DB")
     if not token or not db:
@@ -458,6 +716,8 @@ def notion_companies():
             board = ((props.get("Job board") or {}).get("select") or {}).get("name", "")
             slug = "".join(t.get("plain_text", "") for t in (props.get("Board slug") or {}).get("rich_text", []))
             tags = [o.get("name") for o in (props.get("Feed tags") or {}).get("multi_select", [])]
+            if (((props.get("Type") or {}).get("select") or {}).get("name") or "").lower() == "startup":
+                tags.append("startup")
             if name and board.lower() in BOARDS and slug.strip():
                 out.append({"name": name.strip(), "board": board.lower(), "slug": slug.strip(), "tags": tags})
         if not data.get("has_more"):
@@ -518,8 +778,15 @@ def main():
         except (HTTPError, URLError, TimeoutError, ValueError) as e:
             errors.append({"company": name, "error": str(e)[:200]})
 
+    # List roles from a company we track pick up that company's tags (like startup).
+    tags_by_name = {re.sub(r"[^a-z0-9]", "", c["name"].lower()): c.get("tags", []) for c in companies}
+    # A role we've never seen that was posted days ago isn't new, so date it by its posting.
+    old_cutoff = (datetime.now(timezone.utc) - timedelta(days=3)).isoformat()
+
     unique, seen_roles, dropped_non_us = {}, set(), 0
     for j in jobs:
+        extra = tags_by_name.get(re.sub(r"[^a-z0-9]", "", j["company"].lower()), [])
+        j["tags"] = sorted(set(j["tags"]) | set(extra))
         if not is_us(j["location"]):
             dropped_non_us += 1
             continue
@@ -527,7 +794,8 @@ def main():
         if key in seen_roles:
             continue
         seen_roles.add(key)
-        j["first_seen"] = previous.get(j["id"]) or stamp
+        posted = j.get("posted_at")
+        j["first_seen"] = previous.get(j["id"]) or (posted if posted and posted < old_cutoff else stamp)
         unique[j["id"]] = j
     jobs = sorted(unique.values(), key=lambda j: (j["first_seen"], j["posted_at"] or ""), reverse=True)
 

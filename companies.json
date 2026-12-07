@@ -1,68 +1,1072 @@
 {
-  "_how_to_add": "Find the company's job board link. jobs.ashbyhq.com/SLUG means ashby, boards.greenhouse.io/SLUG or job-boards.greenhouse.io/SLUG means greenhouse, jobs.lever.co/SLUG means lever. Add {\"name\", \"board\", \"slug\"}. Optional tags: \"b2b\" (soft flag) or \"b2b-finance\" (hidden by default).",
-  "companies": [
-    {"name": "Airbnb", "board": "greenhouse", "slug": "airbnb"},
-    {"name": "Anthropic", "board": "greenhouse", "slug": "anthropic"},
-    {"name": "Asana", "board": "greenhouse", "slug": "asana", "tags": ["b2b"]},
-    {"name": "BeReal", "board": "ashby", "slug": "bereal"},
-    {"name": "Brex", "board": "greenhouse", "slug": "brex", "tags": ["b2b-finance"]},
-    {"name": "Calm", "board": "greenhouse", "slug": "calm"},
-    {"name": "Chime", "board": "greenhouse", "slug": "chime"},
-    {"name": "ClickUp", "board": "ashby", "slug": "clickup", "tags": ["b2b"]},
-    {"name": "Cluely", "board": "ashby", "slug": "cluely"},
-    {"name": "Coinbase", "board": "greenhouse", "slug": "coinbase"},
-    {"name": "Cursor", "board": "ashby", "slug": "cursor"},
-    {"name": "Descript", "board": "greenhouse", "slug": "descript"},
-    {"name": "Discord", "board": "greenhouse", "slug": "discord"},
-    {"name": "DoorDash", "board": "greenhouse", "slug": "doordashusa"},
-    {"name": "Dropbox", "board": "greenhouse", "slug": "dropbox"},
-    {"name": "Duolingo", "board": "greenhouse", "slug": "duolingo"},
-    {"name": "e.l.f. Beauty", "board": "lever", "slug": "elfbeauty"},
-    {"name": "ElevenLabs", "board": "ashby", "slug": "elevenlabs"},
-    {"name": "Epic Games", "board": "greenhouse", "slug": "epicgames"},
-    {"name": "Faire", "board": "greenhouse", "slug": "faire", "tags": ["b2b"]},
-    {"name": "Figma", "board": "greenhouse", "slug": "figma"},
-    {"name": "Glossier", "board": "greenhouse", "slug": "glossier"},
-    {"name": "GoFundMe", "board": "greenhouse", "slug": "gofundme"},
-    {"name": "Granola", "board": "ashby", "slug": "granola"},
-    {"name": "Instacart", "board": "greenhouse", "slug": "instacart"},
-    {"name": "Kickstarter", "board": "greenhouse", "slug": "kickstarter"},
-    {"name": "Later", "board": "greenhouse", "slug": "later"},
-    {"name": "Linear", "board": "ashby", "slug": "linear", "tags": ["b2b"]},
-    {"name": "Lovable", "board": "ashby", "slug": "lovable"},
-    {"name": "Lyft", "board": "greenhouse", "slug": "lyft"},
-    {"name": "Match Group (Tinder, Hinge)", "board": "lever", "slug": "matchgroup"},
-    {"name": "Mercury", "board": "greenhouse", "slug": "mercury", "tags": ["b2b-finance"]},
-    {"name": "Miro", "board": "ashby", "slug": "miro", "tags": ["b2b"]},
-    {"name": "Notion", "board": "ashby", "slug": "notion"},
-    {"name": "Olipop", "board": "greenhouse", "slug": "olipop"},
-    {"name": "Partiful", "board": "ashby", "slug": "partiful"},
-    {"name": "Patreon", "board": "ashby", "slug": "patreon"},
-    {"name": "Peloton", "board": "greenhouse", "slug": "peloton"},
-    {"name": "Perchwell", "board": "ashby", "slug": "perchwell"},
-    {"name": "Perplexity", "board": "ashby", "slug": "perplexity"},
-    {"name": "Pika", "board": "ashby", "slug": "pika"},
-    {"name": "Pinterest", "board": "greenhouse", "slug": "pinterest"},
-    {"name": "Plaid", "board": "ashby", "slug": "plaid", "tags": ["b2b-finance"]},
-    {"name": "PlayStation (Sony Interactive)", "board": "greenhouse", "slug": "sonyinteractiveentertainmentglobal"},
-    {"name": "Poshmark", "board": "ashby", "slug": "poshmark"},
-    {"name": "Ramp", "board": "ashby", "slug": "ramp", "tags": ["b2b-finance"]},
-    {"name": "Reddit", "board": "greenhouse", "slug": "reddit"},
-    {"name": "Replit", "board": "ashby", "slug": "replit"},
-    {"name": "Riot Games", "board": "greenhouse", "slug": "riotgames"},
-    {"name": "Robinhood", "board": "greenhouse", "slug": "robinhood"},
-    {"name": "Roblox", "board": "greenhouse", "slug": "roblox"},
-    {"name": "Scopely", "board": "greenhouse", "slug": "scopely"},
-    {"name": "Spotify", "board": "lever", "slug": "spotify"},
-    {"name": "Squarespace", "board": "greenhouse", "slug": "squarespace"},
-    {"name": "Strava", "board": "ashby", "slug": "strava"},
-    {"name": "Stripe", "board": "greenhouse", "slug": "stripe", "tags": ["b2b-finance"]},
-    {"name": "Substack", "board": "ashby", "slug": "substack"},
-    {"name": "Suno", "board": "ashby", "slug": "suno"},
-    {"name": "Supercell", "board": "ashby", "slug": "supercell"},
-    {"name": "The New York Times", "board": "greenhouse", "slug": "thenewyorktimes"},
-    {"name": "Twitch", "board": "greenhouse", "slug": "twitch"},
-    {"name": "Webflow", "board": "ashby", "slug": "webflow", "tags": ["b2b"]},
-    {"name": "Zapier", "board": "ashby", "slug": "zapier", "tags": ["b2b"]}
-  ]
+ "_how_to_add": "Find the company's job board link. jobs.ashbyhq.com/SLUG means ashby, boards.greenhouse.io/SLUG or job-boards.greenhouse.io/SLUG means greenhouse, jobs.lever.co/SLUG means lever, apply.workable.com/SLUG means workable, jobs.smartrecruiters.com/SLUG means smartrecruiters, a Teamtailor careers site means teamtailor with the site's host as the slug (like careers.endeavor.org). A careers page with no job board can be added as board \"page\" with the page URL as the slug; it lists every internship on that page. Add {\"name\", \"board\", \"slug\"}. Optional tags: \"startup\" (for the Startups filter), \"b2b\" (soft flag) or \"b2b-finance\" (hidden by default).",
+ "companies": [
+  {
+   "name": "Airbnb",
+   "board": "greenhouse",
+   "slug": "airbnb"
+  },
+  {
+   "name": "Anthropic",
+   "board": "greenhouse",
+   "slug": "anthropic"
+  },
+  {
+   "name": "Asana",
+   "board": "greenhouse",
+   "slug": "asana",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "BeReal",
+   "board": "ashby",
+   "slug": "bereal",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Brex",
+   "board": "greenhouse",
+   "slug": "brex",
+   "tags": [
+    "b2b-finance"
+   ]
+  },
+  {
+   "name": "Calm",
+   "board": "greenhouse",
+   "slug": "calm"
+  },
+  {
+   "name": "Chime",
+   "board": "greenhouse",
+   "slug": "chime"
+  },
+  {
+   "name": "ClickUp",
+   "board": "ashby",
+   "slug": "clickup",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "Cluely",
+   "board": "ashby",
+   "slug": "cluely",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Coinbase",
+   "board": "greenhouse",
+   "slug": "coinbase"
+  },
+  {
+   "name": "Descript",
+   "board": "greenhouse",
+   "slug": "descript",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Discord",
+   "board": "greenhouse",
+   "slug": "discord"
+  },
+  {
+   "name": "DoorDash",
+   "board": "greenhouse",
+   "slug": "doordashusa"
+  },
+  {
+   "name": "Dropbox",
+   "board": "greenhouse",
+   "slug": "dropbox"
+  },
+  {
+   "name": "Duolingo",
+   "board": "greenhouse",
+   "slug": "duolingo"
+  },
+  {
+   "name": "e.l.f. Beauty",
+   "board": "lever",
+   "slug": "elfbeauty"
+  },
+  {
+   "name": "ElevenLabs",
+   "board": "ashby",
+   "slug": "elevenlabs",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Epic Games",
+   "board": "greenhouse",
+   "slug": "epicgames"
+  },
+  {
+   "name": "Faire",
+   "board": "greenhouse",
+   "slug": "faire",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "Figma",
+   "board": "greenhouse",
+   "slug": "figma"
+  },
+  {
+   "name": "Glossier",
+   "board": "greenhouse",
+   "slug": "glossier"
+  },
+  {
+   "name": "GoFundMe",
+   "board": "greenhouse",
+   "slug": "gofundme"
+  },
+  {
+   "name": "Granola",
+   "board": "ashby",
+   "slug": "granola",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Instacart",
+   "board": "greenhouse",
+   "slug": "instacart"
+  },
+  {
+   "name": "Kickstarter",
+   "board": "greenhouse",
+   "slug": "kickstarter"
+  },
+  {
+   "name": "Later",
+   "board": "greenhouse",
+   "slug": "later"
+  },
+  {
+   "name": "Linear",
+   "board": "ashby",
+   "slug": "linear",
+   "tags": [
+    "b2b",
+    "startup"
+   ]
+  },
+  {
+   "name": "Lovable",
+   "board": "ashby",
+   "slug": "lovable",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Lyft",
+   "board": "greenhouse",
+   "slug": "lyft"
+  },
+  {
+   "name": "Match Group (Tinder, Hinge)",
+   "board": "lever",
+   "slug": "matchgroup"
+  },
+  {
+   "name": "Mercury",
+   "board": "greenhouse",
+   "slug": "mercury",
+   "tags": [
+    "b2b-finance"
+   ]
+  },
+  {
+   "name": "Miro",
+   "board": "ashby",
+   "slug": "miro",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "Notion",
+   "board": "ashby",
+   "slug": "notion"
+  },
+  {
+   "name": "Olipop",
+   "board": "greenhouse",
+   "slug": "olipop",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Partiful",
+   "board": "ashby",
+   "slug": "partiful",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Patreon",
+   "board": "ashby",
+   "slug": "patreon"
+  },
+  {
+   "name": "Peloton",
+   "board": "greenhouse",
+   "slug": "peloton"
+  },
+  {
+   "name": "Perchwell",
+   "board": "ashby",
+   "slug": "perchwell",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Perplexity",
+   "board": "ashby",
+   "slug": "perplexity"
+  },
+  {
+   "name": "Pika",
+   "board": "ashby",
+   "slug": "pika",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Pinterest",
+   "board": "greenhouse",
+   "slug": "pinterest"
+  },
+  {
+   "name": "Plaid",
+   "board": "ashby",
+   "slug": "plaid",
+   "tags": [
+    "b2b-finance"
+   ]
+  },
+  {
+   "name": "PlayStation (Sony Interactive)",
+   "board": "greenhouse",
+   "slug": "sonyinteractiveentertainmentglobal"
+  },
+  {
+   "name": "Poshmark",
+   "board": "ashby",
+   "slug": "poshmark"
+  },
+  {
+   "name": "Ramp",
+   "board": "ashby",
+   "slug": "ramp",
+   "tags": [
+    "b2b-finance"
+   ]
+  },
+  {
+   "name": "Reddit",
+   "board": "greenhouse",
+   "slug": "reddit"
+  },
+  {
+   "name": "Replit",
+   "board": "ashby",
+   "slug": "replit",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Riot Games",
+   "board": "greenhouse",
+   "slug": "riotgames"
+  },
+  {
+   "name": "Robinhood",
+   "board": "greenhouse",
+   "slug": "robinhood"
+  },
+  {
+   "name": "Roblox",
+   "board": "greenhouse",
+   "slug": "roblox"
+  },
+  {
+   "name": "Scopely",
+   "board": "greenhouse",
+   "slug": "scopely"
+  },
+  {
+   "name": "Spotify",
+   "board": "lever",
+   "slug": "spotify"
+  },
+  {
+   "name": "Squarespace",
+   "board": "greenhouse",
+   "slug": "squarespace"
+  },
+  {
+   "name": "Strava",
+   "board": "ashby",
+   "slug": "strava"
+  },
+  {
+   "name": "Stripe",
+   "board": "greenhouse",
+   "slug": "stripe",
+   "tags": [
+    "b2b-finance"
+   ]
+  },
+  {
+   "name": "Substack",
+   "board": "ashby",
+   "slug": "substack"
+  },
+  {
+   "name": "Suno",
+   "board": "ashby",
+   "slug": "suno",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Supercell",
+   "board": "ashby",
+   "slug": "supercell"
+  },
+  {
+   "name": "The New York Times",
+   "board": "greenhouse",
+   "slug": "thenewyorktimes"
+  },
+  {
+   "name": "Twitch",
+   "board": "greenhouse",
+   "slug": "twitch"
+  },
+  {
+   "name": "Webflow",
+   "board": "ashby",
+   "slug": "webflow",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "Zapier",
+   "board": "ashby",
+   "slug": "zapier",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "Airtable",
+   "board": "greenhouse",
+   "slug": "airtable",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "Liquid Death",
+   "board": "greenhouse",
+   "slug": "liquiddeath"
+  },
+  {
+   "name": "Oura",
+   "board": "greenhouse",
+   "slug": "oura"
+  },
+  {
+   "name": "Nextdoor",
+   "board": "greenhouse",
+   "slug": "nextdoor"
+  },
+  {
+   "name": "Vox Media",
+   "board": "greenhouse",
+   "slug": "voxmedia"
+  },
+  {
+   "name": "BuzzFeed",
+   "board": "greenhouse",
+   "slug": "buzzfeed"
+  },
+  {
+   "name": "A24",
+   "board": "greenhouse",
+   "slug": "a24"
+  },
+  {
+   "name": "Vercel",
+   "board": "greenhouse",
+   "slug": "vercel",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "StockX",
+   "board": "greenhouse",
+   "slug": "stockx"
+  },
+  {
+   "name": "GOAT",
+   "board": "greenhouse",
+   "slug": "goatgroup"
+  },
+  {
+   "name": "Mejuri",
+   "board": "greenhouse",
+   "slug": "mejuri"
+  },
+  {
+   "name": "Gymshark",
+   "board": "greenhouse",
+   "slug": "gymshark"
+  },
+  {
+   "name": "Alo Yoga",
+   "board": "greenhouse",
+   "slug": "aloyoga"
+  },
+  {
+   "name": "Sweetgreen",
+   "board": "greenhouse",
+   "slug": "sweetgreen"
+  },
+  {
+   "name": "SeatGeek",
+   "board": "greenhouse",
+   "slug": "seatgeek"
+  },
+  {
+   "name": "Splice",
+   "board": "greenhouse",
+   "slug": "splice",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "DistroKid",
+   "board": "greenhouse",
+   "slug": "distrokid",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Crunchyroll",
+   "board": "greenhouse",
+   "slug": "crunchyroll"
+  },
+  {
+   "name": "Bungie",
+   "board": "greenhouse",
+   "slug": "bungie"
+  },
+  {
+   "name": "Medium",
+   "board": "greenhouse",
+   "slug": "medium"
+  },
+  {
+   "name": "Picsart",
+   "board": "greenhouse",
+   "slug": "picsart"
+  },
+  {
+   "name": "Timeleft",
+   "board": "greenhouse",
+   "slug": "timeleft",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "HeyGen",
+   "board": "greenhouse",
+   "slug": "heygen",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "StackBlitz (Bolt)",
+   "board": "greenhouse",
+   "slug": "stackblitz",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Hume AI",
+   "board": "greenhouse",
+   "slug": "humeai",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Flo Health",
+   "board": "greenhouse",
+   "slug": "flohealth"
+  },
+  {
+   "name": "Rosebud",
+   "board": "greenhouse",
+   "slug": "rosebud",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Rent the Runway",
+   "board": "greenhouse",
+   "slug": "renttherunway"
+  },
+  {
+   "name": "Stitch Fix",
+   "board": "greenhouse",
+   "slug": "stitchfix"
+  },
+  {
+   "name": "Tatcha",
+   "board": "greenhouse",
+   "slug": "tatcha"
+  },
+  {
+   "name": "Supergoop",
+   "board": "greenhouse",
+   "slug": "supergoop"
+  },
+  {
+   "name": "Bubble Skincare",
+   "board": "greenhouse",
+   "slug": "bubbleskincare",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Dr. Squatch",
+   "board": "greenhouse",
+   "slug": "drsquatch"
+  },
+  {
+   "name": "Harry's",
+   "board": "greenhouse",
+   "slug": "harrys"
+  },
+  {
+   "name": "Liquid I.V.",
+   "board": "greenhouse",
+   "slug": "liquidiv"
+  },
+  {
+   "name": "AG1",
+   "board": "greenhouse",
+   "slug": "ag1"
+  },
+  {
+   "name": "Seed Health",
+   "board": "greenhouse",
+   "slug": "seed"
+  },
+  {
+   "name": "Ritual",
+   "board": "greenhouse",
+   "slug": "ritual"
+  },
+  {
+   "name": "Ogilvy",
+   "board": "greenhouse",
+   "slug": "ogilvy"
+  },
+  {
+   "name": "R/GA",
+   "board": "greenhouse",
+   "slug": "rga"
+  },
+  {
+   "name": "Barstool Sports",
+   "board": "greenhouse",
+   "slug": "barstoolsports"
+  },
+  {
+   "name": "Axios",
+   "board": "greenhouse",
+   "slug": "axios"
+  },
+  {
+   "name": "Semafor",
+   "board": "greenhouse",
+   "slug": "semafor",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Hearst",
+   "board": "greenhouse",
+   "slug": "hearst"
+  },
+  {
+   "name": "Roku",
+   "board": "greenhouse",
+   "slug": "roku"
+  },
+  {
+   "name": "ShopMy",
+   "board": "greenhouse",
+   "slug": "shopmy",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Grin",
+   "board": "greenhouse",
+   "slug": "grin",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "Sprout Social",
+   "board": "greenhouse",
+   "slug": "sproutsocial",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "Hootsuite",
+   "board": "greenhouse",
+   "slug": "hootsuite",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "Wieden+Kennedy",
+   "board": "greenhouse",
+   "slug": "wk"
+  },
+  {
+   "name": "SoundCloud",
+   "board": "greenhouse",
+   "slug": "soundcloud71"
+  },
+  {
+   "name": "Fever",
+   "board": "greenhouse",
+   "slug": "feverup"
+  },
+  {
+   "name": "Rumble",
+   "board": "greenhouse",
+   "slug": "rumble"
+  },
+  {
+   "name": "OpenAI",
+   "board": "ashby",
+   "slug": "openai"
+  },
+  {
+   "name": "Runway",
+   "board": "ashby",
+   "slug": "runway",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Gamma",
+   "board": "ashby",
+   "slug": "gamma",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Character.AI",
+   "board": "ashby",
+   "slug": "character",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Krea",
+   "board": "ashby",
+   "slug": "krea",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Away",
+   "board": "ashby",
+   "slug": "away"
+  },
+  {
+   "name": "Hims & Hers",
+   "board": "ashby",
+   "slug": "hims-and-hers"
+  },
+  {
+   "name": "WHOOP",
+   "board": "ashby",
+   "slug": "whoop"
+  },
+  {
+   "name": "Opus Clip",
+   "board": "ashby",
+   "slug": "opusclip",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Supabase",
+   "board": "ashby",
+   "slug": "supabase",
+   "tags": [
+    "startup",
+    "b2b"
+   ]
+  },
+  {
+   "name": "Clay",
+   "board": "ashby",
+   "slug": "claylabs",
+   "tags": [
+    "startup",
+    "b2b"
+   ]
+  },
+  {
+   "name": "Speak",
+   "board": "ashby",
+   "slug": "speak",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Brooklinen",
+   "board": "ashby",
+   "slug": "brooklinen"
+  },
+  {
+   "name": "Hopper",
+   "board": "ashby",
+   "slug": "hopper"
+  },
+  {
+   "name": "Fable",
+   "board": "ashby",
+   "slug": "fable",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Moon Active",
+   "board": "ashby",
+   "slug": "moonactive"
+  },
+  {
+   "name": "Voodoo",
+   "board": "ashby",
+   "slug": "voodoo"
+  },
+  {
+   "name": "HoYoverse",
+   "board": "ashby",
+   "slug": "hoyoverse"
+  },
+  {
+   "name": "Fizz",
+   "board": "ashby",
+   "slug": "fizz",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Posh",
+   "board": "ashby",
+   "slug": "posh",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Synthesia",
+   "board": "ashby",
+   "slug": "synthesia",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Ideogram",
+   "board": "ashby",
+   "slug": "ideogram",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Plaud",
+   "board": "ashby",
+   "slug": "plaud",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Sesame",
+   "board": "ashby",
+   "slug": "sesame",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Cartesia",
+   "board": "ashby",
+   "slug": "cartesia",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Opal",
+   "board": "ashby",
+   "slug": "opal",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Ladder",
+   "board": "ashby",
+   "slug": "ladder",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Tonal",
+   "board": "ashby",
+   "slug": "tonal"
+  },
+  {
+   "name": "ClassPass",
+   "board": "ashby",
+   "slug": "classpass"
+  },
+  {
+   "name": "Agentio",
+   "board": "ashby",
+   "slug": "agentio",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "CreatorIQ",
+   "board": "ashby",
+   "slug": "creatoriq",
+   "tags": [
+    "b2b"
+   ]
+  },
+  {
+   "name": "Buffer",
+   "board": "ashby",
+   "slug": "buffer",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Circle",
+   "board": "ashby",
+   "slug": "circle",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Maven",
+   "board": "ashby",
+   "slug": "maven",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Clubhouse",
+   "board": "ashby",
+   "slug": "clubhouse",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Whop",
+   "board": "ashby",
+   "slug": "whop",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Billie",
+   "board": "ashby",
+   "slug": "billie"
+  },
+  {
+   "name": "Prose",
+   "board": "ashby",
+   "slug": "prose"
+  },
+  {
+   "name": "Ro",
+   "board": "lever",
+   "slug": "ro"
+  },
+  {
+   "name": "Brilliant",
+   "board": "lever",
+   "slug": "brilliant",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Our Place",
+   "board": "lever",
+   "slug": "our-place"
+  },
+  {
+   "name": "Wattpad",
+   "board": "lever",
+   "slug": "wattpad"
+  },
+  {
+   "name": "Kabam",
+   "board": "lever",
+   "slug": "kabam"
+  },
+  {
+   "name": "Jam City",
+   "board": "lever",
+   "slug": "jamcity"
+  },
+  {
+   "name": "Retro",
+   "board": "lever",
+   "slug": "retro",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "Morning Brew",
+   "board": "lever",
+   "slug": "morningbrew"
+  },
+  {
+   "name": "Hypebeast",
+   "board": "lever",
+   "slug": "hypebeast"
+  },
+  {
+   "name": "Duetti",
+   "board": "lever",
+   "slug": "duetti",
+   "tags": [
+    "startup"
+   ]
+  },
+  {
+   "name": "AllTrails",
+   "board": "lever",
+   "slug": "alltrails"
+  },
+  {
+   "name": "Celsius",
+   "board": "workable",
+   "slug": "celsius"
+  },
+  {
+   "name": "Canva",
+   "board": "smartrecruiters",
+   "slug": "canva"
+  },
+  {
+   "name": "iHeartMedia",
+   "board": "smartrecruiters",
+   "slug": "iheartmedia"
+  },
+  {
+   "name": "Universal Music Group",
+   "board": "smartrecruiters",
+   "slug": "universalmusicgroup"
+  },
+  {
+   "name": "Red Bull",
+   "board": "smartrecruiters",
+   "slug": "RedBull"
+  },
+  {
+   "name": "Live Nation",
+   "board": "smartrecruiters",
+   "slug": "LiveNationEntertainment"
+  },
+  {
+   "name": "Endeavor",
+   "board": "teamtailor",
+   "slug": "careers.endeavor.org"
+  },
+  {
+   "name": "HeyClicky",
+   "board": "page",
+   "slug": "https://www.heyclicky.com/careers",
+   "tags": [
+    "startup"
+   ]
+  }
+ ]
 }
