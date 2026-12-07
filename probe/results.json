@@ -1,0 +1,2861 @@
+{
+ "companies": [
+  {
+   "name": "OpenAI",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "openai",
+     "open_roles": 883,
+     "marketing_interns": []
+    },
+    {
+     "board": "workable",
+     "slug": "openai",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Runway",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "runway",
+     "open_roles": 3,
+     "marketing_interns": []
+    },
+    {
+     "board": "workable",
+     "slug": "runway",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Captions",
+   "found": []
+  },
+  {
+   "name": "Gamma",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "gamma",
+     "open_roles": 21,
+     "marketing_interns": []
+    },
+    {
+     "board": "workable",
+     "slug": "gamma",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "beehiiv",
+   "found": [
+    {
+     "board": "workable",
+     "slug": "beehiiv",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Character.AI",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "character",
+     "open_roles": 13,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Krea",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "krea",
+     "open_roles": 14,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Framer",
+   "found": []
+  },
+  {
+   "name": "The Browser Company",
+   "found": []
+  },
+  {
+   "name": "Raycast",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "raycast",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Superhuman",
+   "found": []
+  },
+  {
+   "name": "Airtable",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "airtable",
+     "open_roles": 9,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "airtable",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Canva",
+   "found": [
+    {
+     "board": "smartrecruiters",
+     "slug": "canva",
+     "open_roles": 36,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Liquid Death",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "liquiddeath",
+     "open_roles": 2,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Athletic Brewing",
+   "found": []
+  },
+  {
+   "name": "SKIMS",
+   "found": [
+    {
+     "board": "workable",
+     "slug": "skims",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Warby Parker",
+   "found": []
+  },
+  {
+   "name": "Allbirds",
+   "found": [
+    {
+     "board": "workable",
+     "slug": "allbirds",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Away",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "away",
+     "open_roles": 17,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Hims & Hers",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "hims-and-hers",
+     "open_roles": 149,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Ro",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "ro",
+     "open_roles": 56,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Noom",
+   "found": []
+  },
+  {
+   "name": "Headspace",
+   "found": [
+    {
+     "board": "workable",
+     "slug": "headspace",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "WHOOP",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "whoop",
+     "open_roles": 106,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Oura",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "oura",
+     "open_roles": 97,
+     "marketing_interns": []
+    },
+    {
+     "board": "workable",
+     "slug": "oura",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Nextdoor",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "nextdoor",
+     "open_roles": 26,
+     "marketing_interns": []
+    },
+    {
+     "board": "workable",
+     "slug": "nextdoor",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Bumble",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "bumble",
+     "open_roles": 0,
+     "marketing_interns": []
+    },
+    {
+     "board": "workable",
+     "slug": "bumble",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Hinge",
+   "found": [
+    {
+     "board": "workable",
+     "slug": "hinge",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Tinder",
+   "found": []
+  },
+  {
+   "name": "SoundCloud",
+   "found": []
+  },
+  {
+   "name": "Genius",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "genius",
+     "open_roles": 0,
+     "marketing_interns": []
+    },
+    {
+     "board": "workable",
+     "slug": "genius",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Vox Media",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "voxmedia",
+     "open_roles": 22,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "BuzzFeed",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "buzzfeed",
+     "open_roles": 6,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "The Atlantic",
+   "found": []
+  },
+  {
+   "name": "A24",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "a24",
+     "open_roles": 12,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Overtime",
+   "found": []
+  },
+  {
+   "name": "Cameo",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "cameo",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Beacons",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "beacons",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Linktree",
+   "found": []
+  },
+  {
+   "name": "Opus Clip",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "opusclip",
+     "open_roles": 16,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Mistral AI",
+   "found": []
+  },
+  {
+   "name": "Vercel",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "vercel",
+     "open_roles": 81,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "vercel",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Supabase",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "supabase",
+     "open_roles": 83,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Retool",
+   "found": []
+  },
+  {
+   "name": "Clay",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "claylabs",
+     "open_roles": 62,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Speak",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "speak",
+     "open_roles": 31,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Quizlet",
+   "found": []
+  },
+  {
+   "name": "Brilliant",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "brilliant",
+     "open_roles": 3,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Whatnot",
+   "found": []
+  },
+  {
+   "name": "StockX",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "stockx",
+     "open_roles": 18,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "GOAT",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "goatgroup",
+     "open_roles": 15,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Fanatics",
+   "found": []
+  },
+  {
+   "name": "Rare Beauty",
+   "found": []
+  },
+  {
+   "name": "Rhode",
+   "found": []
+  },
+  {
+   "name": "Summer Fridays",
+   "found": []
+  },
+  {
+   "name": "Our Place",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "our-place",
+     "open_roles": 8,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Graza",
+   "found": []
+  },
+  {
+   "name": "Poppi",
+   "found": []
+  },
+  {
+   "name": "Magic Spoon",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "magicspoon",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Mejuri",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "mejuri",
+     "open_roles": 179,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "SSENSE",
+   "found": []
+  },
+  {
+   "name": "Gymshark",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "gymshark",
+     "open_roles": 2,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Alo Yoga",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "aloyoga",
+     "open_roles": 668,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Vuori",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "vuori",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Parachute",
+   "found": []
+  },
+  {
+   "name": "Brooklinen",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "brooklinen",
+     "open_roles": 7,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Cometeer",
+   "found": []
+  },
+  {
+   "name": "Blue Bottle",
+   "found": []
+  },
+  {
+   "name": "Sweetgreen",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "sweetgreen",
+     "open_roles": 65,
+     "marketing_interns": []
+    },
+    {
+     "board": "workable",
+     "slug": "sweetgreen",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "CAVA",
+   "found": []
+  },
+  {
+   "name": "Hipcamp",
+   "found": []
+  },
+  {
+   "name": "Turo",
+   "found": []
+  },
+  {
+   "name": "Lime",
+   "found": []
+  },
+  {
+   "name": "Flighty",
+   "found": []
+  },
+  {
+   "name": "Hopper",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "hopper",
+     "open_roles": 36,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Eventbrite",
+   "found": []
+  },
+  {
+   "name": "DICE",
+   "found": []
+  },
+  {
+   "name": "SeatGeek",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "seatgeek",
+     "open_roles": 37,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "StubHub",
+   "found": []
+  },
+  {
+   "name": "Vivid Seats",
+   "found": []
+  },
+  {
+   "name": "Fever",
+   "found": []
+  },
+  {
+   "name": "Bandsintown",
+   "found": []
+  },
+  {
+   "name": "Splice",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "splice",
+     "open_roles": 3,
+     "marketing_interns": []
+    },
+    {
+     "board": "smartrecruiters",
+     "slug": "splice",
+     "open_roles": 6,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "DistroKid",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "distrokid",
+     "open_roles": 1,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "UnitedMasters",
+   "found": []
+  },
+  {
+   "name": "Audiomack",
+   "found": []
+  },
+  {
+   "name": "iHeartMedia",
+   "found": [
+    {
+     "board": "smartrecruiters",
+     "slug": "iheartmedia",
+     "open_roles": 4,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Letterboxd",
+   "found": []
+  },
+  {
+   "name": "Fable",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "fable",
+     "open_roles": 8,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Wattpad",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "wattpad",
+     "open_roles": 17,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "WEBTOON",
+   "found": []
+  },
+  {
+   "name": "Crunchyroll",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "crunchyroll",
+     "open_roles": 79,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Niantic",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "niantic",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Unity",
+   "found": []
+  },
+  {
+   "name": "Kabam",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "kabam",
+     "open_roles": 32,
+     "marketing_interns": [
+      "Community & Growth Marketing Co-Op",
+      "Product Marketing Co-op"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jam City",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "jamcity",
+     "open_roles": 12,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Moon Active",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "moonactive",
+     "open_roles": 15,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Playtika",
+   "found": []
+  },
+  {
+   "name": "Voodoo",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "voodoo",
+     "open_roles": 105,
+     "marketing_interns": [
+      "Legal Intern - Labor Law/Droit Social - PPI Internship - July 2027",
+      "Growth Associate - Performance Marketing (End-of-study internship)",
+      "Social & Creative Intern - Paper.io 2",
+      "Business Development & Strategic Partnerships Intern "
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mythical Games",
+   "found": []
+  },
+  {
+   "name": "HoYoverse",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "hoyoverse",
+     "open_roles": 0,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "hoyoverse",
+     "open_roles": 25,
+     "marketing_interns": []
+    },
+    {
+     "board": "smartrecruiters",
+     "slug": "hoyoverse",
+     "open_roles": 11,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Bungie",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "bungie",
+     "open_roles": 2,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Valve",
+   "found": []
+  },
+  {
+   "name": "Wizards of the Coast",
+   "found": []
+  },
+  {
+   "name": "Mojang",
+   "found": []
+  },
+  {
+   "name": "Netflix",
+   "found": []
+  },
+  {
+   "name": "Snap",
+   "found": []
+  },
+  {
+   "name": "Discord",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "discord",
+     "open_roles": 32,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Tumblr",
+   "found": []
+  },
+  {
+   "name": "Medium",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "medium",
+     "open_roles": 2,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "VSCO",
+   "found": []
+  },
+  {
+   "name": "Picsart",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "picsart",
+     "open_roles": 1,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Lightricks",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "lightricks",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Locket",
+   "found": []
+  },
+  {
+   "name": "Lapse",
+   "found": []
+  },
+  {
+   "name": "Retro",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "retro",
+     "open_roles": 9,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Fizz",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "fizz",
+     "open_roles": 4,
+     "marketing_interns": [
+      "Social Media Manager Intern"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sidechat",
+   "found": []
+  },
+  {
+   "name": "Saturn",
+   "found": []
+  },
+  {
+   "name": "Timeleft",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "timeleft",
+     "open_roles": 5,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Luma",
+   "found": []
+  },
+  {
+   "name": "Posh",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "posh",
+     "open_roles": 8,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "HeyGen",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "heygen",
+     "open_roles": 19,
+     "marketing_interns": [
+      "Product Marketing MBA Intern (Contract)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Synthesia",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "synthesia",
+     "open_roles": 21,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Ideogram",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "ideogram",
+     "open_roles": 2,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Leonardo AI",
+   "found": []
+  },
+  {
+   "name": "Tome",
+   "found": []
+  },
+  {
+   "name": "Pitch",
+   "found": []
+  },
+  {
+   "name": "Anysphere",
+   "found": []
+  },
+  {
+   "name": "Cursor",
+   "found": []
+  },
+  {
+   "name": "Codeium",
+   "found": []
+  },
+  {
+   "name": "Windsurf",
+   "found": []
+  },
+  {
+   "name": "StackBlitz",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "stackblitz",
+     "open_roles": 3,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Bolt",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "bolt",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Rabbit",
+   "found": []
+  },
+  {
+   "name": "Limitless",
+   "found": []
+  },
+  {
+   "name": "Plaud",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "plaud",
+     "open_roles": 56,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Sesame",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "sesame",
+     "open_roles": 17,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Hume AI",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "humeai",
+     "open_roles": 5,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "hume-ai",
+     "open_roles": 6,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Cartesia",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "cartesia",
+     "open_roles": 23,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Mem",
+   "found": []
+  },
+  {
+   "name": "Reflect",
+   "found": []
+  },
+  {
+   "name": "Shortwave",
+   "found": []
+  },
+  {
+   "name": "Opal",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "opal",
+     "open_roles": 10,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Flo Health",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "flohealth",
+     "open_roles": 33,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Clue",
+   "found": []
+  },
+  {
+   "name": "Ladder",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "ladder",
+     "open_roles": 2,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Tonal",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "tonal",
+     "open_roles": 27,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Hevy",
+   "found": []
+  },
+  {
+   "name": "AllTrails",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "alltrails",
+     "open_roles": 0,
+     "marketing_interns": []
+    },
+    {
+     "board": "lever",
+     "slug": "alltrails",
+     "open_roles": 1,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Strava",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "strava",
+     "open_roles": 26,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Balance",
+   "found": []
+  },
+  {
+   "name": "Finch",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "finch",
+     "open_roles": 4,
+     "marketing_interns": []
+    },
+    {
+     "board": "lever",
+     "slug": "finch",
+     "open_roles": 7,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Rosebud",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "rosebud",
+     "open_roles": 14,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Lemon8",
+   "found": []
+  },
+  {
+   "name": "Pinterest",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "pinterest",
+     "open_roles": 145,
+     "marketing_interns": [
+      "Content Enablement Intern 2027 (USA)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Reddit",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "reddit",
+     "open_roles": 171,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "reddit",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Patreon",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "patreon",
+     "open_roles": 18,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Substack",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "substack",
+     "open_roles": 21,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Kickstarter",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "kickstarter",
+     "open_roles": 5,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Squarespace",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "squarespace",
+     "open_roles": 21,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Wix",
+   "found": []
+  },
+  {
+   "name": "Webflow",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "webflow",
+     "open_roles": 0,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "webflow",
+     "open_roles": 31,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Shopify",
+   "found": []
+  },
+  {
+   "name": "Etsy",
+   "found": []
+  },
+  {
+   "name": "Depop",
+   "found": []
+  },
+  {
+   "name": "Poshmark",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "poshmark",
+     "open_roles": 0,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "poshmark",
+     "open_roles": 28,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "ThredUp",
+   "found": []
+  },
+  {
+   "name": "The RealReal",
+   "found": []
+  },
+  {
+   "name": "Vinted",
+   "found": []
+  },
+  {
+   "name": "Grailed",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "grailed",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Rent the Runway",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "renttherunway",
+     "open_roles": 25,
+     "marketing_interns": []
+    },
+    {
+     "board": "smartrecruiters",
+     "slug": "renttherunway",
+     "open_roles": 1,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Stitch Fix",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "stitchfix",
+     "open_roles": 13,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Glossier",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "glossier",
+     "open_roles": 14,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Fenty Beauty",
+   "found": []
+  },
+  {
+   "name": "Kylie Cosmetics",
+   "found": []
+  },
+  {
+   "name": "e.l.f.",
+   "found": []
+  },
+  {
+   "name": "Ulta",
+   "found": []
+  },
+  {
+   "name": "Sephora",
+   "found": []
+  },
+  {
+   "name": "Olaplex",
+   "found": []
+  },
+  {
+   "name": "Ouai",
+   "found": []
+  },
+  {
+   "name": "Glow Recipe",
+   "found": []
+  },
+  {
+   "name": "Tatcha",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "tatcha",
+     "open_roles": 11,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Drunk Elephant",
+   "found": []
+  },
+  {
+   "name": "Supergoop",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "supergoop",
+     "open_roles": 8,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Topicals",
+   "found": []
+  },
+  {
+   "name": "Starface",
+   "found": []
+  },
+  {
+   "name": "Hero Cosmetics",
+   "found": []
+  },
+  {
+   "name": "Bubble Skincare",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "bubbleskincare",
+     "open_roles": 3,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Native",
+   "found": []
+  },
+  {
+   "name": "Dr. Squatch",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "drsquatch",
+     "open_roles": 16,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Harry's",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "harrys",
+     "open_roles": 13,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Billie",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "billie",
+     "open_roles": 2,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Function of Beauty",
+   "found": []
+  },
+  {
+   "name": "Prose",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "prose",
+     "open_roles": 1,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Curology",
+   "found": []
+  },
+  {
+   "name": "Hello Bello",
+   "found": []
+  },
+  {
+   "name": "Momofuku",
+   "found": []
+  },
+  {
+   "name": "Fly By Jing",
+   "found": []
+  },
+  {
+   "name": "Omsom",
+   "found": []
+  },
+  {
+   "name": "Siete",
+   "found": []
+  },
+  {
+   "name": "Chobani",
+   "found": []
+  },
+  {
+   "name": "Oatly",
+   "found": []
+  },
+  {
+   "name": "Celsius",
+   "found": [
+    {
+     "board": "workable",
+     "slug": "celsius",
+     "open_roles": 51,
+     "marketing_interns": [
+      "Internal Communications Internship"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prime",
+   "found": []
+  },
+  {
+   "name": "Liquid IV",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "liquidiv",
+     "open_roles": 15,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Olipop",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "olipop",
+     "open_roles": 14,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Spindrift",
+   "found": []
+  },
+  {
+   "name": "Health-Ade",
+   "found": []
+  },
+  {
+   "name": "Huel",
+   "found": []
+  },
+  {
+   "name": "Athletic Greens",
+   "found": []
+  },
+  {
+   "name": "AG1",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "ag1",
+     "open_roles": 10,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Seed",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "seed",
+     "open_roles": 2,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Ritual",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "ritual",
+     "open_roles": 15,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Hydrow",
+   "found": []
+  },
+  {
+   "name": "Peloton",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "peloton",
+     "open_roles": 46,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Equinox",
+   "found": [
+    {
+     "board": "smartrecruiters",
+     "slug": "equinox",
+     "open_roles": 783,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "ClassPass",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "classpass",
+     "open_roles": 62,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Mindbody",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "mindbody",
+     "open_roles": 18,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Barry's",
+   "found": []
+  },
+  {
+   "name": "SoulCycle",
+   "found": []
+  },
+  {
+   "name": "Spotify",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "spotify",
+     "open_roles": 111,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Duolingo",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "duolingo",
+     "open_roles": 58,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Calm",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "calm",
+     "open_roles": 1,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Figma",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "figma",
+     "open_roles": 132,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Notion",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "notion",
+     "open_roles": 178,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Linear",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "linear",
+     "open_roles": 30,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Granola",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "granola",
+     "open_roles": 21,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Perplexity",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "perplexity",
+     "open_roles": 142,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Anthropic",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "anthropic",
+     "open_roles": 666,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "ElevenLabs",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "elevenlabs",
+     "open_roles": 95,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Suno",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "suno",
+     "open_roles": 49,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Pika",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "pika",
+     "open_roles": 17,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Lovable",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "lovable",
+     "open_roles": 60,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "lovable",
+     "open_roles": 72,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Replit",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "replit",
+     "open_roles": 36,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Cluely",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "cluely",
+     "open_roles": 4,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Partiful",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "partiful",
+     "open_roles": 11,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "BeReal",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "bereal",
+     "open_roles": 23,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Endeavor",
+   "found": []
+  },
+  {
+   "name": "WME",
+   "found": []
+  },
+  {
+   "name": "IMG",
+   "found": []
+  },
+  {
+   "name": "UFC",
+   "found": []
+  },
+  {
+   "name": "TKO",
+   "found": []
+  },
+  {
+   "name": "WWE",
+   "found": []
+  },
+  {
+   "name": "UTA",
+   "found": []
+  },
+  {
+   "name": "CAA",
+   "found": []
+  },
+  {
+   "name": "Wieden+Kennedy",
+   "found": []
+  },
+  {
+   "name": "Droga5",
+   "found": []
+  },
+  {
+   "name": "Mischief",
+   "found": []
+  },
+  {
+   "name": "Ogilvy",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "ogilvy",
+     "open_roles": 100,
+     "marketing_interns": [
+      "2027 Ogilvy Creative Summer Internship",
+      "2027 Ogilvy Creative Summer Internship",
+      "Creative Intern, ART - Social (Jan - Jun 2027)",
+      "Creative internships (Dutch speaking)",
+      "InDomo | AI & Marketing Transformation Internship",
+      "Intern, PR&I - Consumer/Corporate (Jan 2027 - Jun 2027)",
+      "Intern, PR&I, Social (Jan 2027 - Jun 2027)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "72andSunny",
+   "found": []
+  },
+  {
+   "name": "R/GA",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "rga",
+     "open_roles": 14,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Collins",
+   "found": []
+  },
+  {
+   "name": "Pentagram",
+   "found": []
+  },
+  {
+   "name": "Gretel",
+   "found": []
+  },
+  {
+   "name": "Red Antler",
+   "found": []
+  },
+  {
+   "name": "Mother",
+   "found": []
+  },
+  {
+   "name": "Barstool Sports",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "barstoolsports",
+     "open_roles": 4,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Complex",
+   "found": []
+  },
+  {
+   "name": "Hypebeast",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "hypebeast",
+     "open_roles": 20,
+     "marketing_interns": [
+      "Creative Intern",
+      "Creative Intern",
+      "Social Intern"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Highsnobiety",
+   "found": []
+  },
+  {
+   "name": "VICE",
+   "found": []
+  },
+  {
+   "name": "Axios",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "axios",
+     "open_roles": 28,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "The Information",
+   "found": []
+  },
+  {
+   "name": "Semafor",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "semafor",
+     "open_roles": 21,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Puck",
+   "found": []
+  },
+  {
+   "name": "Morning Brew",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "morningbrew",
+     "open_roles": 6,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "theSkimm",
+   "found": []
+  },
+  {
+   "name": "The Ringer",
+   "found": []
+  },
+  {
+   "name": "Dotdash Meredith",
+   "found": []
+  },
+  {
+   "name": "Bustle Digital Group",
+   "found": []
+  },
+  {
+   "name": "Group Nine",
+   "found": []
+  },
+  {
+   "name": "Refinery29",
+   "found": []
+  },
+  {
+   "name": "Condé Nast",
+   "found": []
+  },
+  {
+   "name": "Hearst",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "hearst",
+     "open_roles": 400,
+     "marketing_interns": [
+      "Creative Services Intern",
+      "Food & Events Intern - Summer 2027"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vogue",
+   "found": []
+  },
+  {
+   "name": "Teen Vogue",
+   "found": []
+  },
+  {
+   "name": "NBCUniversal",
+   "found": []
+  },
+  {
+   "name": "Paramount",
+   "found": []
+  },
+  {
+   "name": "Warner Bros. Discovery",
+   "found": []
+  },
+  {
+   "name": "Warner Music Group",
+   "found": []
+  },
+  {
+   "name": "Universal Music Group",
+   "found": [
+    {
+     "board": "smartrecruiters",
+     "slug": "universalmusicgroup",
+     "open_roles": 1,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Sony Music",
+   "found": []
+  },
+  {
+   "name": "Live Nation",
+   "found": []
+  },
+  {
+   "name": "AEG",
+   "found": []
+  },
+  {
+   "name": "Roku",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "roku",
+     "open_roles": 85,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Sonos",
+   "found": []
+  },
+  {
+   "name": "Nothing",
+   "found": []
+  },
+  {
+   "name": "Teenage Engineering",
+   "found": []
+  },
+  {
+   "name": "Ramp",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "ramp",
+     "open_roles": 1,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "ramp",
+     "open_roles": 185,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Mercury",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "mercury",
+     "open_roles": 67,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "mercury",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Plaid",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "plaid",
+     "open_roles": 140,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Robinhood",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "robinhood",
+     "open_roles": 179,
+     "marketing_interns": [
+      "Internal Communications Intern (Summer 2027)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cash App",
+   "found": []
+  },
+  {
+   "name": "Venmo",
+   "found": []
+  },
+  {
+   "name": "Klarna",
+   "found": []
+  },
+  {
+   "name": "Affirm",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "affirm",
+     "open_roles": 226,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "affirm",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Chime",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "chime",
+     "open_roles": 77,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Brex",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "brex",
+     "open_roles": 258,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "OnePay",
+   "found": []
+  },
+  {
+   "name": "Perchwell",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "perchwell",
+     "open_roles": 6,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Duetti",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "duetti",
+     "open_roles": 12,
+     "marketing_interns": [
+      "2027 Summer Internship - Frontline Marketing"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kalshi",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "kalshi",
+     "open_roles": 28,
+     "marketing_interns": []
+    },
+    {
+     "board": "ashby",
+     "slug": "kalshi",
+     "open_roles": 41,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Polymarket",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "polymarket",
+     "open_roles": 29,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Whop",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "whop",
+     "open_roles": 24,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Fourthwall",
+   "found": []
+  },
+  {
+   "name": "Spring",
+   "found": []
+  },
+  {
+   "name": "Shopmy",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "shopmy",
+     "open_roles": 32,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "LTK",
+   "found": []
+  },
+  {
+   "name": "Agentio",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "agentio",
+     "open_roles": 33,
+     "marketing_interns": [
+      "Creator Partnerships Intern"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Superfiliate",
+   "found": []
+  },
+  {
+   "name": "Grin",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "grin",
+     "open_roles": 3,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Aspire",
+   "found": []
+  },
+  {
+   "name": "CreatorIQ",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "creatoriq",
+     "open_roles": 40,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Later",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "later",
+     "open_roles": 30,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Hootsuite",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "hootsuite",
+     "open_roles": 17,
+     "marketing_interns": []
+    },
+    {
+     "board": "smartrecruiters",
+     "slug": "hootsuite",
+     "open_roles": 8,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Sprout Social",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "sproutsocial",
+     "open_roles": 27,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Buffer",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "buffer",
+     "open_roles": 2,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Planoly",
+   "found": []
+  },
+  {
+   "name": "Kajabi",
+   "found": []
+  },
+  {
+   "name": "Teachable",
+   "found": []
+  },
+  {
+   "name": "Circle",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "circle",
+     "open_roles": 3,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Skool",
+   "found": []
+  },
+  {
+   "name": "Maven",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "maven",
+     "open_roles": 2,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Gumroad",
+   "found": []
+  },
+  {
+   "name": "Stan",
+   "found": []
+  },
+  {
+   "name": "Koji",
+   "found": []
+  },
+  {
+   "name": "Passes",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "passes",
+     "open_roles": 0,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Fanfix",
+   "found": []
+  },
+  {
+   "name": "Twitch",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "twitch",
+     "open_roles": 53,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "YouTube",
+   "found": []
+  },
+  {
+   "name": "Kick",
+   "found": []
+  },
+  {
+   "name": "Rumble",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "rumble",
+     "open_roles": 3,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Triller",
+   "found": []
+  },
+  {
+   "name": "Clubhouse",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "clubhouse",
+     "open_roles": 4,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Airchat",
+   "found": []
+  },
+  {
+   "name": "Bluesky",
+   "found": []
+  },
+  {
+   "name": "Threads",
+   "found": []
+  },
+  {
+   "name": "Mastodon",
+   "found": []
+  },
+  {
+   "name": "Farcaster",
+   "found": []
+  },
+  {
+   "name": "Lens",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "lens",
+     "open_roles": 9,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Zora",
+   "found": []
+  },
+  {
+   "name": "OpenSea",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "opensea",
+     "open_roles": 2,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Coinbase",
+   "found": [
+    {
+     "board": "greenhouse",
+     "slug": "coinbase",
+     "open_roles": 259,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Phantom",
+   "found": [
+    {
+     "board": "ashby",
+     "slug": "phantom",
+     "open_roles": 19,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "MoonPay",
+   "found": [
+    {
+     "board": "lever",
+     "slug": "moonpay",
+     "open_roles": 18,
+     "marketing_interns": []
+    }
+   ]
+  },
+  {
+   "name": "Rainbow",
+   "found": []
+  }
+ ],
+ "urls": [
+  {
+   "url": "https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29365?s=gh-internships-2027",
+   "status": 403,
+   "location": null,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-PKewq44gfrndAy6hED80aV&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges"
+  },
+  {
+   "url": "https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94507?s=gh-internships-2027",
+   "status": 403,
+   "location": null,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-k6GwqSOin3SglZwKxQiNhR&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges"
+  },
+  {
+   "url": "https://zapply.jobs/l/d/greenhouse-podium81-8396524",
+   "status": 403,
+   "location": null,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-ljYczBKNJ9V9JttqXYjPXE&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges"
+  },
+  {
+   "url": "https://careers.endeavor.org/jobs",
+   "status": 200,
+   "type": "text/html; charset=utf-8",
+   "head": "<!DOCTYPE html>\n\n<html\n  lang=\"en\"\n  dir=\"ltr\"\n  class=\"h-screen\"\n>\n  <head>\n\n    <script src=\"https://assets-aws.teamtailor-cdn.com/assets/cookies-73b4b6b5.js\" crossorigin=\"anonymous\" type=\"module\" data-turbo-track=\"reload\" nonce=\"\" integrity=\"sha384-tOmqCJmpja8yT9rDxPVnPZ33ZBX4Gw8s227lvAhlvxS7ZOVJCmhSdvMOsZgmhZ7k\"></script>\n<script src=\"https://assets-aws.teamtailor-cdn.com/assets/careersite-2bf385ea.js\" crossorigin=\"anonymous\" type=\"module\" data-turbo-track=\"reload\" nonce=\"\" integrity=\"sha384-AAG6WT1Eo1m35abg9HChPg/Cjy8CWVZC4//CVzSgjs2gk5v1IJFopYBRdnG0oVGz\"></script>\n<script src=\"https://assets-aws.teamtailor-cdn.com/assets/font-awesome-0f4a223f.js\" crossorigin=\"anonymous\" type=\"module\" data-turbo-track=\"reload\" nonce=\"\" integrity=\"sha384-IQL8cUGzwYTgpK9aWgctQ5zqxEpWWRM08HlRUbxXd637yhZQjUaVp5UJzwtBlfQB\"></script>\n\n    <link rel=\"stylesheet\" crossorigin=\"anonymous\" href=\"https://assets-aws.teamtailor-cdn.com/assets/careersite-10e6c606.css\" data-turbo-track=\"reload\" media=\"all\" integrity=\"sha384-zzSNDaJmHR39+lJipia4AizR1t2xeTwBv/FYAYMc6OLFANJB/uI0qCuBizcKAMzc\" />\n\n      \n      \n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\n    <meta name=\"turbo-cache-control\" content=\"\">\n\n    <meta name=\"turbo-prefetch\" content=\"false\">\n\n    <title>\n      Open Roles | Apply Today - Endeavor\n    </title>\n\n    <meta name=\"csrf-param\" content=\"authenticity_token\" />\n<meta name=\"csrf-token\" content=\"CZDkeQY7e6iqaqmLIQKSQ-6xhj5wBQBhZU5iZzHh1G8EEagLQvH_aOnhLpYrqMRtayhL"
+  },
+  {
+   "url": "https://careers.endeavor.org/jobs.rss",
+   "status": 200,
+   "type": "application/rss+xml; charset=utf-8",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:tt=\"https://teamtailor.com/locations\">\n  <channel>\n    <title>Endeavor</title>\n    <description>Open Roles</description>\n    <link>https://careers.endeavor.org/jobs</link>\n    <item>\n      <title>Senior Events &amp; Programs Manager</title>\n      <description>&lt;h3&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;At Endeavor, we back the founders who will define the next decade of Ukraine's economy – not incrementally, and not from the sidelines.&lt;/p&gt;&lt;p&gt;Events are where that work becomes visible. A dinner for 30 in London, a networking evening for 300 in New York, a week-long program of connected sessions, company visits and evenings in California. This is where founders meet the investors, mentors and peers who change their trajectory, and where the world sees what Ukrainian tech is made of.&lt;/p&gt;&lt;p&gt;You'll own our events calendar and manage a small events team, from the first brief to the final retro. No two events run the same way: each has a different city, audience and goal. Success isn't measured in events delivered. It's measured in what happens in the room – a deal started, a new Endeavor Entrepreneur, a founder who finally meets the right investor – and in a network that plans its calendar around us.&lt;/p&gt;&lt;p&gt;We're looking for a hands-on operator with a sharp eye and steady nerves. You can move from strategy to the loading dock without losing a step, and you"
+  },
+  {
+   "url": "https://careers.endeavor.org/jobs.json",
+   "status": 200,
+   "type": "application/feed+json; charset=utf-8",
+   "head": "{\"version\":\"https://jsonfeed.org/version/1.1\",\"title\":\"Endeavor\",\"home_page_url\":\"https://careers.endeavor.org/jobs\",\"feed_url\":\"https://careers.endeavor.org/jobs.json\",\"items\":[{\"id\":\"3f16987b-a016-44f6-82ae-3b5b58da5085\",\"title\":\"Senior Events \\u0026 Programs Manager\",\"url\":\"https://careers.endeavor.org/jobs/8831978-senior-events-programs-manager\",\"date_published\":\"2026-12-02T09:58:38-05:00\",\"content_html\":\"\\u003ch3\\u003e\\u003cstrong\\u003eAbout the role\\u003c/strong\\u003e\\u003c/h3\\u003e\\u003cp\\u003eAt Endeavor, we back the founders who will define the next decade of Ukraine's economy – not incrementally, and not from the sidelines.\\u003c/p\\u003e\\u003cp\\u003eEvents are where that work becomes visible. A dinner for 30 in London, a networking evening for 300 in New York, a week-long program of connected sessions, company visits and evenings in California. This is where founders meet the investors, mentors and peers who change their trajectory, and where the world sees what Ukrainian tech is made of.\\u003c/p\\u003e\\u003cp\\u003eYou'll own our events calendar and manage a small events team, from the first brief to the final retro. No two events run the same way: each has a different city, audience and goal. Success isn't measured in events delivered. It's measured in what happens in the room – a deal started, a new Endeavor Entrepreneur, a founder who finally meets the right investor – and in a network that plans its calendar around us.\\u003c/p\\u003e\\u003cp\\u003eWe're looking for "
+  },
+  {
+   "url": "https://www.endeavorco.com/careers",
+   "status": 301,
+   "location": "https://wmegrp.com/careers",
+   "head": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>cloudflare</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+   "url": "https://heyclicky.com/careers",
+   "status": 307,
+   "location": "https://www.heyclicky.com/careers",
+   "head": "Redirecting...\n"
+  },
+  {
+   "url": "https://wmg.wd1.myworkdayjobs.com/wday/cxs/wmg/WMGUS/jobs",
+   "status": 429,
+   "location": null,
+   "head": "<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', sans-serif;\n            color: #333333;\n        }\n\n        .graphicsContainer {\n            background-color: #0b77e3;\n        }\n\n        .wdayLogo,\n        .signOutGraphic {\n            display: block;\n            margin: auto;\n        }\n\n        .wdayLogo {\n            padding: 16px 0 8px;\n        }\n\n        .title {\n            display: block;\n            font-weight: 300;\n            font-size:"
+  },
+  {
+   "url": "https://fox.wd1.myworkdayjobs.com/wday/cxs/fox/domestic/jobs",
+   "status": 429,
+   "location": null,
+   "head": "<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', sans-serif;\n            color: #333333;\n        }\n\n        .graphicsContainer {\n            background-color: #0b77e3;\n        }\n\n        .wdayLogo,\n        .signOutGraphic {\n            display: block;\n            margin: auto;\n        }\n\n        .wdayLogo {\n            padding: 16px 0 8px;\n        }\n\n        .title {\n            display: block;\n            font-weight: 300;\n            font-size:"
+  },
+  {
+   "url": "https://amcn.wd5.myworkdayjobs.com/wday/cxs/amcn/amcnetworks/jobs",
+   "status": 429,
+   "location": null,
+   "head": "<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', sans-serif;\n            color: #333333;\n        }\n\n        .graphicsContainer {\n            background-color: #0b77e3;\n        }\n\n        .wdayLogo,\n        .signOutGraphic {\n            display: block;\n            margin: auto;\n        }\n\n        .wdayLogo {\n            padding: 16px 0 8px;\n        }\n\n        .title {\n            display: block;\n            font-weight: 300;\n            font-size:"
+  },
+  {
+   "url": "https://livenation.wd1.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs",
+   "status": 429,
+   "location": null,
+   "head": "<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', sans-serif;\n            color: #333333;\n        }\n\n        .graphicsContainer {\n            background-color: #0b77e3;\n        }\n\n        .wdayLogo,\n        .signOutGraphic {\n            display: block;\n            margin: auto;\n        }\n\n        .wdayLogo {\n            padding: 16px 0 8px;\n        }\n\n        .title {\n            display: block;\n            font-weight: 300;\n            font-size:"
+  },
+  {
+   "url": "https://livenation.wd5.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs",
+   "status": 429,
+   "location": null,
+   "head": "<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', sans-serif;\n            color: #333333;\n        }\n\n        .graphicsContainer {\n            background-color: #0b77e3;\n        }\n\n        .wdayLogo,\n        .signOutGraphic {\n            display: block;\n            margin: auto;\n        }\n\n        .wdayLogo {\n            padding: 16px 0 8px;\n        }\n\n        .title {\n            display: block;\n            font-weight: 300;\n            font-size:"
+  },
+  {
+   "url": "https://tapestry.wd108.myworkdayjobs.com/wday/cxs/tapestry/tapestry_careers/jobs",
+   "status": 200,
+   "type": "application/json",
+   "head": "{\"total\":95,\"jobPostings\":[{\"title\":\"Assistant Store Leader\",\"externalPath\":\"/job/Barceloneta-Puerto-Rico-USA-Puerto-Rico-Premium-Outlets---Kate-Spade/Assistant-Store-Leader_JR24169\",\"locationsText\":\"Barceloneta, Puerto Rico, USA (Puerto Rico Premium Outlets - Kate Spade)\",\"postedOn\":\"Posted 3 Days Ago\",\"bulletFields\":[\"JR24169\"]},{\"title\":\"Summer Marketing Internship\",\"externalPath\":\"/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Marketing-Internship_JR20970\",\"locationsText\":\"New York, New York, USA (Corporate Headquarters)\",\"postedOn\":\"Posted 3 Days Ago\",\"bulletFields\":[\"JR20970\"]},{\"title\":\"Sr. Sales Associate\",\"externalPath\":\"/job/Cannock-GBR-Coach-West-Midlands-Outlet---Coach/Sr-Sales-Associate_JR24036\",\"locationsText\":\"Cannock, GBR (Coach West Midlands Outlet - Coach)\",\"postedOn\":\"Posted 3 Days Ago\",\"bulletFields\":[\"JR24036\"]},{\"title\":\"Manager, Employee Communications - Coach\",\"externalPath\":\"/job/New-York-New-York-USA-Corporate-Headquarters/Manager--Communications_JR14610\",\"locationsText\":\"New York, New York, USA (Corporate Headquarters)\",\"postedOn\":\"Posted 4 Days Ago\",\"bulletFields\":[\"JR14610\"]},{\"title\":\"Senior Manager, Color and Concept\",\"externalPath\":\"/job/New-York-New-York-USA-Corporate-Headquarters/Senior-Manager--Color-and-Concept_JR23806\",\"locationsText\":\"New York, New York, USA (Corporate Headquarters)\",\"postedOn\":\"Posted 5 Days Ago\",\"bulletFields\":[\"JR23806\"]}],\"facets\":[{\"facetParameter\":\"Department\",\"descriptor\":\"Department\",\"values\":[{\"descript"
+  }
+ ]
+}
