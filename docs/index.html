@@ -156,7 +156,7 @@ fetch("jobs.json", { cache: "no-store" })
   .then((d) => {
     data = d;
     document.getElementById("sub").textContent =
-      `US marketing internships from ${d.companies_checked} company job boards and five public lists. Every link goes to the company's own posting. Updated ${ago(d.updated_at)}.`;
+      `US marketing internships from ${d.companies_checked} company job boards and six public lists. Every link goes to the company's own posting. Updated ${ago(d.updated_at)}.`;
     const errs = (d.errors || []).length;
     document.getElementById("foot").innerHTML =
       `Checks every few hours. US roles only. Also pulls from ` +
@@ -164,7 +164,8 @@ fetch("jobs.json", { cache: "no-store" })
       `<a href="https://github.com/coawp-com/US-Business-Internships-2027">coawp</a>, ` +
       `<a href="https://github.com/notify-careers/summer-2027-marketing-internships-us">Notify</a>, ` +
       `<a href="https://github.com/zapplyjobs/Internships-2027">Zapply</a> and ` +
-      `<a href="https://www.ycombinator.com/jobs/role/marketing">YC</a>, keeping only roles with the company's own link.` +
+      `<a href="https://www.ycombinator.com/jobs/role/marketing">YC</a> and ` +
+      `<a href="https://internscout.org/">InternScout</a>, keeping only roles with the company's own link.` +
       (errs ? ` ${errs} job board${errs > 1 ? "s" : ""} didn't respond on the last check.` : "");
     render();
   })

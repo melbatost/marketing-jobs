@@ -467,7 +467,7 @@ LIST_MARKETING_RE = re.compile(
 )
 LIST_EXCLUDE_RE = re.compile(
     r"\b(product manag\w*|engineer\w*|risk|banking|documentation|economic development|industrial design|"
-    r"technology intern|data scien\w*|software|hardware)\b",
+    r"technology intern|data scien\w*|software|hardware|r&d|optical|research and development)\b",
     re.I,
 )
 # Tracking params that lists add to employer links. Everything else (like gh_jid) stays.
@@ -682,12 +682,60 @@ def from_yc(text=None):
     return jobs
 
 
+INTERNSCOUT_DATA = "https://raw.githubusercontent.com/bpmcginley/InternshipFinder/data/docs/data/"
+CANADA = {"AB", "BC", "MB", "NB", "NL", "NS", "NT", "NU", "ON", "PE", "QC", "SK", "YT", "Canada"}
+
+
+def from_internscout(load=None):
+    """InternScout's public listing data (the data branch of bpmcginley/InternshipFinder on GitHub).
+
+    Read from GitHub only, never internscout.org, whose terms bar scripted requests. Each
+    listing's apply_url is the employer's own posting. The files are split by state, so only
+    US files with marketing or communications roles get downloaded.
+    """
+    load = load or (lambda path: fetch_json(INTERNSCOUT_DATA + path))
+    index = load("listings/index.json")
+    jobs = []
+    for key, meta in (index.get("files") or {}).items():
+        fields = meta.get("by_field") or {}
+        if key in CANADA or not (fields.get("marketing") or fields.get("communications")):
+            continue
+        for x in load(meta["file"]):
+            tags = set(x.get("field_tags") or [])
+            title = (x.get("title") or "").strip()
+            url = x.get("apply_url") or ""
+            if x.get("status") != "open" or "internship" not in (x.get("stage") or []) or not url.startswith("http"):
+                continue
+            if "marketing" in tags:
+                if LIST_EXCLUDE_RE.search(title) and not re.search(r"marketing", title, re.I):
+                    continue
+                if DESIGN_ONLY_RE.search(title) and not DESIGN_OK_RE.search(title):
+                    continue
+            elif "communications" not in tags or not list_is_marketing(title):
+                continue
+            term = x.get("term") or ""
+            if re.search(r"20(2[0-6])", term):
+                continue
+            location = " • ".join(r.get("loc") or "" for r in (x.get("regions") or []) if r.get("loc"))
+            posted = x.get("posted_at")
+            if posted and not re.search(r"(Z|[+-]\d\d:\d\d)$", posted):
+                posted += "+00:00"
+            pay = pay_from_text(x.get("salary") or "") if x.get("salary") else None
+            job = make_job(list_company(x.get("company_name") or "", title), "internscout", x.get("id"), title,
+                           clean_url(url), location, bool(x.get("is_remote")) and not location, to_iso(posted), pay,
+                           season_of(title, term))
+            job["source"] = "InternScout"
+            jobs.append(job)
+    return jobs
+
+
 LISTS = {
     "Simplify internship list": from_simplify,
     "coawp business list": from_coawp,
     "Notify marketing list": from_notify,
     "Zapply internship list": from_zapply,
     "YC marketing jobs": from_yc,
+    "InternScout data": from_internscout,
 }
 
 
@@ -695,6 +743,16 @@ def dedupe_key(job):
     company = re.sub(r"[^a-z0-9]", "", job["company"].lower())[:8]
     title = re.sub(r"\(?\b(summer|fall|spring|winter)\s*20\d\d\b\)?|[^a-z0-9]", "", job["title"].lower())
     return company + "|" + title
+
+
+def url_key(url):
+    """The same posting reached by two links (with /apply, a trailing slash, any query) counts once."""
+    if not url:
+        return None
+    base = re.sub(r"^https?://(www\.)?", "", url.split("?")[0].split("#")[0]).lower().rstrip("/")
+    base = re.sub(r"/(apply|application)$", "", base)
+    base = base.replace("boards.greenhouse.io", "job-boards.greenhouse.io")
+    return "url|" + base
 
 
 # ---------- company list ----------
@@ -797,10 +855,10 @@ def main():
         if not is_us(j["location"]):
             dropped_non_us += 1
             continue
-        key = dedupe_key(j)
-        if key in seen_roles:
+        key, link = dedupe_key(j), url_key(j.get("url"))
+        if key in seen_roles or (link and link in seen_roles):
             continue
-        seen_roles.add(key)
+        seen_roles.update(k for k in (key, link) if k)
         posted = j.get("posted_at")
         j["first_seen"] = previous.get(j["id"]) or (posted if posted and posted < old_cutoff else stamp)
         unique[j["id"]] = j
