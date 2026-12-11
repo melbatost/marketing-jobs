@@ -305,11 +305,13 @@ def duties_from(text, limit=6):
 # ---------- how well the work matches ----------
 
 # What Maia wants to do more of, from her stated targets: brand, product marketing, brand
-# strategy, creator and growth marketing, consumer strategy and insights. Weights are hers to tune.
+# strategy, creator and growth marketing, consumer strategy and insights, and (since Dec 11)
+# internal comms and media/editorial work like her Endeavor and Adobe comms applications. Weights are hers to tune.
 GOOD = [
     ("Product marketing and launches", 3, r"product marketing|go-to-market|\bgtm\b|\blaunch(es|ing)?\b|positioning|messaging|value prop"),
     ("Brand and campaigns", 3, r"\bbrand(s|ing| strategy)?\b|campaigns?|creative briefs?|integrated marketing"),
     ("Consumer insights and research", 3, r"(consumer|customer|market|desk|competitive|competitor|audience|user|shopper|cultural|social listening)\s+(research|insights?|behaviou?r|patterns|analysis|landscape|trends?)|shopping (and buying )?patterns|surveys?|focus groups?|trend (research|reports?)"),
+    ("Comms and editorial", 3, r"internal communications|internal comms|employee (communications|engagement|stories|recognition|newsletters?)|corporate communications|executive communications|editorial|journalis\w*|newsroom|\b(write|tell|produce|pitch|edit)\w* (staff |people |employee )?(stories|articles|features|profiles)|stories about|interview(ing)? (colleagues|employees|sources|people|staff)|announcements|talking points|press releases|employer brand"),
     ("Creators and community", 2, r"creators?|influencers?|ambassadors?|communit(y|ies)|\bugc\b"),
     ("Growth and lifecycle", 2, r"\bgrowth\b|lifecycle|email marketing|\bcrm\b|a/b test|experiments?|user acquisition|retention|funnels?|conversion"),
     ("Content and copy", 2, r"\bcontent\b|copy(writing)?\b|storytelling|\bwrit(e|es|ing)\b|editorial|newsletters?|scripts?|\bvideos?\b|podcasts?|case stud(y|ies)|website"),
@@ -329,7 +331,7 @@ BAD = [
 ]
 GOOD_RE = [(name, w, re.compile(p, re.I)) for name, w, p in GOOD]
 BAD_RE = [(name, w, re.compile(p, re.I)) for name, w, p in BAD]
-CORE = {"Product marketing and launches", "Brand and campaigns", "Consumer insights and research",
+CORE = {"Comms and editorial", "Product marketing and launches", "Brand and campaigns", "Consumer insights and research",
         "Creators and community", "Growth and lifecycle", "Content and copy"}
 
 
@@ -360,7 +362,7 @@ def fit_from(text, duties):
         body = "\n".join(duties)
         good, bad = _hits(body, GOOD_RE), _hits(body, BAD_RE)
         score = 10 * (good_lines - 0.7 * bad_lines) / len(duties)
-        if {n for n, _ in good} & {"Product marketing and launches", "Brand and campaigns", "Consumer insights and research"}:
+        if {n for n, _ in good} & {"Product marketing and launches", "Brand and campaigns", "Consumer insights and research", "Comms and editorial"}:
             score += 1
         score = max(0, min(10, round(score)))
         label = "Strong match" if score >= 7 else "Some match" if score >= 4 else "Light on marketing"

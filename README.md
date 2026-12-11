@@ -4,6 +4,14 @@ Live page: https://melbatost.github.io/marketing-jobs/
 
 A job board for paid marketing internships. It checks company job boards every four hours and lists marketing, brand, growth, content, creative, communications and community internships on one page.
 
+## Not interested
+
+Every role on the board has a "Not interested" button. Pick a reason and the role hides right away.
+
+- Reasons: work isn't for me, not this company, location, pay, already applied, something else. "Show ones I passed on" brings them back, each with an Undo button.
+- Choices save in your browser first. To send them to the feed, connect a GitHub token once (the board walks you through it). Make it a fine-grained token with access to this repo only and Contents set to Read and write. It stays in your browser. Choices land in `data/feedback.json`.
+- What the feed does with them (`scripts/feedback.py`): roles you passed on stay hidden on every device. "Not this company" hides that company's future roles too. Roles whose duties look like one you passed on for its work get a "Like one you passed on" badge and drop in the Best match sort. Roles that look like one you applied to get a "Like one you applied to" badge and move up a little. Roles with no duties aren't compared.
+
 ## Job descriptions
 
 The feed reads each posting's full description, not just its title.

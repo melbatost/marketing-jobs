@@ -23,12 +23,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import describe  # noqa: E402
+import feedback  # noqa: E402
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
 COMPANIES_FILE = ROOT / "companies.json"
 OUT_FILE = ROOT / "docs" / "jobs.json"
+FEEDBACK_FILE = ROOT / "data" / "feedback.json"  # Maia's Not interested choices, saved by the board
 DESC_FILE = ROOT / "data" / "descriptions.json"  # cached posting text, so each posting is fetched once
 DESC_RETRY_HOURS = 20  # try a failed description again after this long
 DESC_BUDGET_SECONDS = 360  # stop fetching new descriptions after this long; the rest wait for the next run
@@ -42,11 +44,13 @@ MARKETING_RE = re.compile(
     r"\b(marketing|marketer|brand|branding|growth|content|creative|social|"
     r"communications?|comms|community|partnerships?|influencer|creators?|"
     r"public relations|pr|campaigns?|go-to-market|gtm|lifecycle|"
-    r"consumer insights?|editorial|copywrit\w*|merchandising|events?)\b",
+    r"consumer insights?|editorial|editors?|copywrit\w*|merchandising|events?|media|journalis\w*|"
+    r"writers?|writing|storytell\w*|newsroom|press|publicity|employer brand)\b",
     re.I,
 )
 MARKETING_DEPT_RE = re.compile(
-    r"marketing|brand|communications|comms|growth|creative|content|social|community|partnerships",
+    r"marketing|brand|communications|comms|growth|creative|content|social|community|partnerships|"
+    r"editorial|newsroom|media relations|public relations|people & culture comms",
     re.I,
 )
 TECH_RE = re.compile(
@@ -143,6 +147,8 @@ def is_marketing(title, departments):
     title_says_marketing = bool(MARKETING_RE.search(title))
     dept_says_marketing = any(MARKETING_DEPT_RE.search(d or "") for d in departments)
     if TECH_RE.search(title) and not re.search(r"marketing", title, re.I):
+        return False
+    if re.search(r"technical writ|grant writ|medical writ", title, re.I):
         return False
     if DESIGN_ONLY_RE.search(title) and not DESIGN_OK_RE.search(title):
         return False
@@ -459,6 +465,40 @@ def from_teamtailor(company):
     return jobs
 
 
+def from_workday(company):
+    """A Workday career site. The slug is "host/site", like adobe.wd5.myworkdayjobs.com/external_experienced.
+    Workday rate-limits fast callers, so this shares describe.py's one-at-a-time lock."""
+    host, site = company["slug"].split("/", 1)
+    tenant = host.split(".")[0]
+    jobs, offset = [], 0
+    while offset < 200:
+        with describe._workday_lock:
+            time.sleep(1.2)
+            req = Request(f"https://{host}/wday/cxs/{tenant}/{site}/jobs",
+                          data=json.dumps({"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "intern"}).encode(),
+                          headers={"User-Agent": describe.BROWSER_UA, "Accept": "application/json", "Content-Type": "application/json"})
+            with urlopen(req, timeout=30) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+        page = data.get("jobPostings") or []
+        for j in page:
+            title = j.get("title") or ""
+            if not is_marketing(title, []):
+                continue
+            posted = None
+            m = re.search(r"(Today|Yesterday|(\d+)\+? Days? Ago)", j.get("postedOn") or "")
+            if m:
+                days = 0 if m[1] == "Today" else 1 if m[1] == "Yesterday" else int(m[2])
+                posted = (datetime.now(timezone.utc) - timedelta(days=days)).replace(microsecond=0).isoformat()
+            path = j.get("externalPath") or ""
+            jobs.append(make_job(company, "workday", path.rsplit("_", 1)[-1] or path, title,
+                                 f"https://{host}/{site}{path}", j.get("locationsText") or "", False, posted, None,
+                                 season_of(title)))
+        offset += len(page)
+        if not page or offset >= (data.get("total") or 0):
+            break
+    return jobs
+
+
 BOARDS = {
     "greenhouse": from_greenhouse,
     "lever": from_lever,
@@ -467,6 +507,7 @@ BOARDS = {
     "smartrecruiters": from_smartrecruiters,
     "teamtailor": from_teamtailor,
     "page": from_page,
+    "workday": from_workday,
 }
 
 
@@ -489,12 +530,15 @@ NOTIFY_ROW = re.compile(
 LIST_MARKETING_RE = re.compile(
     r"\b(marketing|marketer|brand|branding|social media|communications|public relations|pr|publicity|"
     r"influencer|creators?|copywrit\w*|consumer insights?|go-to-market|gtm|creative(?! technolog)|"
-    r"content (?:creat\w*|market\w*|strateg\w*|design)|partnerships?|campaigns?)\b",
+    r"content (?:creat\w*|market\w*|strateg\w*|design)|partnerships?|campaigns?|comms|editorial|editors?|"
+    r"journalis\w*|writers?|writing|storytell\w*|newsroom|press|employer brand|"
+    r"media(?! (?:engineer|technolog|systems|lab|services|operations)))\b",
     re.I,
 )
 LIST_EXCLUDE_RE = re.compile(
     r"\b(product manag\w*|engineer\w*|risk|banking|documentation|economic development|industrial design|"
-    r"technology intern|data scien\w*|software|hardware|r&d|optical|research and development)\b",
+    r"technology intern|data scien\w*|software|hardware|r&d|optical|research and development|"
+    r"technical writ\w*|grant writ\w*|medical writ\w*|legal|regulatory)\b",
     re.I,
 )
 # Tracking params that lists add to employer links. Everything else (like gh_jid) stays.
@@ -725,7 +769,7 @@ def from_internscout(load=None):
     jobs = []
     for key, meta in (index.get("files") or {}).items():
         fields = meta.get("by_field") or {}
-        if key in CANADA or not (fields.get("marketing") or fields.get("communications")):
+        if key in CANADA or not (fields.get("marketing") or fields.get("communications") or fields.get("media")):
             continue
         for x in load(meta["file"]):
             tags = set(x.get("field_tags") or [])
@@ -738,7 +782,7 @@ def from_internscout(load=None):
                     continue
                 if DESIGN_ONLY_RE.search(title) and not DESIGN_OK_RE.search(title):
                     continue
-            elif "communications" not in tags or not list_is_marketing(title):
+            elif not (tags & {"communications", "media"}) or not list_is_marketing(title):
                 continue
             term = x.get("term") or ""
             if re.search(r"20(2[0-6])", term):
@@ -963,6 +1007,7 @@ def main():
         unique[j["id"]] = j
     jobs = sorted(unique.values(), key=lambda j: (j["first_seen"], j["posted_at"] or ""), reverse=True)
     desc_stats = add_descriptions(jobs, stamp)
+    fb_stats = feedback.apply(jobs, feedback.load(FEEDBACK_FILE))
 
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUT_FILE.write_text(json.dumps({
@@ -975,6 +1020,7 @@ def main():
     print(f"{len(jobs)} US roles from {len(companies)} companies and {len(LISTS)} lists "
           f"({dropped_non_us} non-US dropped), {len(errors)} errors")
     print("Descriptions:", ", ".join(f"{k} {v}" for k, v in desc_stats.items()))
+    print("Feedback:", ", ".join(f"{k} {v}" for k, v in fb_stats.items()))
     for e in errors:
         print(f"  ! {e['company']}: {e['error']}", file=sys.stderr)
 

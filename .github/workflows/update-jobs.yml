@@ -37,5 +37,6 @@ jobs:
             echo "No changes"
           else
             git commit -m "Update jobs"
+            git pull --rebase -q
             git push
           fi

@@ -45,6 +45,16 @@
   details ul { margin: 6px 0 4px; padding-left: 18px; }
   details li { margin: 3px 0; }
   .why { color: var(--muted); font-size: 13px; margin: 4px 0 0; }
+  .pass { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .pass button { font: inherit; font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--muted); cursor: pointer; }
+  .pass button:hover { color: var(--ink); border-color: var(--ink); }
+  .pass .label { font-size: 12px; color: var(--muted); }
+  tr.passed td { opacity: 0.55; }
+  .sync { margin: 0 0 14px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); font-size: 14px; }
+  .sync input { font: inherit; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; width: min(420px, 100%); }
+  .sync button { font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; border: 0; background: var(--ink); color: var(--paper); cursor: pointer; }
+  .sync ol { margin: 6px 0; padding-left: 20px; color: var(--muted); }
+  .linkish { background: none; border: 0; padding: 0; font: inherit; color: var(--muted); text-decoration: underline; cursor: pointer; }
   .empty { padding: 40px; text-align: center; color: var(--muted); }
   footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
   footer a { color: var(--muted); }
@@ -71,6 +81,7 @@
     <button class="chip" data-key="hideB2B" aria-pressed="false">Hide B2B</button>
     <button class="chip" data-key="hideGrad" aria-pressed="true">Hide MBA/PhD</button>
     <button class="chip" data-key="hideLight" aria-pressed="false">Hide light on marketing</button>
+    <button class="chip" data-key="showPassed" aria-pressed="false">Show ones I passed on</button>
     <select class="chip" id="sort" aria-label="Sort">
       <option value="new">Newest first</option>
       <option value="fit">Best match first</option>
@@ -82,6 +93,7 @@
     </select>
   </div>
 
+  <div class="sync" id="sync" hidden></div>
   <p class="count" id="count"></p>
   <table>
     <thead><tr><th>Role</th><th>Company</th><th>Pay</th><th>Location</th><th>Added</th></tr></thead>
@@ -92,12 +104,109 @@
 </main>
 
 <script>
-const DEFAULTS = { sort: "new", hideLight: false, startupsOnly: false, hideRemote: true, hideUnderFloor: false, hideB2BFinance: true, hideB2B: false, hideGrad: true, window: "all" };
+const DEFAULTS = { showPassed: false, sort: "new", hideLight: false, startupsOnly: false, hideRemote: true, hideUnderFloor: false, hideB2BFinance: true, hideB2B: false, hideGrad: true, window: "all" };
 let prefs = { ...DEFAULTS };
 try { prefs = { ...DEFAULTS, ...JSON.parse(localStorage.getItem("mj-prefs-v2") || "{}") }; } catch (e) {}
 const save = () => { try { localStorage.setItem("mj-prefs-v2", JSON.stringify(prefs)); } catch (e) {} };
 
 let data = { jobs: [] };
+
+// ---------- Not interested ----------
+// Choices hide a role right away in this browser. With a GitHub token they're also saved to
+// data/feedback.json in the repo, where the feed reads them on its next run.
+const REPO = "melbatost/marketing-jobs", FB_PATH = "data/feedback.json";
+const REASONS = [
+  ["work", "Work isn't for me"], ["company", "Not this company"], ["location", "Location"],
+  ["pay", "Pay"], ["applied", "Already applied"], ["other", "Something else"],
+];
+const REASON_LABEL = Object.fromEntries(REASONS);
+const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") ?? d; } catch (e) { return d; } };
+const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+let mine = load("mj-decisions", {});   // id -> latest decision made in this browser
+let queue = load("mj-queue", []);       // decisions not yet saved to GitHub
+let openPass = null;                    // id of the row showing reason buttons
+let syncNote = "";
+
+const norm = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+function passedReason(j) {
+  const d = mine[j.id];
+  if (d) return d.undo ? null : d.reason;
+  if (j.dismissed) return j.dismissed;
+  const muted = Object.values(mine).some((x) => !x.undo && x.reason === "company" && norm(x.company) === norm(j.company));
+  return muted ? "company" : null;
+}
+
+function decide(id, reason) {
+  const j = data.jobs.find((x) => x.id === id);
+  if (!j) return;
+  const d = reason
+    ? { id, reason, company: j.company, title: j.title, url: j.url, duties: j.duties || [], at: new Date().toISOString(), undo: false }
+    : { id, company: j.company, title: j.title, at: new Date().toISOString(), undo: true };
+  mine[id] = d; queue.push(d); openPass = null;
+  store("mj-decisions", mine); store("mj-queue", queue);
+  render(); flush();
+}
+
+const token = () => load("mj-gh-token", "");
+const b64decode = (s) => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, "")), (c) => c.charCodeAt(0)));
+function b64encode(str) {
+  const bytes = new TextEncoder().encode(str); let bin = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+
+let flushing = false;
+async function flush(attempt = 0) {
+  if (!queue.length || !token() || flushing) { renderSync(); return; }
+  flushing = true;
+  const api = `https://api.github.com/repos/${REPO}/contents/${FB_PATH}`;
+  const headers = { Authorization: `Bearer ${token()}`, Accept: "application/vnd.github+json" };
+  try {
+    const r = await fetch(api + "?ref=main", { headers, cache: "no-store" });
+    let file = { decisions: [] }, sha;
+    if (r.ok) { const j = await r.json(); sha = j.sha; file = JSON.parse(b64decode(j.content)); }
+    else if (r.status !== 404) throw new Error(r.status === 401 ? "the token didn't work" : `GitHub said ${r.status}`);
+    const sending = queue.slice();
+    file.decisions = (file.decisions || []).concat(sending);
+    const n = sending.filter((d) => !d.undo).length;
+    const put = await fetch(api, { method: "PUT", headers, body: JSON.stringify({
+      message: n ? `Not interested: ${n} role${n > 1 ? "s" : ""}` : "Undo not interested",
+      content: b64encode(JSON.stringify(file, null, 1) + "\n"), branch: "main", ...(sha ? { sha } : {}),
+    }) });
+    if ((put.status === 409 || put.status === 422) && attempt < 2) { flushing = false; return flush(attempt + 1); }
+    if (!put.ok) throw new Error(put.status === 403 || put.status === 404 ? "the token can't write to the repo" : `GitHub said ${put.status}`);
+    queue = queue.slice(sending.length); store("mj-queue", queue); syncNote = "";
+  } catch (e) {
+    syncNote = `Couldn't save to the feed: ${e.message}.`;
+  }
+  flushing = false; renderSync();
+}
+
+function renderSync() {
+  const box = document.getElementById("sync");
+  if (!queue.length && !syncNote) { box.hidden = true; return; }
+  box.hidden = false;
+  const n = queue.length;
+  if (token()) {
+    box.innerHTML = `${esc(syncNote || `Saving ${n} choice${n > 1 ? "s" : ""} to the feed…`)} ` +
+      `<button class="linkish" id="retry">Try again</button> · <button class="linkish" id="forget">Use a different token</button>`;
+    document.getElementById("retry").onclick = () => { syncNote = ""; flush(); };
+    document.getElementById("forget").onclick = () => { localStorage.removeItem("mj-gh-token"); renderSync(); };
+    return;
+  }
+  box.innerHTML = `${n} choice${n > 1 ? "s are" : " is"} only saved in this browser. To send ${n > 1 ? "them" : "it"} to the feed so it can learn from ${n > 1 ? "them" : "it"}, connect GitHub once:
+    <ol>
+      <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a>.</li>
+      <li>Repository access: Only select repositories, then pick marketing-jobs.</li>
+      <li>Permissions: Contents, Read and write. Nothing else.</li>
+      <li>Generate it and paste it here. It stays in this browser only.</li>
+    </ol>
+    <input id="tok" type="password" placeholder="github_pat_…" autocomplete="off"> <button id="savetok">Connect</button>`;
+  document.getElementById("savetok").onclick = () => {
+    const v = document.getElementById("tok").value.trim();
+    if (v) { store("mj-gh-token", v); flush(); }
+  };
+}
 
 function ago(iso) {
   if (!iso) return "";
@@ -120,6 +229,7 @@ function render() {
   const windowDays = prefs.window === "all" ? null : Number(prefs.window);
   const now = Date.now();
   const rows = data.jobs.filter((j) => {
+    if (!prefs.showPassed && passedReason(j)) return false;
     if (prefs.startupsOnly && !j.tags.includes("startup")) return false;
     if (prefs.hideRemote && j.remote_only) return false;
     if (prefs.hideUnderFloor && j.under_floor) return false;
@@ -133,7 +243,8 @@ function render() {
   });
   if (prefs.sort === "fit") rows.sort((a, b) => (b.fit ?? -1) - (a.fit ?? -1) || String(b.first_seen).localeCompare(String(a.first_seen)));
 
-  document.getElementById("count").textContent = `${rows.length} of ${data.jobs.length} roles`;
+  const passedCount = data.jobs.filter(passedReason).length;
+  document.getElementById("count").textContent = `${rows.length} of ${data.jobs.length} roles` + (passedCount ? ` · you've passed on ${passedCount}` : "");
   const body = document.getElementById("rows");
   if (!rows.length) {
     body.innerHTML = `<tr><td colspan="5" class="empty">Nothing matches right now. Try turning off a filter.</td></tr>`;
@@ -147,6 +258,8 @@ function render() {
     else if (j.fit_label === "Light on marketing") badges.push(`<span class="badge warn">Light on marketing</span>`);
     else if (j.fit_label === "Duties unclear") badges.push(`<span class="badge">Duties unclear</span>`);
     if (j.found_by === "description") badges.push(`<span class="badge">Found by its duties</span>`);
+    if (j.like_passed) badges.push(`<span class="badge warn" title="${esc(j.like_passed)}">Like one you passed on</span>`);
+    if (j.like_applied) badges.push(`<span class="badge good" title="${esc(j.like_applied)}">Like one you applied to</span>`);
     if (j.tags.includes("startup")) badges.push(`<span class="badge">Startup</span>`);
     if (j.season) badges.push(`<span class="badge">${esc(j.season)}</span>`);
     if (j.remote_only) badges.push(`<span class="badge">Remote only</span>`);
@@ -154,8 +267,13 @@ function render() {
     if (j.under_floor) badges.push(`<span class="badge warn">Under $${data.pay_floor}/hr</span>`);
     if (j.tags.includes("b2b-finance")) badges.push(`<span class="badge">B2B finance</span>`);
     else if (j.tags.includes("b2b")) badges.push(`<span class="badge">B2B</span>`);
-    return `<tr>
-      <td data-label="Role"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${badges.length ? `<div class="badges">${badges.join("")}</div>` : ""}${duties(j)}</td>
+    const reason = passedReason(j);
+    let pass;
+    if (reason) pass = `<div class="pass"><span class="label">Passed: ${esc(REASON_LABEL[reason] || reason)}</span><button data-undo="${esc(j.id)}">Undo</button></div>`;
+    else if (openPass === j.id) pass = `<div class="pass"><span class="label">Why?</span>${REASONS.map(([k, l]) => `<button data-pass="${esc(j.id)}" data-reason="${k}">${l}</button>`).join("")}<button data-cancel="1">Cancel</button></div>`;
+    else pass = `<div class="pass"><button data-open="${esc(j.id)}">Not interested</button></div>`;
+    return `<tr class="${reason ? "passed" : ""}">
+      <td data-label="Role"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${badges.length ? `<div class="badges">${badges.join("")}</div>` : ""}${duties(j)}${pass}</td>
       <td data-label="Company" class="company">${esc(j.company)}</td>
       <td data-label="Pay" class="pay ${j.pay ? "" : "muted"}">${esc(j.pay || "Not listed")}</td>
       <td data-label="Location" class="muted">${esc(j.location)}</td>
@@ -176,7 +294,16 @@ document.querySelectorAll("[data-key]").forEach((b) => b.addEventListener("click
 document.getElementById("window").addEventListener("change", (e) => { prefs.window = e.target.value; save(); render(); });
 document.getElementById("sort").addEventListener("change", (e) => { prefs.sort = e.target.value; save(); render(); });
 document.getElementById("q").addEventListener("input", render);
+document.getElementById("rows").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  if (b.dataset.open) { openPass = b.dataset.open; render(); }
+  else if (b.dataset.cancel) { openPass = null; render(); }
+  else if (b.dataset.pass) decide(b.dataset.pass, b.dataset.reason);
+  else if (b.dataset.undo) decide(b.dataset.undo, null);
+});
 syncControls();
+flush();
 
 fetch("jobs.json", { cache: "no-store" })
   .then((r) => r.json())
