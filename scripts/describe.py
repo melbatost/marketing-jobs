@@ -13,6 +13,8 @@ role actually involves. Everything here is standard library only.
 import html
 import json
 import re
+import threading
+import time
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
@@ -113,10 +115,47 @@ def _workable(m):
     return "\n\n".join(p for p in parts if p)
 
 
+_workday_lock = threading.Lock()
+
+
 def _workday(m):
+    """Workday rate-limits fast callers, so these go one at a time with a pause, and back off on 429."""
     host, tenant, site, path = m["host"], m["tenant"], m["site"], m["path"]
-    data = json.loads(_get(f"https://{host}/wday/cxs/{tenant}/{site}/job/{path}", ua=BROWSER_UA))
-    return text_from_html((data.get("jobPostingInfo") or {}).get("jobDescription"))
+    url = f"https://{host}/wday/cxs/{tenant}/{site}/job/{path}"
+    for attempt in range(3):
+        with _workday_lock:
+            time.sleep(1.2)
+            try:
+                data = json.loads(_get(url, ua=BROWSER_UA))
+                return text_from_html((data.get("jobPostingInfo") or {}).get("jobDescription"))
+            except HTTPError as e:
+                if e.code != 429:
+                    raise
+            time.sleep(10 * (attempt + 1))
+    return None
+
+
+def _oracle(m):
+    """Oracle Cloud career sites (like Macy's) have a public requisition endpoint."""
+    url = (f"https://{m['host']}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails"
+           f"?expand=all&onlyData=true&finder=ById;Id=%22{m['id']}%22,siteNumber={m['site']}")
+    items = json.loads(_get(url)).get("items") or []
+    if not items:
+        return None
+    job = items[0]
+    parts = [text_from_html(job.get(k) or "") for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr")]
+    return "\n\n".join(p for p in parts if p)
+
+
+def _bamboohr(m):
+    data = json.loads(_get(f"https://{m['co']}.bamboohr.com/careers/{m['id']}/detail"))
+    job = (data.get("result") or {}).get("jobOpening") or {}
+    return text_from_html(job.get("description") or "")
+
+
+def _icims(m):
+    # iCIMS pages wrap the posting in an iframe. The iframe version carries the JobPosting data.
+    return _json_ld(f"https://{m['host']}/jobs/{m['id']}/job?in_iframe=1")
 
 
 def _json_ld(url):
@@ -148,6 +187,9 @@ ROUTES = [
     (re.compile(r"apply\.workable\.com/(?P<slug>(?!j/|api/)[^/?#]+)/j/(?P<id>[A-Z0-9]+)"), _workable),
     (re.compile(r"(?P<host>(?P<tenant>[a-z0-9-]+)\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?(?P<site>[^/?#]+)/job/(?P<path>[^?#]+)"), _workday),
     (re.compile(r"(?P<host>wd\d+\.myworkdaysite\.com)/(?:[a-z]{2}-[A-Z]{2}/)?recruiting/(?P<tenant>[^/?#]+)/(?P<site>[^/?#]+)/job/(?P<path>[^?#]+)"), _workday),
+    (re.compile(r"(?P<host>[a-z0-9.-]+\.oraclecloud\.com)/hcmUI/CandidateExperience/[a-z]{2}(?:-[A-Z]{2})?/sites/(?P<site>[^/?#]+)/(?:requisitions/preview|job)/(?P<id>\d+)"), _oracle),
+    (re.compile(r"(?P<co>[a-z0-9-]+)\.bamboohr\.com/(?:careers|jobs)/(?:view\.php\?id=)?(?P<id>\d+)"), _bamboohr),
+    (re.compile(r"(?P<host>[a-z0-9.-]+\.icims\.com)/jobs/(?P<id>\d+)"), _icims),
 ]
 
 

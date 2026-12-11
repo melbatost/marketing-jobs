@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 COMPANIES_FILE = ROOT / "companies.json"
 OUT_FILE = ROOT / "docs" / "jobs.json"
 DESC_FILE = ROOT / "data" / "descriptions.json"  # cached posting text, so each posting is fetched once
-DESC_RETRY_DAYS = 2  # try a failed description again after this long
+DESC_RETRY_HOURS = 20  # try a failed description again after this long
 
 PAY_FLOOR = 20  # dollars per hour
 HOURS_PER_YEAR = 2080
@@ -838,12 +838,12 @@ def load_companies():
 
 def add_descriptions(jobs, stamp):
     """Give every role its posting text, duties and fit. Text is cached in data/descriptions.json,
-    so a posting is only fetched once (or again after a failed try, DESC_RETRY_DAYS later)."""
+    so a posting is only fetched once (or again after a failed try, DESC_RETRY_HOURS later)."""
     try:
         cache = json.loads(DESC_FILE.read_text()) if DESC_FILE.exists() else {}
     except ValueError:
         cache = {}
-    retry_before = (datetime.now(timezone.utc) - timedelta(days=DESC_RETRY_DAYS)).isoformat()
+    retry_before = (datetime.now(timezone.utc) - timedelta(hours=DESC_RETRY_HOURS)).isoformat()
     stats = {"from board": 0, "cached": 0, "fetched": 0, "missing": 0}
 
     def needs_fetch(j):
