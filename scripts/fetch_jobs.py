@@ -472,13 +472,23 @@ def from_workday(company):
     tenant = host.split(".")[0]
     jobs, offset = [], 0
     while offset < 200:
-        with describe._workday_lock:
-            time.sleep(1.2)
-            req = Request(f"https://{host}/wday/cxs/{tenant}/{site}/jobs",
-                          data=json.dumps({"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "intern"}).encode(),
-                          headers={"User-Agent": describe.BROWSER_UA, "Accept": "application/json", "Content-Type": "application/json"})
-            with urlopen(req, timeout=30) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
+        data = None
+        for attempt in range(3):  # Workday answers 429 when it thinks we're too fast; wait and retry
+            with describe._workday_lock:
+                time.sleep(1.5)
+                req = Request(f"https://{host}/wday/cxs/{tenant}/{site}/jobs",
+                              data=json.dumps({"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "intern"}).encode(),
+                              headers={"User-Agent": describe.BROWSER_UA, "Accept": "application/json",
+                                       "Accept-Language": "en-US", "Content-Type": "application/json",
+                                       "Origin": f"https://{host}", "Referer": f"https://{host}/{site}"})
+                try:
+                    with urlopen(req, timeout=30) as resp:
+                        data = json.loads(resp.read().decode("utf-8"))
+                    break
+                except HTTPError as e:
+                    if e.code != 429 or attempt == 2:
+                        raise
+            time.sleep(15 * (attempt + 1))
         page = data.get("jobPostings") or []
         for j in page:
             title = j.get("title") or ""
