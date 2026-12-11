@@ -4,6 +4,16 @@ Live page: https://melbatost.github.io/marketing-jobs/
 
 A job board for paid marketing internships. It checks company job boards every four hours and lists marketing, brand, growth, content, creative, communications and community internships on one page.
 
+## Job descriptions
+
+The feed reads each posting's full description, not just its title.
+
+- `scripts/describe.py` gets the text from the job board's own API (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Workday, Oracle, BambooHR) or from the JobPosting data most career pages include. Text is cached in `data/descriptions.json`, so each posting is fetched once. A run spends at most 6 minutes on new descriptions and leaves the rest for the next run.
+- It pulls up to 6 lines from the responsibilities section. That's "What you'd do" on the board.
+- It labels how much of the work is marketing: Strong match, Some match, Light on marketing, or Duties unclear when there's no responsibilities list to read. The score is the share of duties that are product marketing, brand, insights, creator, growth or content work, minus duties like sales calls and admin. The word lists live in `GOOD` and `BAD` in `describe.py`.
+- Company boards also keep internships whose title doesn't say marketing but whose duties do. Those show "Found by its duties".
+- List roles that link to job sites like Indeed or ZipRecruiter are dropped, since they aren't the company's own posting.
+
 ## How it works
 
 - `companies.json` lists the companies to check and which job board each one uses (Greenhouse, Lever, Ashby, Workable, SmartRecruiters or Teamtailor). Startups with no job board can be added as a careers page.

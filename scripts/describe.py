@@ -235,7 +235,11 @@ STOP_HEAD_RE = re.compile(
 NOT_A_DUTY_RE = re.compile(
     r"^(currently|pursuing|enrolled|experience|strong|proficien|excellent|ability|bachelor|must|minimum|"
     r"familiarity|knowledge|you are|you have|available|graduat|eligible|authorized|preferred|a passion|"
-    r"passion|interest in|comfortable|detail[- ]oriented|self[- ]starter|\d+\+? years)",
+    r"passion|interest in|comfortable|detail[- ]oriented|self[- ]starter|\d+\+? years|applicants?|candidates?|"
+    r"requires?|a minimum|paid\b|full[- ]time|part[- ]time|position (will be|is)|based (in|out)|located|"
+    r"the internship program|\d+[- ]weeks?|hours|salary|compensation|benefits|start date|dates?:|gpa|"
+    r"be (enrolled|at least|authorized|able|available|a |an )|able to|willing|flexibility|can (work|commit)|"
+    r"approach all|open to)",
     re.I,
 )
 
@@ -251,29 +255,40 @@ def _clean(line):
     return line[:217].rstrip() + "..." if len(line) > 220 else line
 
 
+WEAK_HEAD_RE = re.compile(r"^(about )?(the|your|this) (role|opportunity|position)|role overview|in this role|^about the (role|job|internship)", re.I)
+
+
+def _section(lines, i, limit):
+    """Duties under the heading at lines[i]: its bullets, or its paragraphs when it has no bullets."""
+    items, prose = [], []
+    for nxt in lines[i + 1:]:
+        if _is_heading(nxt) and (STOP_HEAD_RE.search(nxt) or items):
+            break
+        if BULLET_RE.match(nxt):
+            items.append(_clean(nxt))
+        elif not items and not _is_heading(nxt) and len(nxt) > 25:
+            prose.append(_clean(nxt))
+        if len(items) >= limit:
+            break
+    items = [x for x in items if not NOT_A_DUTY_RE.search(x)]
+    if len(items) >= 2:
+        return items[:limit]
+    prose = [x for x in prose if not NOT_A_DUTY_RE.search(x)]
+    return prose[:limit] if len(prose) >= 2 else []
+
+
 def duties_from(text, limit=6):
     """Lines from the posting's responsibilities section, or its first list of tasks."""
     if not text:
         return []
     lines = [l.strip() for l in text.split("\n") if l.strip()]
-    for i, line in enumerate(lines):
-        if not (_is_heading(line) and DUTIES_HEAD_RE.search(line) and not STOP_HEAD_RE.search(line)):
-            continue
-        items, prose = [], []
-        for nxt in lines[i + 1:]:
-            if _is_heading(nxt) and (STOP_HEAD_RE.search(nxt) or items):
-                break
-            if BULLET_RE.match(nxt):
-                items.append(_clean(nxt))
-            elif not items:
-                prose.append(nxt)
-            if len(items) >= limit:
-                break
-        if items:
-            return items[:limit]
-        if prose:
-            sentences = re.split(r"(?<=[.!?])\s+", " ".join(prose))
-            return [_clean(s) for s in sentences if len(s) > 25][:min(limit, 4)]
+    heads = [i for i, line in enumerate(lines)
+             if _is_heading(line) and DUTIES_HEAD_RE.search(line) and not STOP_HEAD_RE.search(line)]
+    # "Responsibilities" or "What you'll do" beats a general "About the role".
+    for i in sorted(heads, key=lambda i: (bool(WEAK_HEAD_RE.search(lines[i])), i)):
+        found = _section(lines, i, limit)
+        if found:
+            return found
     # No responsibilities heading: use the first run of 3+ bullets that read like tasks.
     run = []
     for line in lines + [""]:
@@ -294,12 +309,13 @@ def duties_from(text, limit=6):
 GOOD = [
     ("Product marketing and launches", 3, r"product marketing|go-to-market|\bgtm\b|\blaunch(es|ing)?\b|positioning|messaging|value prop"),
     ("Brand and campaigns", 3, r"\bbrand(s|ing| strategy)?\b|campaigns?|creative briefs?|integrated marketing"),
-    ("Consumer insights and research", 3, r"consumer insights?|user research|market research|customer research|surveys?|focus groups?|competitive (analysis|research|landscape)|audience (research|insights)|cultural trends?|trend (research|reports?)"),
+    ("Consumer insights and research", 3, r"(consumer|customer|market|desk|competitive|competitor|audience|user|shopper|cultural|social listening)\s+(research|insights?|behaviou?r|patterns|analysis|landscape|trends?)|shopping (and buying )?patterns|surveys?|focus groups?|trend (research|reports?)"),
     ("Creators and community", 2, r"creators?|influencers?|ambassadors?|communit(y|ies)|\bugc\b"),
     ("Growth and lifecycle", 2, r"\bgrowth\b|lifecycle|email marketing|\bcrm\b|a/b test|experiments?|user acquisition|retention|funnels?|conversion"),
     ("Content and copy", 2, r"\bcontent\b|copy(writing)?\b|storytelling|\bwrit(e|es|ing)\b|editorial|newsletters?|scripts?|\bvideos?\b|podcasts?|case stud(y|ies)|website"),
-    ("Partnerships and PR", 1, r"partnerships?|public relations|\bpr\b|press|media relations|communications plan"),
+    ("Partnerships and PR", 1, r"partnerships?|public relations|\bpr\b|press|media relations|communications (plan|strateg\w*|outreach|campaigns?)|publicity"),
     ("Social media", 1, r"social media|tiktok|instagram|short[- ]form|social content|social strategy"),
+    ("General marketing", 0, r"marketing|collateral|promotional|promotions?\b"),
     ("Data and reporting", 1, r"analy[sz](e|is|ing)|metrics|dashboards?|performance reports?|kpis?"),
     ("AI tools", 1, r"\bai\b|generative|\bllms?\b|chatgpt|claude"),
 ]
@@ -317,7 +333,7 @@ CORE = {"Product marketing and launches", "Brand and campaigns", "Consumer insig
         "Creators and community", "Growth and lifecycle", "Content and copy"}
 
 
-SUPPORTING = {"Data and reporting", "AI tools"}  # good to see, but not marketing work on their own
+SUPPORTING = {"Data and reporting", "AI tools", "General marketing"}  # good to see, but not marketing work on their own
 
 
 def _hits(body, table):
@@ -334,7 +350,12 @@ def fit_from(text, duties):
     if not text and not duties:
         return None, "No description", []
     if len(duties) >= 3:
-        good_lines = sum(1 for d in duties if any(n not in SUPPORTING for n, _ in _hits(d, GOOD_RE)))
+        def credit(d):
+            names = {n for n, _ in _hits(d, GOOD_RE)}
+            if names - SUPPORTING:
+                return 1  # a kind of marketing work Maia targets
+            return 0.5 if "General marketing" in names else 0  # says marketing, but not which kind
+        good_lines = sum(credit(d) for d in duties)
         bad_lines = sum(1 for d in duties if _hits(d, BAD_RE))
         body = "\n".join(duties)
         good, bad = _hits(body, GOOD_RE), _hits(body, BAD_RE)

@@ -772,6 +772,19 @@ def dedupe_key(job):
     return company + "|" + title
 
 
+# Job sites that repost other companies' roles. A list role linking here isn't the company's own posting.
+AGGREGATOR_RE = re.compile(
+    r"(^|\.)(indeed|ziprecruiter|monster|jobleads|snagajob|interninsider|linkedin|glassdoor|simplyhired|talent|"
+    r"careerbuilder|lensa|jobright|simplify|zapply|wayup|joinhandshake|ladders|dice|jooble|adzuna|getwork|"
+    r"whatjobs|jobgether|builtin|wellfound)\.(com|me|jobs|io|co)$|^go\.vansh\.nyc$"
+)
+
+
+def is_aggregator(url):
+    host = re.sub(r"^https?://(www\.)?", "", url or "").split("/")[0].lower()
+    return bool(AGGREGATOR_RE.search(host))
+
+
 def url_key(url):
     """The same posting reached by two links (with /apply, a trailing slash, any query) counts once."""
     if not url:
@@ -939,6 +952,8 @@ def main():
         if not is_us(j["location"]):
             dropped_non_us += 1
             continue
+        if j.get("source") and is_aggregator(j.get("url")):
+            continue  # a list role that links to a job site instead of the company
         key, link = dedupe_key(j), url_key(j.get("url"))
         if key in seen_roles or (link and link in seen_roles):
             continue
