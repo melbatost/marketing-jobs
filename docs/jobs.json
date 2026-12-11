@@ -1,21 +1,8 @@
 {
- "updated_at": "2026-12-11T21:42:32+00:00",
+ "updated_at": "2026-12-11T21:51:39+00:00",
  "pay_floor": 20,
  "companies_checked": 176,
- "errors": [
-  {
-   "company": "Adobe",
-   "error": "HTTP 429"
-  },
-  {
-   "company": "NVIDIA",
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Warner Bros. Discovery",
-   "error": "HTTP 429"
-  }
- ],
+ "errors": [],
  "jobs": [
   {
    "id": "coawp:sharkninja:0a2b4ce8-c88e-40c6-b6d9-344ca38dc35f",
@@ -404,7 +391,7 @@
    "url": "https://job-boards.greenhouse.io/formlabs/jobs/8439195",
    "location": "Somerville, MA",
    "remote_only": false,
-   "posted_at": "2026-12-10T21:42:47+00:00",
+   "posted_at": "2026-12-10T21:52:06+00:00",
    "season": "Spring 2027",
    "tags": [],
    "grad_only": false,
@@ -1534,35 +1521,6 @@
    "found_by": "title"
   },
   {
-   "id": "zapply:crusoe:ashby-crusoe-a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d",
-   "company": "Crusoe",
-   "title": "Communications Intern",
-   "url": "https://jobs.ashbyhq.com/crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d",
-   "location": "San Francisco, CA - US",
-   "remote_only": false,
-   "posted_at": "2026-12-08T21:42:47+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 30.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "source": "Zapply",
-   "first_seen": "2026-12-08T23:35:18+00:00",
-   "duties": [],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Consumer insights and research",
-    "Comms and editorial"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:crusoe:b662f5b7f1eedf7d",
    "company": "Crusoe",
    "title": "Marketing Events Intern",
@@ -1586,6 +1544,35 @@
    "fit_why": [
     "Consumer insights and research",
     "Growth and lifecycle"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "zapply:crusoe:ashby-crusoe-a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d",
+   "company": "Crusoe",
+   "title": "Communications Intern",
+   "url": "https://jobs.ashbyhq.com/crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d",
+   "location": "San Francisco, CA - US",
+   "remote_only": false,
+   "posted_at": "2026-12-07T21:52:06+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$30/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 30.0,
+   "pay_max_hourly": 30.0,
+   "under_floor": false,
+   "source": "Zapply",
+   "first_seen": "2026-12-08T23:35:18+00:00",
+   "duties": [],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Comms and editorial"
    ],
    "found_by": "title"
   },
@@ -2415,7 +2402,7 @@
    "url": "https://jobs.ashbyhq.com/crusoe/c73e5d49-fcc0-4a27-97aa-020183b9002c",
    "location": "San Francisco, CA - US",
    "remote_only": false,
-   "posted_at": "2026-12-08T21:42:47+00:00",
+   "posted_at": "2026-12-07T21:52:06+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -2726,7 +2713,7 @@
    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4733509006",
    "location": "New York, NY",
    "remote_only": false,
-   "posted_at": "2026-12-04T21:42:47+00:00",
+   "posted_at": "2026-12-04T21:52:06+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -10151,6 +10138,39 @@
    "found_by": "title"
   },
   {
+   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173413",
+   "company": "Adobe",
+   "title": "2027 Intern - Communications",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Communications_R173413",
+   "location": "2 Locations",
+   "remote_only": false,
+   "posted_at": "2026-11-12T21:51:49+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$25–$30/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 25.0,
+   "pay_max_hourly": 30.0,
+   "under_floor": false,
+   "first_seen": "2026-11-12T21:51:49+00:00",
+   "duties": [
+    "Build your network by attending various meetings to understand our priorities, the business, and the role of communications.",
+    "Shadow and support the team with product announcements, speaking opportunities, and media interactions.",
+    "Contribute to the development of press materials and messaging, bringing Adobe’s product and audience stories to life.",
+    "Help drive and monitor coverage and trends to inform communications strategies.",
+    "Work together with interdisciplinary teams to assist on important projects."
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Comms and editorial",
+    "Partnerships and PR"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "internscout:golden-pet-brands:52f607f6bce4da3a",
    "company": "Golden Pet Brands",
    "title": "Creative Team Intern",
@@ -10359,6 +10379,126 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-12T00:00:00+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173414",
+   "company": "Adobe",
+   "title": "2027 Intern - Media & Editorial Generalist",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Media---Editorial-Generalist_R173414",
+   "location": "2 Locations",
+   "remote_only": false,
+   "posted_at": "2026-11-11T21:51:59+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "first_seen": "2026-11-11T21:51:59+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R172262",
+   "company": "Adobe",
+   "title": "2027 MBA Intern – Product Marketing Manager",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Marketing-Manager_R172262",
+   "location": "2 Locations",
+   "remote_only": false,
+   "posted_at": "2026-11-11T21:51:59+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": true,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "first_seen": "2026-11-11T21:51:59+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173508",
+   "company": "Adobe",
+   "title": "2027 MBA Intern - Integrated GTM Strategy",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-Intern---Integrated-GTM-Strategy_R173508",
+   "location": "San Francisco",
+   "remote_only": false,
+   "posted_at": "2026-11-11T21:51:59+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": true,
+   "pay": "$37–$50/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 37.0,
+   "pay_max_hourly": 50.0,
+   "under_floor": false,
+   "first_seen": "2026-11-11T21:51:59+00:00",
+   "duties": [],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Creators and community",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173411",
+   "company": "Adobe",
+   "title": "2027 Intern - Brand Creative",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411",
+   "location": "San Francisco",
+   "remote_only": false,
+   "posted_at": "2026-11-11T21:51:49+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "first_seen": "2026-11-11T21:51:49+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173412",
+   "company": "Adobe",
+   "title": "2027 Intern — Employee Communications",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Employee-Communications_R173412",
+   "location": "2 Locations",
+   "remote_only": false,
+   "posted_at": "2026-11-11T21:51:49+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "first_seen": "2026-11-11T21:51:49+00:00",
    "duties": [],
    "fit": null,
    "fit_label": "No description",
@@ -13943,9 +14083,13 @@
    "under_floor": false,
    "source": "Simplify",
    "first_seen": "2026-10-14T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Collaborate with world class researchers and engineers in your area of expertise",
+    "Develop state of the art technology that will impact our products",
+    "Work toward publishing and/or patenting your research"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -15092,30 +15236,6 @@
    "found_by": "title"
   },
   {
-   "id": "notify:adobe:dobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
-   "company": "Adobe",
-   "title": "2027 MBA Intern – Product Marketing Manager",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
-   "location": "San Jose, CA · San Francisco, CA",
-   "remote_only": false,
-   "posted_at": "2026-09-30T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": true,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "Notify",
-   "first_seen": "2026-09-30T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
    "id": "notify:icf:bs.com/icfexternal_career_site/job/reston-va/xmlname-2027-summer-intern--communications-specialist--reston--va-_r2603319",
    "company": "ICF",
    "title": "2027 Summer Intern, Communications Specialist (Reston, VA)",
@@ -15189,10 +15309,22 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-09-29T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Travel to Zekelman Property Management (ZPM)-managed communities to capture photo and video content showcasing apartment homes, amenities, resident events, community features, and neighborhood attractions.",
+    "Create engaging content for Instagram, Facebook, TikTok, Reels, Stories, and other social media platforms.",
+    "Collaborate with property managers and leasing teams to coordinate property visits and content opportunities.",
+    "Follow content calendars, brand guidelines, shot lists, and campaign objectives to support marketing initiatives.",
+    "Capture and edit short-form video content optimized for social media engagement and platform performance.",
+    "Produce content that highlights resident lifestyle, community experiences, leasing opportunities, amenity upgrades, and new property developments."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -16849,10 +16981,22 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-09-13T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Bring fresh ideas to brainstorming sessions and real marketing projects.",
+    "Help shape how our multichannel brand looks, sounds and connects with its audience.",
+    "Work alongside designers, writers and marketers to turn ideas into campaigns and content.",
+    "Explore marketing trends and competitors to identify opportunities for our brands.",
+    "Contribute to websites, email, social media and other marketing experiences.",
+    "Dig into campaign results and audience insights to help us determine what to try next."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -16934,10 +17078,21 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-09-11T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Strategic Messaging: Crafting audience-centric content tailored to specific internal or external audiences.",
+    "Channel Strategy: Learning to leverage diverse platforms, from social media and paid advertising to the company intranet and leader blogs.",
+    "Data & Insights: Understanding how to use data—whether for marketing campaign effectiveness or measuring employee engagement—to inform future communications.",
+    "Cross-Functional Collaboration: Building relationships across different functions to ensure a consistent brand and corporate voice.",
+    "Professional Growth: Developing project management and communication skills within a global technology leader."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -16958,10 +17113,20 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-09-11T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Crafting compelling, audience-centric messaging, and distributing content in various formats and channels for internal and external audiences.",
+    "Building a strong understanding of TI's corporate, employee and leader communication strategies to ensure communication initiatives are aligned.",
+    "Helping to drive communications activities that support employee engagement and ensure employees understand the priorities and focus of TI.",
+    "Understanding and leveraging internal and external communications channels: company intranet and leader blogs, digital and site signage, employee emails, search, paid advertising, automated campaigns, social media and..."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -17088,9 +17253,13 @@
    "source": "InternScout",
    "first_seen": "2026-09-11T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -17104,17 +17273,29 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$21–$23/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 21.0,
+   "pay_max_hourly": 23.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-09-10T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Partner with Product Management and Marketing teams to organize products into meaningful product families and define competitive benchmarking frameworks.",
+    "Develop competitive matrices that identify competitors, market positioning, and strategic relevance across key end-market verticals.",
+    "Research and develop competitor profiles, including product portfolios, pricing strategies, distribution channels, and market positioning.",
+    "Benchmark Watts products against competitor offerings based on specifications, pricing, features, and messaging.",
+    "Conduct market research to identify industry trends, growth opportunities, customer needs, technology developments, and regulatory changes.",
+    "Gather information from industry publications, market reports, competitor websites, trade sources, agency representatives, and internal stakeholders."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Consumer insights and research",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
