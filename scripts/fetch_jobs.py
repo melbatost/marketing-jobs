@@ -19,12 +19,17 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import describe  # noqa: E402
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
 COMPANIES_FILE = ROOT / "companies.json"
 OUT_FILE = ROOT / "docs" / "jobs.json"
+DESC_FILE = ROOT / "data" / "descriptions.json"  # cached posting text, so each posting is fetched once
+DESC_RETRY_DAYS = 2  # try a failed description again after this long
 
 PAY_FLOOR = 20  # dollars per hour
 HOURS_PER_YEAR = 2080
@@ -142,6 +147,14 @@ def is_marketing(title, departments):
     return title_says_marketing or dept_says_marketing
 
 
+def described_as_marketing(title, text):
+    """An internship whose title doesn't say marketing, but whose duties do. Engineering and
+    design titles stay out."""
+    if not INTERN_RE.search(title) or TECH_RE.search(title) or DESIGN_ONLY_RE.search(title):
+        return False
+    return describe.marketing_evidence(text, describe.duties_from(text))
+
+
 def is_us(location):
     """True unless every location listed for the role is outside the US.
 
@@ -252,7 +265,9 @@ def from_greenhouse(company):
     for j in data.get("jobs", []):
         title = j.get("title") or ""
         depts = [d.get("name", "") for d in j.get("departments") or []]
-        if not is_marketing(title, depts):
+        text = describe.text_from_html(j.get("content"))
+        by_title = is_marketing(title, depts)
+        if not by_title and not described_as_marketing(title, text):
             continue
         content = strip_html(j.get("content"))
         pay = None
@@ -271,6 +286,7 @@ def from_greenhouse(company):
             to_iso(j.get("first_published") or j.get("updated_at")),
             pay, season_of(title, content[:2000]),
         ))
+        jobs[-1]["_desc"], jobs[-1]["found_by"] = text, "title" if by_title else "description"
     return jobs
 
 
@@ -284,7 +300,9 @@ def from_lever(company):
         commitment = cats.get("commitment") or ""
         depts = [cats.get("team") or "", cats.get("department") or ""]
         check_title = title if INTERN_RE.search(title) or not re.search(r"intern", commitment, re.I) else f"{title} intern"
-        if not is_marketing(check_title, depts):
+        text = describe.lever_text(j)
+        by_title = is_marketing(check_title, depts)
+        if not by_title and not described_as_marketing(check_title, text):
             continue
         sr = j.get("salaryRange") or {}
         pay = pay_from_range(sr.get("min"), sr.get("max"), sr.get("interval"), sr.get("currency")) if sr else None
@@ -296,6 +314,7 @@ def from_lever(company):
             company, "lever", j.get("id"), title, j.get("hostedUrl"), location, remote_only,
             to_iso(j.get("createdAt")), pay, season_of(title, (j.get("descriptionPlain") or "")[:2000]),
         ))
+        jobs[-1]["_desc"], jobs[-1]["found_by"] = text, "title" if by_title else "description"
     return jobs
 
 
@@ -309,7 +328,9 @@ def from_ashby(company):
         title = j.get("title") or ""
         depts = [j.get("department") or "", j.get("team") or ""]
         check_title = title if INTERN_RE.search(title) or j.get("employmentType") != "Intern" else f"{title} intern"
-        if not is_marketing(check_title, depts):
+        text = describe.text_from_html(j.get("descriptionHtml")) or (j.get("descriptionPlain") or "")
+        by_title = is_marketing(check_title, depts)
+        if not by_title and not described_as_marketing(check_title, text):
             continue
         comp = j.get("compensation") or {}
         pay = None
@@ -329,6 +350,7 @@ def from_ashby(company):
             company, "ashby", j.get("id"), title, j.get("jobUrl"), location, remote_only,
             to_iso(j.get("publishedAt")), pay, season_of(title, (j.get("descriptionPlain") or "")[:2000]),
         ))
+        jobs[-1]["_desc"], jobs[-1]["found_by"] = text, "title" if by_title else "description"
     return jobs
 
 
@@ -413,7 +435,9 @@ def from_teamtailor(company):
     for item in root.iter("item"):
         title = item.findtext("title") or ""
         dept = " ".join(e.text or "" for e in item if e.tag.endswith("department"))
-        if not is_marketing(title, [dept]):
+        text = describe.text_from_html(item.findtext("description") or "")
+        by_title = is_marketing(title, [dept])
+        if not by_title and not described_as_marketing(title, text):
             continue
         cities = [e.text for e in item.iter() if e.tag.endswith("city") and e.text]
         countries = [e.text for e in item.iter() if e.tag.endswith("country") and e.text]
@@ -429,6 +453,7 @@ def from_teamtailor(company):
         jobs.append(make_job(company, "teamtailor", link.rstrip("/").rsplit("/", 1)[-1], title, link, location,
                              remote == "fully" and not cities, posted, pay_from_text(strip_html(item.findtext("description"))),
                              season_of(title, strip_html(item.findtext("description"))[:2000])))
+        jobs[-1]["_desc"], jobs[-1]["found_by"] = text, "title" if by_title else "description"
     return jobs
 
 
@@ -811,6 +836,52 @@ def load_companies():
 
 # ---------- main ----------
 
+def add_descriptions(jobs, stamp):
+    """Give every role its posting text, duties and fit. Text is cached in data/descriptions.json,
+    so a posting is only fetched once (or again after a failed try, DESC_RETRY_DAYS later)."""
+    try:
+        cache = json.loads(DESC_FILE.read_text()) if DESC_FILE.exists() else {}
+    except ValueError:
+        cache = {}
+    retry_before = (datetime.now(timezone.utc) - timedelta(days=DESC_RETRY_DAYS)).isoformat()
+    stats = {"from board": 0, "cached": 0, "fetched": 0, "missing": 0}
+
+    def needs_fetch(j):
+        if j.get("_desc"):
+            return False
+        hit = cache.get(j["id"])
+        return not hit or (not hit.get("text") and hit.get("at", "") < retry_before)
+
+    todo = [j for j in jobs if needs_fetch(j)]
+    todo_ids = {j["id"] for j in todo}
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for j, text in zip(todo, pool.map(lambda j: describe.fetch_description(j["url"]), todo)):
+            cache[j["id"]] = {"text": text, "at": stamp}
+            stats["fetched" if text else "missing"] += 1
+
+    for j in jobs:
+        if j.get("_desc"):
+            stats["from board"] += 1
+            cache[j["id"]] = {"text": j["_desc"], "at": stamp}
+        elif j["id"] not in todo_ids and (cache.get(j["id"]) or {}).get("text"):
+            stats["cached"] += 1
+        text = j.pop("_desc", None) or (cache.get(j["id"]) or {}).get("text") or ""
+        duties = describe.duties_from(text)
+        j["duties"] = duties
+        j["fit"], j["fit_label"], j["fit_why"] = describe.fit_from(text, duties)
+        j.setdefault("found_by", "title")
+        if not j["pay"] and text:  # list roles often carry pay only in the posting
+            pay = pay_from_text(text)
+            if pay:
+                j["pay_min_hourly"], j["pay_max_hourly"], j["pay"], j["pay_currency"] = pay
+                j["under_floor"] = pay[3] == "USD" and pay[1] < PAY_FLOOR and not NON_US_RE.search(j["location"] or "")
+
+    keep = {j["id"] for j in jobs}
+    DESC_FILE.parent.mkdir(parents=True, exist_ok=True)
+    DESC_FILE.write_text(json.dumps({k: v for k, v in cache.items() if k in keep}, ensure_ascii=False, indent=0) + "\n")
+    return stats
+
+
 def check(company):
     try:
         return BOARDS[company["board"]](company), None
@@ -863,6 +934,7 @@ def main():
         j["first_seen"] = previous.get(j["id"]) or (posted if posted and posted < old_cutoff else stamp)
         unique[j["id"]] = j
     jobs = sorted(unique.values(), key=lambda j: (j["first_seen"], j["posted_at"] or ""), reverse=True)
+    desc_stats = add_descriptions(jobs, stamp)
 
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUT_FILE.write_text(json.dumps({
@@ -874,6 +946,7 @@ def main():
     }, indent=1, ensure_ascii=False) + "\n")
     print(f"{len(jobs)} US roles from {len(companies)} companies and {len(LISTS)} lists "
           f"({dropped_non_us} non-US dropped), {len(errors)} errors")
+    print("Descriptions:", ", ".join(f"{k} {v}" for k, v in desc_stats.items()))
     for e in errors:
         print(f"  ! {e['company']}: {e['error']}", file=sys.stderr)
 

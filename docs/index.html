@@ -37,7 +37,14 @@
   .badge { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--chip); color: var(--muted); }
   .badge.new { background: var(--accent-soft); color: #8a2d17; }
   .badge.warn { background: var(--warn-soft); color: var(--warn); }
+  .badge.good { background: #dcefe3; color: var(--good); }
   .pay { white-space: nowrap; }
+  details { margin-top: 8px; font-size: 14px; }
+  summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+  summary:hover { color: var(--ink); }
+  details ul { margin: 6px 0 4px; padding-left: 18px; }
+  details li { margin: 3px 0; }
+  .why { color: var(--muted); font-size: 13px; margin: 4px 0 0; }
   .empty { padding: 40px; text-align: center; color: var(--muted); }
   footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
   footer a { color: var(--muted); }
@@ -63,6 +70,11 @@
     <button class="chip" data-key="hideB2BFinance" aria-pressed="true">Hide B2B finance</button>
     <button class="chip" data-key="hideB2B" aria-pressed="false">Hide B2B</button>
     <button class="chip" data-key="hideGrad" aria-pressed="true">Hide MBA/PhD</button>
+    <button class="chip" data-key="hideLight" aria-pressed="false">Hide light on marketing</button>
+    <select class="chip" id="sort" aria-label="Sort">
+      <option value="new">Newest first</option>
+      <option value="fit">Best match first</option>
+    </select>
     <select class="chip" id="window" aria-label="Added">
       <option value="all">Added any time</option>
       <option value="1">Added in last 24 hours</option>
@@ -80,7 +92,7 @@
 </main>
 
 <script>
-const DEFAULTS = { startupsOnly: false, hideRemote: true, hideUnderFloor: false, hideB2BFinance: true, hideB2B: false, hideGrad: true, window: "all" };
+const DEFAULTS = { sort: "new", hideLight: false, startupsOnly: false, hideRemote: true, hideUnderFloor: false, hideB2BFinance: true, hideB2B: false, hideGrad: true, window: "all" };
 let prefs = { ...DEFAULTS };
 try { prefs = { ...DEFAULTS, ...JSON.parse(localStorage.getItem("mj-prefs-v2") || "{}") }; } catch (e) {}
 const save = () => { try { localStorage.setItem("mj-prefs-v2", JSON.stringify(prefs)); } catch (e) {} };
@@ -97,6 +109,12 @@ function ago(iso) {
 }
 const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+function duties(j) {
+  const why = (j.fit_why || []).length ? `<p class="why">${esc(j.fit_why.join(" · "))}</p>` : "";
+  if (!(j.duties || []).length) return why ? `<details><summary>What the posting covers</summary>${why}</details>` : "";
+  return `<details><summary>What you'd do</summary><ul>${j.duties.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>${why}</details>`;
+}
+
 function render() {
   const q = document.getElementById("q").value.trim().toLowerCase();
   const windowDays = prefs.window === "all" ? null : Number(prefs.window);
@@ -109,9 +127,11 @@ function render() {
     if (prefs.hideB2B && (j.tags.includes("b2b") || j.tags.includes("b2b-finance"))) return false;
     if (prefs.hideGrad && j.grad_only) return false;
     if (windowDays && now - new Date(j.first_seen).getTime() > windowDays * 86400000) return false;
-    if (q && !(j.title + " " + j.company + " " + j.location).toLowerCase().includes(q)) return false;
+    if (prefs.hideLight && j.fit_label === "Light on marketing") return false;
+    if (q && !(j.title + " " + j.company + " " + j.location + " " + (j.duties || []).join(" ")).toLowerCase().includes(q)) return false;
     return true;
   });
+  if (prefs.sort === "fit") rows.sort((a, b) => (b.fit ?? -1) - (a.fit ?? -1) || String(b.first_seen).localeCompare(String(a.first_seen)));
 
   document.getElementById("count").textContent = `${rows.length} of ${data.jobs.length} roles`;
   const body = document.getElementById("rows");
@@ -122,6 +142,11 @@ function render() {
   body.innerHTML = rows.map((j) => {
     const badges = [];
     if (now - new Date(j.first_seen).getTime() < 86400000) badges.push(`<span class="badge new">New</span>`);
+    if (j.fit_label === "Strong match") badges.push(`<span class="badge good">Strong match</span>`);
+    else if (j.fit_label === "Some match") badges.push(`<span class="badge">Some match</span>`);
+    else if (j.fit_label === "Light on marketing") badges.push(`<span class="badge warn">Light on marketing</span>`);
+    else if (j.fit_label === "Duties unclear") badges.push(`<span class="badge">Duties unclear</span>`);
+    if (j.found_by === "description") badges.push(`<span class="badge">Found by its duties</span>`);
     if (j.tags.includes("startup")) badges.push(`<span class="badge">Startup</span>`);
     if (j.season) badges.push(`<span class="badge">${esc(j.season)}</span>`);
     if (j.remote_only) badges.push(`<span class="badge">Remote only</span>`);
@@ -130,7 +155,7 @@ function render() {
     if (j.tags.includes("b2b-finance")) badges.push(`<span class="badge">B2B finance</span>`);
     else if (j.tags.includes("b2b")) badges.push(`<span class="badge">B2B</span>`);
     return `<tr>
-      <td data-label="Role"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${badges.length ? `<div class="badges">${badges.join("")}</div>` : ""}</td>
+      <td data-label="Role"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${badges.length ? `<div class="badges">${badges.join("")}</div>` : ""}${duties(j)}</td>
       <td data-label="Company" class="company">${esc(j.company)}</td>
       <td data-label="Pay" class="pay ${j.pay ? "" : "muted"}">${esc(j.pay || "Not listed")}</td>
       <td data-label="Location" class="muted">${esc(j.location)}</td>
@@ -142,12 +167,14 @@ function render() {
 function syncControls() {
   document.querySelectorAll("[data-key]").forEach((b) => b.setAttribute("aria-pressed", String(!!prefs[b.dataset.key])));
   document.getElementById("window").value = prefs.window;
+  document.getElementById("sort").value = prefs.sort;
 }
 
 document.querySelectorAll("[data-key]").forEach((b) => b.addEventListener("click", () => {
   prefs[b.dataset.key] = !prefs[b.dataset.key]; save(); syncControls(); render();
 }));
 document.getElementById("window").addEventListener("change", (e) => { prefs.window = e.target.value; save(); render(); });
+document.getElementById("sort").addEventListener("change", (e) => { prefs.sort = e.target.value; save(); render(); });
 document.getElementById("q").addEventListener("input", render);
 syncControls();
 
@@ -156,14 +183,14 @@ fetch("jobs.json", { cache: "no-store" })
   .then((d) => {
     data = d;
     document.getElementById("sub").textContent =
-      `US marketing internships from ${d.companies_checked} company job boards and six public lists. Every link goes to the company's own posting. Updated ${ago(d.updated_at)}.`;
+      `US marketing internships from ${d.companies_checked} company job boards and six public lists. Every link goes to the company's own posting, and each role shows what you'd actually do. Updated ${ago(d.updated_at)}.`;
     const errs = (d.errors || []).length;
     document.getElementById("foot").innerHTML =
       `Checks every few hours. US roles only. Also pulls from ` +
       `<a href="https://github.com/SimplifyJobs/Summer2027-Internships">Simplify</a>, ` +
       `<a href="https://github.com/coawp-com/US-Business-Internships-2027">coawp</a>, ` +
       `<a href="https://github.com/notify-careers/summer-2027-marketing-internships-us">Notify</a>, ` +
-      `<a href="https://github.com/zapplyjobs/Internships-2027">Zapply</a> and ` +
+      `<a href="https://github.com/zapplyjobs/Internships-2027">Zapply</a>, ` +
       `<a href="https://www.ycombinator.com/jobs/role/marketing">YC</a> and ` +
       `<a href="https://internscout.org/">InternScout</a>, keeping only roles with the company's own link.` +
       (errs ? ` ${errs} job board${errs > 1 ? "s" : ""} didn't respond on the last check.` : "");
