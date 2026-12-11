@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T00:53:34+00:00",
+ "updated_at": "2026-12-11T01:15:31+00:00",
  "pay_floor": 20,
  "companies_checked": 172,
  "errors": [],
@@ -11,7 +11,7 @@
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460727",
    "location": "San Francisco, CA",
    "remote_only": false,
-   "posted_at": "2026-12-10T22:53:42+00:00",
+   "posted_at": "2026-12-10T23:15:41+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -55,10 +55,18 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-11T00:53:34+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist with the execution and optimization integrated marketing campaigns across digital, social, email, and event channels.",
+    "Research and compile competitive content benchmarks for positioning against minimally invasive/ interventional approaches"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -136,7 +144,7 @@
    "url": "https://job-boards.greenhouse.io/formlabs/jobs/8439195",
    "location": "Somerville, MA",
    "remote_only": false,
-   "posted_at": "2026-12-10T16:53:42+00:00",
+   "posted_at": "2026-12-10T16:15:41+00:00",
    "season": "Spring 2027",
    "tags": [],
    "grad_only": false,
@@ -211,10 +219,19 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-10T19:44:04+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Coordinate customer communications with Healthcare business, regulatory, and marketing stakeholders.",
+    "Support drafting, review, quality control, publication, and distribution of customer-facing materials.",
+    "Track communications, approvals, deadlines, and deliverables.",
+    "Coordinate with the Healthcare MarCom team to align customer communications with broader campaigns and service promotion.",
+    "Support workflow and process improvements across the global Life Sciences MarCom network.",
+    "Maintain project tools, documentation, templates, and shared resources."
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Brand and campaigns"
+   ],
    "found_by": "title"
   },
   {
@@ -472,6 +489,40 @@
    "found_by": "title"
   },
   {
+   "id": "yc:traceroot:105076",
+   "company": "traceroot",
+   "title": "Developer Marketing Intern",
+   "url": "https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern",
+   "location": "San Francisco, CA, US / Remote (US; CA)",
+   "remote_only": false,
+   "posted_at": null,
+   "season": null,
+   "tags": [
+    "startup"
+   ],
+   "grad_only": false,
+   "pay": "$4K - $6K / monthly",
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "YC",
+   "first_seen": "2026-12-10T03:05:07+00:00",
+   "duties": [
+    "Write the things developers actually read — technical deep dives, postmortems, and docs-as-marketing about what breaks in production agents and how to see it.",
+    "Not thought leadership; specific, useful writing with real traces and real code in it.",
+    "Run the launches — Hacker News, Product Hunt, Reddit, and X.",
+    "You'll write the post, prepare the assets, be in the comments answering people all day, and do the follow-through that turns a spike into retained users."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Content and copy"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "yc:deepaware-ai-robotics-center-of-silicon-valley:102117",
    "company": "DeepAware AI (Robotics Center of Silicon Valley)",
    "title": "Marketing Intern",
@@ -505,40 +556,6 @@
     "Product marketing and launches",
     "Brand and campaigns",
     "Creators and community",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "yc:traceroot:105076",
-   "company": "traceroot",
-   "title": "Developer Marketing Intern",
-   "url": "https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern",
-   "location": "San Francisco, CA, US / Remote (US; CA)",
-   "remote_only": false,
-   "posted_at": null,
-   "season": null,
-   "tags": [
-    "startup"
-   ],
-   "grad_only": false,
-   "pay": "$4K - $6K / monthly",
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "YC",
-   "first_seen": "2026-12-10T03:05:07+00:00",
-   "duties": [
-    "Write the things developers actually read — technical deep dives, postmortems, and docs-as-marketing about what breaks in production agents and how to see it.",
-    "Not thought leadership; specific, useful writing with real traces and real code in it.",
-    "Run the launches — Hacker News, Product Hunt, Reddit, and X.",
-    "You'll write the post, prepare the assets, be in the comments answering people all day, and do the follow-through that turns a spike into retained users."
-   ],
-   "fit": 10,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
     "Content and copy"
    ],
    "found_by": "title"
@@ -873,10 +890,18 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-09T11:27:17+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist with planning and execution of marketing campaigns across digital and traditional channels.",
+    "Create and update marketing content, presentations, email communications, and promotional materials.",
+    "Support event planning, webinars, partner meetings, and customer engagement activities.",
+    "Monitor campaign performance and provide recommendations for improvement."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -963,10 +988,18 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-12-09T11:27:17+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist with planning and execution of marketing campaigns across digital and traditional channels.",
+    "Create and update marketing content, presentations, email communications, and promotional materials.",
+    "Support event planning, webinars, partner meetings, and customer engagement activities.",
+    "Monitor campaign performance and provide recommendations for improvement."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -1687,7 +1720,7 @@
    "url": "https://jobs.ashbyhq.com/crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d",
    "location": "San Francisco, CA - US",
    "remote_only": false,
-   "posted_at": "2026-12-08T00:53:42+00:00",
+   "posted_at": "2026-12-08T01:15:41+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -2210,10 +2243,21 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-12-08T17:20:20+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Shadow and assist site leadership in opening, midday changeover, and/or closing procedures, ensuring adherence to standardized operating checklists and safety protocols. (CT, TW)",
+    "Monitor wash tunnel performance, chemical inventory levels, and mechanical conveyance systems during peak traffic flows to prevent downtime. (T, CT)",
+    "Enforce company environmental, OSHA, and chemical handling standards across the wash tunnel, reclaim systems, and customer vacuum areas. (P, T, CT)",
+    "Conduct systematic facility audits assessing lot cleanliness, equipment functionality, and signage presentation to maintain brand visual standards. (CT, C)",
+    "Partner with the site manager to conduct daily pre-shift huddles, aligning team priorities around car counts, member conversion targets, and safety reminders. (L, TW, P)",
+    "Facilitate real-time line management and queue positioning during high-volume periods to optimize throughput and vehicle spacing. (C, CSD, T)"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -2234,10 +2278,21 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-12-08T17:20:20+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Capture authentic, day-to-day store content (showcasing new inventory drops, trade-ins, counter setups, and customer milestones). (C, P, CSD, T)",
+    "Plan and execute a content calendar anchored in Appalachian hunting seasons, local tournaments, and manufacturer promotions. (C, TW, P, CSD, CT, CTR, T)",
+    "Modernize digital presence across social media platforms and local community boards. (C, P, CSD, CTR, T)",
+    "Analyze high-traffic store zones and optimize end-cap displays for apparel, accessories, and seasonal consumables. (C, TW, CSD, CT)",
+    "Work with store leadership on supplier order scheduling, standard operating procedures (SOPs), and opening/closing operational checklists. (C, TW, T)",
+    "Evaluate customer foot-traffic patterns to recommend visual merchandising improvements. (C, TW, CSD, CT, CTR, L)"
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Creators and community",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -2258,10 +2313,19 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-12-08T17:20:20+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Coordinate turnover workflows for short-term rental properties, including scheduling cleanings, conducting pre-arrival quality audits, and ensuring guest-ready presentation (CT, P) .",
+    "Assist in guest hospitality communications, answering pre-booking inquiries, delivering digital check-in guides, and troubleshooting guest questions in a prompt, customer-focused manner (C, P) .",
+    "Support long-term leasing workflows by processing rental applications, coordinating background/credit screenings, and tracking lease expiration/renewal schedules (CT, T) .",
+    "Conduct regular on-site walkthroughs of vacant and managed units to log physical asset conditions, document needed repairs, and coordinate work orders with local maintenance contractors (CT, CSD, TW) .",
+    "Track utility schedules, rental inventory supplies, and vendor billing records using digital property management software and spreadsheets (T, CT) .",
+    "Capture high-quality interior/exterior photography, short video walkthroughs, and virtual tours of available real estate listings and rental units (T, P) ."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -2282,10 +2346,22 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-12-08T17:20:20+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Social Media: Help plan, write, design, and schedule approved posts that highlight church ministries, share stories, promote events, and encourage engagement. (CSD, C, P, T)",
+    "Worship Graphics: Assist with sermon series artwork, presentation slides, announcements, and other visual materials for weekly worship services. (C, P, T)",
+    "Video and Photography: Learn to capture and edit photos, short videos, ministry stories, sermon clips, and event promotions. (CSD, C, CT, CTR, T)",
+    "AI Tools: Utilize provided AI tools and other AI tools as needed. (CSD, T)",
+    "Printed Communications: Help create and proofread bulletins, flyers, invitations, brochures, signs, and other materials for services and special events. (CSD, C, CT, P, T)",
+    "Brand and Mission: Learn to use consistent colors, fonts, imagery, and messaging so the church’s communications clearly reflect its identity and mission. (CSD, C, T)"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -2299,17 +2375,30 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$8.75/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 8.75,
+   "pay_max_hourly": 8.75,
+   "under_floor": true,
    "source": "InternScout",
    "first_seen": "2026-12-08T17:20:20+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Digital Content Creation: Design and schedule engaging social media content, including graphics, captions, and short-form video, to amplify the organization's mission ( C , T ).",
+    "Multimedia Storytelling: Capture high-quality photo and video content at events and outreach activities to document community impact ( C, T ).",
+    "Campaign Support: Assist in the development and execution of marketing campaigns and promotions for specific programs and revitalization events ( CT, TW ).",
+    "Graphic Design: Develop professional flyers, presentation slides, and other digital or print collateral that align with brand standards ( P, T ).",
+    "Institutional Outreach: Support email communications and website updates to keep stakeholders and community members informed ( C, T ).",
+    "Collaborative Narrative: Partner with team members to identify and share compelling stories of transformation and community growth ( TW, CTR )."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Growth and lifecycle",
+    "Content and copy",
+    "Also: design production"
+   ],
    "found_by": "title"
   },
   {
@@ -2330,10 +2419,19 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-12-08T17:20:20+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Commit approximately 5 hours weekly , including bi-weekly meetings. (TW, L)",
+    "Manage approved social media content, schedules, and clinic-day updates. (C, CSD, P, T)",
+    "Support marketing campaigns, newsletters, events, and promotional materials. (C, CT, CTR, TW, T)",
+    "Analyze marketing performance and recommend improvements. (CSD, CT)"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -2433,17 +2531,27 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$18.75/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 18.75,
+   "pay_max_hourly": 18.75,
+   "under_floor": true,
    "source": "InternScout",
    "first_seen": "2026-12-08T17:20:20+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Have an affinity for multi-modal transportation.",
+    "Provide assistance on proposals.",
+    "Writing and editing.",
+    "Support with graphic layout and design.",
+    "Compile content.",
+    "Perform market research."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -2538,7 +2646,7 @@
    "url": "https://jobs.ashbyhq.com/crusoe/c73e5d49-fcc0-4a27-97aa-020183b9002c",
    "location": "San Francisco, CA - US",
    "remote_only": false,
-   "posted_at": "2026-12-08T00:53:42+00:00",
+   "posted_at": "2026-12-08T01:15:41+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -2878,7 +2986,7 @@
    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4733509006",
    "location": "New York, NY",
    "remote_only": false,
-   "posted_at": "2026-12-04T00:53:42+00:00",
+   "posted_at": "2026-12-04T01:15:41+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -2956,10 +3064,17 @@
    "under_floor": false,
    "source": "Simplify",
    "first_seen": "2026-12-04T01:07:43+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Maintain the merchandising marketing calendar by entering promotions and submitting coupon codes Manage the SKU set-up and maintenance process Competition analysis: maintaining the calendar and reporting relevant data..."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research",
+    "Creators and community",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -3466,10 +3581,18 @@
    "under_floor": false,
    "source": "Simplify",
    "first_seen": "2026-12-02T21:38:28+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Tektronix is seeking a curious, analytical, and forward-thinking Marketing Analyst Intern to help shape our digital marketing and customer experience strategies.",
+    "The ideal candidate is a rising college senior with a passion for marketing, data analytics, artificial intelligence, and business strategy, who can translate complex data into actionable insights that drive business...",
+    "Key Responsibilities Analyze marketing, digital engagement, and customer data to identify trends, growth opportunities, and actionable insights.",
+    "Conduct market research, competitive analysis, and customer journey assessments to inform marketing strategy."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -3637,9 +3760,14 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-02T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Participate in scheduled orientation, professional development, networking, and intern program activities.",
+    "Engage with assigned leaders, mentors, and peers to learn Nabors’ business, culture, and ways of working.",
+    "Prepare and deliver a final presentation or other program capstone summarizing the assignment, outcomes, and key learning.",
+    "Demonstrate accountability, curiosity, and receptiveness to feedback throughout the internship."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -4454,17 +4582,27 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$25/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 25.0,
+   "pay_max_hourly": 25.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-11-30T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "1919’s Growth & Marketing Team is currently offering a paid, summer internship to a college student entering her/his junior or senior year of college.",
+    "The Intern will provide specific project support to the Growth & Marketing Team across a range of marketing and business development efforts, including website, social media, email, events, lead generation, sales pipe...",
+    "The Intern must have a general understanding of marketing and financial markets and comply with firm policies and procedures.",
+    "A general understanding of financial markets and the wealth management industry is a plus."
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Growth and lifecycle",
+    "Content and copy",
+    "Social media",
+    "Also: sales calls and prospecting"
+   ],
    "found_by": "title"
   },
   {
@@ -5070,9 +5208,16 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-11-25T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Learn how members of a commercial marketing team currently use AI by conducting interviews, observing active projects, and documenting existing prompts and workflows.",
+    "Research approved AI tools, models, marketing applications, and emerging best practices.",
+    "Help identify practical AI use cases for:",
+    "Developing customer-facing marketing assets",
+    "Researching customer needs and pain points",
+    "Supporting internal marketing analysis"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -5087,17 +5232,24 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$43/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 43.0,
+   "pay_max_hourly": 43.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-25T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Your Future Org Atlassian’s Intern program combines hands-on technical training, professional growth opportunities, dedicated mentorship, and strong social connections.",
+    "This holistic approach empowers students to hit the ground running and sets them up for a successful and impactful career at Atlassian!",
+    "This position is not eligible for F1 and J1 students.",
+    "It is not available for any work sponsorship."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -5306,10 +5458,18 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-25T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Leveraging data to guide the creation and optimization of sales and marketing programs to drive business roadmaps.",
+    "Improving how we collect, join and analyze data across our customer touchpoints such as TI.com and promotional content.",
+    "Building machine learning models to power personalized digital experiences.",
+    "Enabling fast reporting by building an ecosystem that allows for quick access to valuable insights, and training teams to use this ecosystem effectively.",
+    "Analyzing key performance indicators to provide improvement recommendations for sales and marketing programs."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -5392,10 +5552,21 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-11-24T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Grow your knowledge of executing marketing campaign plans (B2B) while understanding strategy, planning, scheduling, budget creation and production timelines.",
+    "Collaborate with cross-functional teams to support marketing initiatives and business objectives",
+    "Support the creation and execution of digital/automated lead nurturing campaigns.",
+    "Assist in the development and execution of digital marketing campaigns across email, social media, and web platforms.",
+    "Design marketing collateral, including brochures, flyers, presentations, email graphics, and social media assets.",
+    "Assist in the planning, production, and editing of video content for marketing campaigns, social media, events, and internal communications."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -5447,10 +5618,19 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-24T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support leaders on projects designed to enhance the overall efficiency and effectiveness of the organization.",
+    "Develop and maintain a solid understanding of BCBSM business, products, programs, data, organizational structure, controls, research.",
+    "Analyze business goals, objectives, and needs within the organization.",
+    "Participate in networking events with BCBSM leaders and other interns.",
+    "Engage in volunteer activities/community outreach to build knowledge of our communities and customers.",
+    "Participate in department meetings and events."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Creators and community"
+   ],
    "found_by": "title"
   },
   {
@@ -5471,10 +5651,19 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-24T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Prepares and delivers presentation(s) on assigned topic(s).",
+    "Attends unit, departmental, and corporate meetings as assigned.",
+    "Shows learning and both personal and professional growth and understanding of responsibilities.",
+    "Gains an understanding of how Accident Fund Holdings, Inc. runs and how Workers Compensation Insurance works.",
+    "Shows punctuality, professionalism, and a positive attitude when completing assignments.",
+    "Manages multiple deadlines."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -5495,9 +5684,16 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-24T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Must be able to effectively communicate both verbally and written, with all levels of employees and guests in an attentive, friendly, courteous and service oriented manner.",
+    "Must be effective at listening to, understanding, and clarifying concerns raised by employees and guests.",
+    "Must be able to multitask and prioritize departmental functions to meet deadlines.",
+    "Approach all encounters with guests and employees in an attentive, friendly, courteous and service-oriented manner.",
+    "Attend all hotel required meetings and trainings.",
+    "Maintain regular attendance in compliance with Highgate Hotel Standards, as required by scheduling, which will vary according to the needs of the hotel."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -5519,10 +5715,22 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-24T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support the development and execution of marketing campaigns across digital, social media, email, and other communication channels",
+    "Help maintain the company’s content calendar and coordinate upcoming campaigns, announcements, and events",
+    "Monitor marketing performance and prepare reports using website, email, and social media analytics",
+    "Organize and maintain marketing assets, including photos, videos, presentation materials, and brand resources",
+    "Assist with maintaining consistent brand messaging and visual standards across company materials",
+    "Collaborate with engineering, business development, recruiting, and leadership teams to communicate technical information to different audiences"
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -5950,10 +6158,18 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-23T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Live out Lifeway’s mission and values, showing deep commitment to Kingdom work",
+    "Overnight travel for Orientation, and Final Presentation weeks"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Consumer insights and research",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -5974,10 +6190,18 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-23T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Live out Lifeway’s mission and values, showing deep commitment to Kingdom work",
+    "Overnight travel for Orientation, and Final Presentation weeks"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -5998,10 +6222,17 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-23T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Live out Lifeway’s mission and values, showing deep commitment to Kingdom work",
+    "Overnight travel for Orientation, and Final Presentation weeks"
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -6022,10 +6253,21 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-23T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Live out Lifeway’s mission and values, showing deep commitment to Kingdom work",
+    "Design marketing assets for B&H Publishing trade book releases, including social graphics, digital ads, email headers, retail and web promotions, and other launch materials",
+    "Own at least one title for the trade release cycle, with mentor support",
+    "Help write creative briefs that define the goals, audience, and visual direction for each campaign",
+    "Collaborate with publishing designers so marketing assets complement each book’s finished cover and design",
+    "Work with media creative teams on photo, video, and other content that supports each release"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -6046,10 +6288,21 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-23T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Live out Lifeway’s mission and values, showing deep commitment to Kingdom work",
+    "Assist with planning, scheduling and execution of marketing campaigns.",
+    "Complete competitive analysis of how other publishers promote backlist Bible study titles.",
+    "Analyze customer data by segment and church size to learn when and what each size buys.",
+    "Develop targeted messaging and product recommendations for a New Year campaign.",
+    "Recommend a marketing strategy to better uplift Lifeway Adult titles."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   },
   {
@@ -6097,17 +6350,27 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$18/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 18.0,
+   "pay_max_hourly": 18.0,
+   "under_floor": true,
    "source": "Notify",
    "first_seen": "2026-11-23T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Participates in a structured learning program covering Servco as an organization and their respective business area",
+    "Gain exposure to different career opportunities and the corporate environment through meaningful and increasingly responsible work and/or defined project assignments",
+    "Performs clerical functions as assigned to assist department with various projects",
+    "Fulfills various program requirements, makes presentations, and/or participates in additional developmental and skill building opportunities",
+    "Supports AI creative production using available tools: generates images, requests variations and animations, and checks outputs against brand guidelines",
+    "Quality-checks creative attribute tags (such as origin, text, offer and format) so performance data stays clean and comparable"
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Brand and campaigns",
+    "Also: admin work"
+   ],
    "found_by": "title"
   },
   {
@@ -6197,17 +6460,28 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$19/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 19.0,
+   "pay_max_hourly": 19.0,
+   "under_floor": true,
    "source": "coawp",
    "first_seen": "2026-11-22T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist the execution of comprehensive communications and content related to strategic comms campaigns, both internally produced and in collaboration with external experts.",
+    "Support our social media engagement, helping to amplify our voice as a leading innovator in wireless, video and AI.",
+    "Assist in internal communications including preparation of newsletters and news summaries.",
+    "Assist in copyediting of technical papers.",
+    "Assist in drafting talking points, speeches, contributed articles and other written content for senior executives and other stakeholders.",
+    "Support in the design and development of external and internal presentations."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -6228,10 +6502,18 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-22T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Participate in general training about CWG’s products, distribution channels, and company-specific business processes",
+    "Take part in technical training necessary to perform analysis and complete program projects",
+    "Manage project responsibilities specific to the designated department after completing general rotational training",
+    "Engage in sessions focused on developing innovation, creativity, risk-taking, and entrepreneurial drive",
+    "Participate in social activities aimed at building networking relationships with fellow interns and CWG staff, including management sessions, team building, and volunteer/community service opportunities"
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Creators and community"
+   ],
    "found_by": "title"
   },
   {
@@ -6573,10 +6855,20 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-20T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Hands-on work connected to real business priorities, not only observation or administrative tasks.",
+    "Structured orientation and training to help you understand DTCC, the industry, and your business area.",
+    "Manager support, mentorship, peer connection, and opportunities to build your network.",
+    "Development experiences focused on communication, feedback, professional skills, and career readiness.",
+    "Mid-point and final feedback to help you understand your strengths, development areas, and potential next steps.",
+    "Exposure to DTCC culture, values, and community engagement."
+   ],
+   "fit": 1,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Creators and community",
+    "Also: admin work"
+   ],
    "found_by": "title"
   },
   {
@@ -6597,10 +6889,19 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-20T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Help develop product messaging that clearly explains who a product is for, the problems it solves, and what makes it different, and apply that messaging to sales materials, partner and sales training, customer present...",
+    "Drive awareness by defining target audiences, identifying asset gaps, and building marketing content, including blogs, webinars, and more",
+    "Review PR and marketing campaign materials to help drive global awareness and preference for the NVIDIA AI platform"
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -6621,10 +6922,18 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-20T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Build demos and step-by-step tutorials that show developers how to accelerate scientific workflows with NVIDIA tools such as Parabricks, RAPIDS-singlecell, BioNeMo, GPU-accelerated simulation codes, or Isaac Sim for l...",
+    "Run benchmarks comparing CPU and GPU workflows, and help turn the results into clear charts, performance guides, and talking points",
+    "Write or co-author a technical blog post, user guide, or video walk-through based on your summer project",
+    "Test NVIDIA software from a new user's point of view and share usability feedback with our product and engineering teams",
+    "Present your work to the team and broader NVIDIA audiences at the end of the internship"
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -6770,9 +7079,14 @@
    "under_floor": false,
    "source": "Simplify",
    "first_seen": "2026-11-19T04:30:07+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Collaborate within a Product Management team to help manage a product line.",
+    "Research and develop potential new products.",
+    "Analyze industry and competitor information for opportunities to enhance the product line.",
+    "Establish relationships and product sourcing strategies with global manufacturers."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -6851,16 +7165,21 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$21–$23/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 21.0,
+   "pay_max_hourly": 23.0,
    "under_floor": false,
    "source": "Simplify",
    "first_seen": "2026-11-19T04:30:07+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Maintain product data integrity by adhering to established data governance standards and business rules.",
+    "Review, cleanse, and update product information to correct inconsistencies, standardize terminology, and improve data quality.",
+    "Research and enter dimensional, specification, and product attribute information from technical documentation and product literature.",
+    "Assist with identifying and resolving product data gaps across systems and databases."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -6875,16 +7194,21 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$21–$23/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 21.0,
+   "pay_max_hourly": 23.0,
    "under_floor": false,
    "source": "Simplify",
    "first_seen": "2026-11-19T04:30:07+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Consolidate and organize multiple years of product-level sales data into a clean, documented, and usable dataset.",
+    "Partner with Marketing leadership to establish and apply end-market vertical segmentation standards and taxonomy.",
+    "Develop product- and bill-of-material-based classification logic to identify likely end-market verticals when customer information is unavailable.",
+    "Analyze sales, customer, and transaction data to identify trends, patterns, and business opportunities across market segments."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -6906,10 +7230,21 @@
    "under_floor": false,
    "source": "Simplify",
    "first_seen": "2026-11-19T04:30:07+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Perform market, competitive, and customer research to identify trends, opportunities, and strategic growth areas for the three-phase UPS product portfolio.",
+    "Analyze product portfolio performance, business metrics, and market dynamics to support data-driven decision-making.",
+    "Develop business cases and recommendations for new products, feature enhancements, and strategic investments.",
+    "Assist with product roadmap planning, product lifecycle management, and portfolio strategy activities.",
+    "Collect and synthesize customer feedback to identify unmet needs and product improvement opportunities.",
+    "Support competitive positioning, pricing analysis, and value proposition development across the Medium UPS portfolio."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Consumer insights and research",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -7016,17 +7351,26 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$18/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 18.0,
+   "pay_max_hourly": 18.0,
+   "under_floor": true,
    "source": "Notify",
    "first_seen": "2026-11-19T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Gaining hands-on experience in museum and nonprofit communications, with a focus on content creation, storytelling, and audience engagement",
+    "Supporting short-form video production, campaign development, social media management, partner communications, webinar planning and promotion, long- and short-form writing, and multimedia research",
+    "Developing skills in digital marketing, content strategy, community engagement, and cross-functional communication"
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -7040,17 +7384,29 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$18/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 18.0,
+   "pay_max_hourly": 18.0,
+   "under_floor": true,
    "source": "Notify",
    "first_seen": "2026-11-19T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Gaining hands-on experience in museum and nonprofit communications, with a focus on editorial strategy, content creation, and audience engagement",
+    "Supporting monthly Substack content, newsletters, storytelling initiatives, and other communications projects",
+    "Working across social media, graphic design, branding, and multimedia production",
+    "Developing skills in organizational messaging, digital strategy, and cross-functional collaboration",
+    "Providing insight into the day-to-day work of a museum communications team"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media",
+    "Also: design production"
+   ],
    "found_by": "title"
   },
   {
@@ -7064,17 +7420,29 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$20–$22/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 22.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-19T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Actively engage in building copywriting skills, understanding the brand voice and learning to implement strategic frameworks into messaging.",
+    "Under the guidance of lead/senior writers, write selling and branding copy such as web site content, product descriptions, social media posts, catalog content, retail signage and product packaging.",
+    "Advance Vision 2030 by evolving how the brand communicates, increasing Target Customer relevance, and making the shopping experience clearer and more intuitive.",
+    "Support the site refresh by bringing the evolved brand voice and messaging to the digital customer experience.",
+    "Refresh copy across priority programs to strengthen consistency and create more meaningful connections with the Target Customer.",
+    "Support the Fit Project by helping build a clear, scalable fit communication system that makes it easier for customers to shop with confidence."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -7095,10 +7463,19 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-19T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Develop marketing collateral, including presentations, case studies, white papers, and other customer-facing materials for meetings, trade shows, and digital media",
+    "Conduct market research and competitive analysis within the Physical AI industry, including market sizing (TAM, SAM, SOM) and evaluation of emerging technology trends.",
+    "Support the development of business insights and go-to-market strategies through data collection and analysis.",
+    "Gain exposure to Marvell's marketing operations, processes, and business systems while collaborating with experienced marketing and business professionals."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Consumer insights and research",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -7143,10 +7520,21 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-19T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Social Media Monitoring: Track and report on social media activity, help identify potential reputation risks, and provide regular updates to the team.",
+    "Community Engagement: Interact with our online community, respond to comments and messages, and foster positive relationships with followers.",
+    "Content Creation: Assist in the end-to-end process of social media content, including ideation, writing, creative development, and publishing.",
+    "Analytics and Reporting: Use analytics tools to measure the effectiveness of social media campaigns, analyze data, and provide actionable insights.",
+    "Team Collaboration: Collaborate with other team members on various projects and contribute to achieving team goals."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -7500,10 +7888,19 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-11-18T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Construct needs-based market segmentation views",
+    "Develop value proposition and value package for marketing collateral",
+    "Create incentive campaigns that target and drive new customer business",
+    "Participate in customer events to display products and collect voice of customer",
+    "Gather market intelligence and trends to develop business insights and actions"
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns"
+   ],
    "found_by": "title"
   },
   {
@@ -7668,17 +8065,26 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$30/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 30.0,
+   "pay_max_hourly": 30.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-18T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support day-to-day paid media campaign setup and management",
+    "Review performance data on an ongoing basis, spotting potential issues and opportunities",
+    "Assess creative performance, including which messages and visuals perform best, and share findings with the team",
+    "Work with agency partners and teams across marketing, analytics, and creative to keep projects moving",
+    "Assess the competitive landscape and help surface marketing opportunities to the team"
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   },
   {
@@ -7763,10 +8169,19 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-18T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist in developing content for employee emails and the company intranet, including news articles, leadership messages, campaigns, and organizational updates.",
+    "Support onsite events in Acton MA, including summer picnic, town hall, and other employee engagement activities."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Creators and community",
+    "Content and copy",
+    "Also: admin work"
+   ],
    "found_by": "title"
   },
   {
@@ -7930,17 +8345,25 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$25–$28/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 25.0,
+   "pay_max_hourly": 28.0,
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-18T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Own market research and closely collaborate with BBP Marketing and Applications teams to monitor and identify opportunities in the marketplace",
+    "Analyze customer feedback, existing fleet data and industry reports and bring out insights to drive key product decisions.",
+    "Generate reports and presentations summarizing key findings and recommendations based on the insights.",
+    "Use advanced analytics techniques to develop insights into market dynamics.",
+    "Assist in developing marketing requirements and business plans for new product features or enhancements."
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   },
   {
@@ -7961,9 +8384,14 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-18T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Hervé Léger",
+    "Hudson Jeans",
+    "Joe’s Jeans",
+    "Favorite Daughter"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -7986,9 +8414,11 @@
    "source": "InternScout",
    "first_seen": "2026-11-18T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 1,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -8026,17 +8456,25 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$26/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 26.0,
+   "pay_max_hourly": 26.0,
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-18T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Projects that contribute to the success of our business",
+    "Community service activities",
+    "Professional development workshops",
+    "Mentorship and networking opportunities",
+    "Interaction with senior leaders"
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Creators and community"
+   ],
    "found_by": "title"
   },
   {
@@ -8140,17 +8578,24 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$43/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 43.0,
+   "pay_max_hourly": 43.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-17T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Your Future Org Atlassian's Intern program combines hands-on technical training, professional growth opportunities, dedicated mentorship, and strong social connections.",
+    "This holistic approach empowers students to hit the ground running and sets them up for a successful and impactful career at Atlassian.",
+    "This position is not eligible for F-1 and J-1 students.",
+    "Visa sponsorship is not available for this role."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -8164,17 +8609,24 @@
    "season": null,
    "tags": [],
    "grad_only": true,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$35/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 35.0,
+   "pay_max_hourly": 35.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-17T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Your Future Org Atlassian’s Intern program combines hands-on technical training, professional growth opportunities, dedicated mentorship, and strong social connections.",
+    "This holistic approach empowers students to hit the ground running and sets them up for a successful and impactful career at Atlassian!",
+    "This position is not eligible for F1 and J1 students.",
+    "It is not available for any work sponsorship."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -8188,17 +8640,24 @@
    "season": null,
    "tags": [],
    "grad_only": true,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$43/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 43.0,
+   "pay_max_hourly": 43.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-17T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Your Future Org Atlassian’s Intern program combines hands-on technical training, professional growth opportunities, dedicated mentorship, and strong social connections.",
+    "This holistic approach empowers students to hit the ground running and sets them up for a successful and impactful career at Atlassian!",
+    "This position is not eligible for F1 and J1 students.",
+    "It is not available for any work sponsorship."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -8244,9 +8703,14 @@
    "source": "Notify",
    "first_seen": "2026-11-17T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -8310,16 +8774,21 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$16/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 16.0,
+   "pay_max_hourly": 16.0,
+   "under_floor": true,
    "source": "InternScout",
    "first_seen": "2026-11-17T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Listen: Partner with the Global CX team to identify areas of focus and uncover opportunities to improve the customer experience using feedback gathered through multiple customer listening channels.",
+    "Learn: Collaborate with subject matter experts to better understand customer insights, existing experiences, business processes, and the feasibility of potential improvements.",
+    "Act: Develop proposed solutions based on customer feedback, gain stakeholder alignment, and partner with cross-functional teams to implement improvements.",
+    "Measure: Work with the Global CX team to evaluate the impact of implemented changes and determine whether improvements successfully address customer needs."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -8342,9 +8811,12 @@
    "source": "InternScout",
    "first_seen": "2026-11-17T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 3,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Creators and community",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -8453,10 +8925,21 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-11-16T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Strategic navigator and influencer. Partners with colleagues to design, present and implement communication and change strategies, building trust and influencing decisions that support client and business outcomes.",
+    "Content creator and storyteller. Uses AI and digital tools to accelerate research, drafting and production, then applies judgement to translate data and insights into accurate, clear and audience-specific deliverables...",
+    "AI-enabled problem solver and validator. Structures prompts and workflows, selects appropriate tools and critically evaluates outputs for evidence, logic, tone, bias, accessibility, confidentiality, brand alignment an...",
+    "Relationship builder and collaborator. Builds rapport quickly, values team members’ strengths, exchanges constructive feedback and helps create an inclusive environment where colleagues can contribute, learn and thrive.",
+    "Curious, resilient learner. Pursues new knowledge and opportunities, steps outside the comfort zone and remains composed through ambiguity and challenging situations.",
+    "Excellence seeker. Brings a team-first mindset, accountability and commitment to high-quality work aligned with the company values of client focus, teamwork, respect, excellence and integrity."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -8591,10 +9074,19 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-16T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Create content such as product collateral, messaging briefs, customer stories and sales training materials.",
+    "Work with the product team to position products within the digital health ecosystem, research the market, partner pain points and opportunities where NVIDIA can enable its partner ecosystem.",
+    "Provide sales enablement materials necessary to enable partners to successfully adopt our products within their workflows.",
+    "Work with cross functional teams, including product management, engineering, sales, campaigns, partner management teams."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -8674,10 +9166,20 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-16T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Identifying repetitive or manual workflows that can be automated with AI-assisted coding tools",
+    "Building lightweight scripts, internal tools, and applications that use APIs to integrate data across systems",
+    "Developing data validation checks to clean, verify, and transfer information in CSV, spreadsheet, or SQL formats",
+    "Scoping open-ended, real-world problems into small, working solutions",
+    "Teaching and coaching non-technical teammates to use and maintain the solutions you build",
+    "Explaining technical concepts clearly and patiently to a wide range of audiences"
+   ],
+   "fit": 1,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Content and copy",
+    "Also: coding"
+   ],
    "found_by": "title"
   },
   {
@@ -8715,17 +9217,23 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$16/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 16.0,
+   "pay_max_hourly": 16.0,
+   "under_floor": true,
    "source": "coawp",
    "first_seen": "2026-11-15T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Conduct a product portfolio review",
+    "Market assessments and product-market fit analysis",
+    "Develop launch readiness plans with PAH Global and local marketing teams"
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches"
+   ],
    "found_by": "title"
   },
   {
@@ -8770,10 +9278,17 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-11-13T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assisting in the design and testing of AI-enhanced marketing workflows to streamline day-to-day campaign and operational tasks.",
+    "Partnering with marketing leaders across disciplines to identify operational bottlenecks and prototype solutions.",
+    "Driving enablement, creating user guides and training marketing teams on newly built tools to ensure long-term adoption and ownership.",
+    "Tracking ROI and presenting outcomes, measuring time savings and presenting final sprint achievements to the Marketing Leadership Team (MLT)."
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns"
+   ],
    "found_by": "title"
   },
   {
@@ -8825,10 +9340,21 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-13T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Working on projects that represent real challenges faced by 3M’s business units",
+    "Taking advantage of initial and ongoing training opportunities and exposure to senior leadership",
+    "Developing and displaying effective project management skills",
+    "Consumer and Market Insights/Assessment: trend analysis; segmentation; customer insights; competitive analysis; brand analysis; digital marketing analysis",
+    "Financial Analysis: research, analyze and identify key insights from assessing internal and external data",
+    "Strategy Development: positioning strategy; brand strategy; value propositions; channel strategy; pricing strategy"
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   },
   {
@@ -8876,17 +9402,28 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$25/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 25.0,
+   "pay_max_hourly": 25.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-13T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support final readiness and launch activities for the Kaufman Hall brand and website refresh, including content reviews, testing and quality assurance, asset coordination, and issue tracking.",
+    "Assist with day-to-day execution of integrated marketing campaigns across digital, web, email, social, and other channels.",
+    "Conduct competitor and content research to inform campaign planning and optimization.",
+    "Coordinate with the Kaufman Hall marketing team, as well as Vizient marketing teams and stakeholders, to keep work moving and aligned.",
+    "Maintain project trackers, campaign documentation, status updates, content inventories, and performance reporting; summarize findings and recommended next steps.",
+    "Review and organize marketing content and assets for brand consistency, accuracy, and launch readiness"
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -8955,10 +9492,22 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-13T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Develop decision-support frameworks and tools that translate market insights and brand health data into clear, actionable marketing strategies",
+    "Conduct market research and competitive analysis to identify patterns, market positioning opportunities, and inform strategic recommendations for leadership",
+    "Analyze full-funnel marketing data and KPIs—including brand awareness, consideration, preference, and loyalty metrics—using business intelligence tools to uncover strategic opportunities",
+    "Monitor and interpret brand health metrics such as brand perception, sentiment, equity, and market positioning to assess campaign effectiveness and competitive standing",
+    "Collaborate with cross-functional teams to design systems that structure fragmented inputs into repeatable, decision-ready intelligence on brand performance and consumer insights",
+    "Build prototypes or playbooks that operationalize brand strategy, turning complex market conditions and brand positioning into consistent go-to-market approaches"
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -8979,9 +9528,16 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-13T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Assist in creating media pitches and narratives that align with the company’s mission and vision",
+    "Help conduct media outreach, build media lists and conduct media outreach",
+    "Monitor, track and report earned media coverage about Rocket",
+    "Draft talking points and statements under supervision of team members",
+    "Staff events and media interviews with team guidance",
+    "Collaborate across the organization to identify opportunities for communicating company initiatives effectively"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -9297,10 +9853,20 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-12T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Lead a signature project for one of our iconic brands",
+    "Apply a general management mindset that balances consumer, commercial, and customer perspectives",
+    "Collaborate with cross-functional teams, including Sales, Finance, Operations, R&D, and Supply Chain",
+    "Analyze marketplace conditions, competitive activity, and white space opportunities to inform brand and project recommendations",
+    "Identify consumer needs and insights that can lead to new ideas and growth opportunities",
+    "Evaluate potential product innovation, formulation, and packaging opportunities"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -9314,17 +9880,27 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$22/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 22.0,
+   "pay_max_hourly": 22.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-12T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Performs clerical duties such as taking memos, organizing documents, maintaining files, photocopying, faxing, etc. as needed",
+    "Assists in preparing information and research materials, including Powerpoint presentations.",
+    "Takes notes during meetings and provides to team members.",
+    "Researches and gathers documentation as directed by colleagues.",
+    "Attends company functions, including trainings programs, speaker series, lunch-and-learns and social networking events that provide opportunities for career growth and personal development.",
+    "Shadows multiple office jobs and trains in a variety of tasks."
+   ],
+   "fit": 1,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Growth and lifecycle",
+    "Also: admin work"
+   ],
    "found_by": "title"
   },
   {
@@ -9424,10 +10000,19 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-11-11T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Download, organize, and format reports and data for client-facing communications and presentations.",
+    "Support media schedule coordination and ongoing content planning activities.",
+    "Assist with newsletter development, including subject line coordination, content overviews, and content organization.",
+    "Participate in process review sessions and create clear process documentation and training materials.",
+    "Upload, format, and optimize digital content, ensuring links, media, and other content elements are accurate and properly displayed.",
+    "Support multiple ongoing projects and priorities while meeting established deadlines."
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -9441,16 +10026,23 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$19.8–$22/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 19.8,
+   "pay_max_hourly": 22.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-11T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Support the Marketing team with assigned projects and daily operations.",
+    "Analyze data, identify trends, and assist with reporting or project summaries.",
+    "Participate in team meetings and contribute ideas to improve processes and efficiency.",
+    "Collaborate with cross-functional partners to complete deliverables and share insights.",
+    "Take ownership of individual tasks and meet project deadlines with accuracy and attention to detail.",
+    "Demonstrate professionalism, adaptability, and a willingness to learn new tools and systems."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -9465,17 +10057,26 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$26/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 26.0,
+   "pay_max_hourly": 26.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-11T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support the development and execution of marketing strategies, campaigns and guest experiences.",
+    "Gather and apply guest, market and business insights to inform recommendations and decisions.",
+    "Contribute to project planning, presentations, briefs and other marketing deliverables.",
+    "Partner with cross-functional teams across Marketing, Creative, Media, Merchandising and other business areas.",
+    "Coordinate project activities, manage priorities and help keep work on track.",
+    "Lead an internship project from research and analysis through final presentation and recommendations."
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Brand and campaigns"
+   ],
    "found_by": "title"
   },
   {
@@ -9544,10 +10145,21 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-11-10T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Understand the fundamentals of PR agency operations",
+    "Develop and refine writing skills for press releases and media pitches",
+    "Learn how to monitor and analyze media coverage",
+    "Gain familiarity with industry-standard PR tools and databases",
+    "Participate in team brainstorming, research, and campaign planning sessions",
+    "Build a starter portfolio including media-facing content and research summaries"
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -9725,17 +10337,27 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$20–$22/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 22.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-09T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Learn and shadow all levels of the Retail Marketing & Store Experience Team",
+    "Assist with planning, execution & after-action reviews for Retail Store Events; demonstrate a bias for innovation & a sales/brand obsession",
+    "Attend/facilitate Retail Events as appropriate",
+    "Prep for & participate in departmental & cross functional meetings",
+    "Assist in/drive analysis of Retail Events",
+    "Hybrid work opportunity with potential to work in HQ, the Flagship Campus and in regional locations"
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Brand and campaigns",
+    "Also: retail floor"
+   ],
    "found_by": "title"
   },
   {
@@ -10059,17 +10681,29 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$21–$23/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 21.0,
+   "pay_max_hourly": 23.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-05T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist in the development of marketing content, including social media posts, presentations, and external communications",
+    "Support campaigns that promote ATC’s brand, corporate giving, and business initiative efforts",
+    "Research industry trends and support competitive analysis or stakeholder insights",
+    "Help organize content libraries, marketing assets, and archives for efficient access and reuse",
+    "Assist in tracking campaign performance and creating summary reports for internal audiences",
+    "Provide project support for customer engagement initiatives or events"
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -10083,17 +10717,27 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$18/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 18.0,
+   "pay_max_hourly": 18.0,
+   "under_floor": true,
    "source": "Notify",
    "first_seen": "2026-11-05T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Enter, update, and maintain product information across eCommerce platforms, ensuring accuracy in titles, descriptions, images, and attributes",
+    "Assist in organizing and cleaning product data",
+    "Support the creation and optimization of product content to improve search visibility",
+    "Conduct research on product categories to support marketing decisions",
+    "Monitor product listings for accuracy, completeness, and performance issues",
+    "Collaborate with marketing and operations teams to ensure product data aligns with campaigns, promotions, and brand standards"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -10135,17 +10779,29 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$23.95/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 23.95,
+   "pay_max_hourly": 23.95,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-05T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support product marketing initiatives that strengthen brand performance and drive business growth.",
+    "Conduct market research, competitive analysis, and Voice of Customer activities to identify customer needs, market trends, and growth opportunities.",
+    "Analyze product portfolio data and identify opportunities to improve product offerings and support portfolio optimization decisions.",
+    "Assist with new product launches and commercialization activities, including market analysis, launch planning, and go-to-market execution.",
+    "Support digital marketing initiatives through website updates, email campaigns, marketing collateral, and content development.",
+    "Partner with Product Management, Sales, Engineering, and Marketing teams to support strategic projects and business initiatives."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -10237,9 +10893,14 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-05T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Collaborate within a Product Management team to help manage a product line.",
+    "Research and develop potential new products.",
+    "Analyze industry and competitor information for opportunities to enhance the product line.",
+    "Establish relationships and product sourcing strategies with global manufacturers."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -10285,9 +10946,16 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-05T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Customer journey mapping and persona development.",
+    "Demonstrated ability to leverage Artificial Intelligence (AI) and machine learning tools to enhance product discovery, automate workflows, accelerate delivery, and generate insights that inform the product roadmap.",
+    "Comfortable evaluating and integrating AI-enabled capabilities into product solutions to improve customer and operational outcomes.",
+    "Assist with change management, ongoing planning, and execution",
+    "Create and maintain department metrics, managing periodic reporting - daily, weekly, and monthly",
+    "Download data and convert information to useable Excel files for turnaround tracking and other control reporting/monitoring"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -10383,17 +11051,20 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$25–$30/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 25.0,
+   "pay_max_hourly": 30.0,
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-04T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 1,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Growth and lifecycle",
+    "Also: coding"
+   ],
    "found_by": "title"
   },
   {
@@ -10440,17 +11111,26 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$19–$32/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 19.0,
+   "pay_max_hourly": 32.0,
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-04T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support product discovery by gathering user feedback, documenting pain points and summarizing opportunities.",
+    "Help translate business needs into process maps, requirements, user stories, acceptance criteria or simple prototypes.",
+    "Assist with product backlog organization, release planning, status tracking and product documentation.",
+    "Participate in testing new features and document results, questions and recommended improvements.",
+    "Analyze product usage, process, campaign or operational data using tools such as Excel, Power BI or similar platforms.",
+    "Create clear presentations, process guides, training materials and communications for business and technical audiences."
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Brand and campaigns"
+   ],
    "found_by": "title"
   },
   {
@@ -10471,10 +11151,20 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-04T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support development of a statewide Community Engagement Impact Map that layers Medicaid membership, community engagement activities, partnerships, and communications efforts.",
+    "Collect, organize, and validate information from internal partners for use in the project inventory and visual story.",
+    "Analyze available information to identify patterns, areas of strong coverage, and opportunities for future engagement.",
+    "Translate information and findings into clear visuals, presentation materials, and concise leadership-ready summaries.",
+    "Participate in cross-functional meetings and selected community engagement activities to build knowledge of health plan operations and community needs.",
+    "Provide regular project updates, incorporate feedback, and maintain organized project files and documentation."
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Creators and community",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -10518,17 +11208,24 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$43/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 43.0,
+   "pay_max_hourly": 43.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-03T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Your Future Org Atlassian’s Intern program combines hands-on technical training, professional growth opportunities, dedicated mentorship, and strong social connections.",
+    "This holistic approach empowers students to hit the ground running and sets them up for a successful and impactful career at Atlassian!",
+    "This position is not eligible for F1 and J1 students.",
+    "It is not available for any work sponsorship."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -10780,10 +11477,20 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-02T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Work closely with the Communications, Marketing, and Business Lead stakeholders to communicate our service offerings and initiatives",
+    "Draft Press Releases for IDEMIA products & services",
+    "Liaise with the Marketing Operations team to track outreach and the effectiveness marketing campaigns",
+    "Proactively contribute ideas to develop the marketing strategy and drive engagement for this flagship products and services",
+    "Manage and organize production of marketing deliverables",
+    "Develop internal communication plans"
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -10828,10 +11535,20 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-02T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Work with engineering, product, and solution architecture teams to understand the technical capabilities of NVIDIA’s AI infrastructure and inference stack, including accelerated compute, networking, CUDA libraries, mo...",
+    "Research and synthesize developments in inference such as model architectures, serving frameworks, optimization techniques, arXiv and industry papers, and identify where they intersect with NVIDIA’s platform to maximi...",
+    "Author core content that builds awareness and thought leadership: blog posts, technical explainers, presentations, briefing materials, and narrative frameworks",
+    "Partner with PR, campaigns, analyst relations, and developer marketing teams to carry this content across channels and maximize reach",
+    "Own a defined summer project end to end, from research through to a published or presented deliverable"
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -10852,10 +11569,19 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-11-02T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Researching customer needs, market trends, and competitive offerings across AI infrastructure, training, inference, and accelerated computing.",
+    "Developing messaging and positioning that connect technical capabilities to customer priorities, including performance, energy efficiency, deployment simplicity, and total cost of ownership.",
+    "Building marketing content, such as customer stories, presentations, solution briefs, blogs, and sales enablement materials.",
+    "Working with technical teams to interpret performance data and turn findings into evidence-based value propositions for technical and business audiences.",
+    "Delivering an internship project with clear objectives, achievements, and outcomes, and presenting recommendations to collaborators across product management, engineering, sales, and marketing."
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -10900,10 +11626,19 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-30T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Lead a meaningful project or series of projects that support business objectives and drive measurable results.",
+    "Learn the fundamentals of your assigned role through hands-on training, mentorship, and collaboration with experienced marketing and communication professionals.",
+    "Analyze processes, data, and operational challenges to identify opportunities for improvement and contribute innovative solutions.",
+    "Support project management activities by coordinating tasks, monitoring deadlines, and helping optimize team workflows",
+    "Assist with business operations, including data entry and document management",
+    "Conduct research and provide analysis to support decision-making"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Also: admin work"
+   ],
    "found_by": "title"
   },
   {
@@ -10924,10 +11659,19 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-30T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Create content such as product collateral, data sheets, web pages, solution briefs, messaging briefs, customer, and sales training materials.",
+    "Work with the product team to position products against other products in the product portfolio as well as competing products.",
+    "Collaborate with sales enablement teams to provide materials necessary to enable OEM and channel partners to successfully position and sell our products.",
+    "Work with cross functional teams, including product management, engineering, sales, campaigns, partner management teams."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -11005,10 +11749,17 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-30T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Building AI and agentic AI workflows end to end on NVIDIA platforms, including hardware bring-up and troubleshooting Creating technical marketing assets such as product demonstrations, videos, playbooks, and one-pager...",
+    "We have some of the most forward-thinking and hardworking people in the world working for us.",
+    "If you're creative and autonomous, we want to hear from you!",
+    "Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -11234,10 +11985,19 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-10-29T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Design and implement an Internal and External Customer Satisfaction Survey Framework.",
+    "Develop and maintain a repeatable Voice of the Customer (VoC) process.",
+    "Research customer experience measurement best practices and develop effective survey questions and methodologies.",
+    "Design surveys for internal and external customers and assist with deployment and response collection.",
+    "Analyze customer feedback and survey responses to identify trends, risks, recurring concerns, and improvement opportunities.",
+    "Calculate, track, and report customer satisfaction metrics and key performance indicators."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   },
   {
@@ -11251,17 +12011,27 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-28T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Ensure Health and Safety is the number one priority by following all safe work practices, policies, and procedures;",
+    "Work alongside the IS Marketing Director to support marketing projects and initiatives across HPC Industrial;",
+    "Gain hands-on experience supporting sales and marketing initiatives for large industrial customers, including sponsorships, customer engagements, and promotional materials;",
+    "Collaborate with field sales teams to learn how marketing supports relationship-based selling, customer retention, and business growth;",
+    "Support the development of product and service training content and resources for field sales teams and customers;",
+    "Partner with cross-functional marketing teams and field sales professionals to coordinate projects and marketing activities;"
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -11282,10 +12052,20 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-28T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Supporting digital and social campaigns to increase brand visibility.",
+    "Developing content for blogs, newsletters, and social media channels.",
+    "Conducting market research to identify growth opportunities.",
+    "Assisting with event planning and promotional campaigns."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
