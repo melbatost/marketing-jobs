@@ -81,7 +81,7 @@
     <button class="chip" data-key="hideB2B" aria-pressed="false">Hide B2B</button>
     <button class="chip" data-key="hideGrad" aria-pressed="true">Hide MBA/PhD</button>
     <button class="chip" data-key="hideLight" aria-pressed="false">Hide light on marketing</button>
-    <button class="chip" data-key="showPassed" aria-pressed="false">Show ones I passed on</button>
+    <button class="chip" data-key="showPassed" aria-pressed="false">Show applied and passed</button>
     <select class="chip" id="sort" aria-label="Sort">
       <option value="new">Newest first</option>
       <option value="fit">Best match first</option>
@@ -117,9 +117,9 @@ let data = { jobs: [] };
 const REPO = "melbatost/marketing-jobs", FB_PATH = "data/feedback.json";
 const REASONS = [
   ["work", "Work isn't for me"], ["company", "Not this company"], ["location", "Location"],
-  ["pay", "Pay"], ["applied", "Already applied"], ["other", "Something else"],
+  ["pay", "Pay"], ["other", "Something else"],
 ];
-const REASON_LABEL = Object.fromEntries(REASONS);
+const REASON_LABEL = { ...Object.fromEntries(REASONS), applied: "Applied" };
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") ?? d; } catch (e) { return d; } };
 const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 let mine = load("mj-decisions", {});   // id -> latest decision made in this browser
@@ -244,7 +244,7 @@ function render() {
   if (prefs.sort === "fit") rows.sort((a, b) => (b.fit ?? -1) - (a.fit ?? -1) || String(b.first_seen).localeCompare(String(a.first_seen)));
 
   const passedCount = data.jobs.filter(passedReason).length;
-  document.getElementById("count").textContent = `${rows.length} of ${data.jobs.length} roles` + (passedCount ? ` · you've passed on ${passedCount}` : "");
+  document.getElementById("count").textContent = `${rows.length} of ${data.jobs.length} roles` + (passedCount ? ` · ${passedCount} applied or passed` : "");
   const body = document.getElementById("rows");
   if (!rows.length) {
     body.innerHTML = `<tr><td colspan="5" class="empty">Nothing matches right now. Try turning off a filter.</td></tr>`;
@@ -269,9 +269,9 @@ function render() {
     else if (j.tags.includes("b2b")) badges.push(`<span class="badge">B2B</span>`);
     const reason = passedReason(j);
     let pass;
-    if (reason) pass = `<div class="pass"><span class="label">Passed: ${esc(REASON_LABEL[reason] || reason)}</span><button data-undo="${esc(j.id)}">Undo</button></div>`;
+    if (reason) pass = `<div class="pass"><span class="label">${reason === "applied" ? "Applied" : "Passed: " + esc(REASON_LABEL[reason] || reason)}</span><button data-undo="${esc(j.id)}">Undo</button></div>`;
     else if (openPass === j.id) pass = `<div class="pass"><span class="label">Why?</span>${REASONS.map(([k, l]) => `<button data-pass="${esc(j.id)}" data-reason="${k}">${l}</button>`).join("")}<button data-cancel="1">Cancel</button></div>`;
-    else pass = `<div class="pass"><button data-open="${esc(j.id)}">Not interested</button></div>`;
+    else pass = `<div class="pass"><button data-pass="${esc(j.id)}" data-reason="applied">Applied</button><button data-open="${esc(j.id)}">Not interested</button></div>`;
     return `<tr class="${reason ? "passed" : ""}">
       <td data-label="Role"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${badges.length ? `<div class="badges">${badges.join("")}</div>` : ""}${duties(j)}${pass}</td>
       <td data-label="Company" class="company">${esc(j.company)}</td>
