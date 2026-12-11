@@ -122,7 +122,7 @@ def _workday(m):
     """Workday rate-limits fast callers, so these go one at a time with a pause, and back off on 429."""
     host, tenant, site, path = m["host"], m["tenant"], m["site"], m["path"]
     url = f"https://{host}/wday/cxs/{tenant}/{site}/job/{path}"
-    for attempt in range(3):
+    for attempt in range(2):
         with _workday_lock:
             time.sleep(1.2)
             try:
@@ -131,7 +131,7 @@ def _workday(m):
             except HTTPError as e:
                 if e.code != 429:
                     raise
-            time.sleep(10 * (attempt + 1))
+            time.sleep(8)
     return None
 
 

@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -30,6 +31,7 @@ COMPANIES_FILE = ROOT / "companies.json"
 OUT_FILE = ROOT / "docs" / "jobs.json"
 DESC_FILE = ROOT / "data" / "descriptions.json"  # cached posting text, so each posting is fetched once
 DESC_RETRY_HOURS = 20  # try a failed description again after this long
+DESC_BUDGET_SECONDS = 360  # stop fetching new descriptions after this long; the rest wait for the next run
 
 PAY_FLOOR = 20  # dollars per hour
 HOURS_PER_YEAR = 2080
@@ -854,8 +856,19 @@ def add_descriptions(jobs, stamp):
 
     todo = [j for j in jobs if needs_fetch(j)]
     todo_ids = {j["id"] for j in todo}
+    deadline = time.monotonic() + DESC_BUDGET_SECONDS
+    stats["left for next run"] = 0
+
+    def fetch(j):
+        if time.monotonic() > deadline:
+            return j, False, None
+        return j, True, describe.fetch_description(j["url"])
+
     with ThreadPoolExecutor(max_workers=8) as pool:
-        for j, text in zip(todo, pool.map(lambda j: describe.fetch_description(j["url"]), todo)):
+        for j, tried, text in pool.map(fetch, todo):
+            if not tried:
+                stats["left for next run"] += 1
+                continue
             cache[j["id"]] = {"text": text, "at": stamp}
             stats["fetched" if text else "missing"] += 1
 
