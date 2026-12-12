@@ -1,9 +1,126 @@
 {
- "updated_at": "2026-12-11T21:51:39+00:00",
+ "updated_at": "2026-12-12T05:53:46+00:00",
  "pay_floor": 20,
  "companies_checked": 176,
  "errors": [],
  "jobs": [
+  {
+   "id": "coawp:hologic:9a2edeee-e451-43b1-bf94-a46b9a651928",
+   "company": "Hologic",
+   "title": "IT Project Communications & AI Video, Intern",
+   "url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12860",
+   "location": "United States",
+   "remote_only": false,
+   "posted_at": "2026-12-11T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$24–$32/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 24.0,
+   "pay_max_hourly": 32.0,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-12T05:53:46+00:00",
+   "duties": [
+    "Help create AI-generated videos using HeyGen and related tools to support project communications and training",
+    "Assist with short training videos, launch communications, project updates, milestone announcements, and project celebration videos.",
+    "Help translate technical or complex project information into clear and engaging content for different audiences",
+    "Explore responsible ways to use generative AI to improve IT communications.",
+    "Work with project managers, business leaders, technical teams, and communications partners to understand project goals, audiences, and impacts.",
+    "Help create communications that explain what is changing, why it matters, what employees need to know, and what actions they may need to take."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Comms and editorial",
+    "Content and copy"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:nestl-canada:3a484f96-e8e0-4f15-a0ed-ef5264cd73f4",
+   "company": "Nestlé Canada",
+   "title": "Digital Media & Organic Social, Intern",
+   "url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Digital-Media-&-Organic-Social-Internship-NY-10001/1465662033/",
+   "location": "New York City, NY",
+   "remote_only": false,
+   "posted_at": "2026-12-10T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-12T05:53:46+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:simon-property-group:00dd480dc9576781",
+   "company": "Simon Property Group",
+   "title": "Intern, Social Media",
+   "url": "https://simon.wd1.myworkdayjobs.com/Simon/job/Ann-Arbor-MI/Intern--Social-Media_R14038",
+   "location": "Ann Arbor, MI",
+   "remote_only": false,
+   "posted_at": null,
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-12T05:53:46+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:phi-air-medical:4ba06101899c68ad",
+   "company": "PHI Air Medical",
+   "title": "Marketing Intern",
+   "url": "https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Marketing-Intern_REQ002598",
+   "location": "Tempe, AZ",
+   "remote_only": false,
+   "posted_at": "2026-12-12T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-11T21:42:32+00:00",
+   "duties": [
+    "Working closely with the manager or assigned staff member and completing all allocated tasks.",
+    "Conducting desktop research or gathering information through surveys or by speaking to clients and staff.",
+    "Attending and participating in meetings, workshops, events, and exhibitions.",
+    "Liaising with clients, vendors, and suppliers on behalf of the company's managers.",
+    "Reviewing sales performance against sales targets.",
+    "Observing and carrying out sales, marketing, and operations processes."
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research"
+   ],
+   "found_by": "title",
+   "dismissed": "company"
+  },
   {
    "id": "coawp:sharkninja:0a2b4ce8-c88e-40c6-b6d9-344ca38dc35f",
    "company": "SharkNinja",
@@ -37,7 +154,8 @@
     "Content and copy",
     "Social media"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "other"
   },
   {
    "id": "coawp:ipsos:3f53ed51-78be-4dee-aed3-02d031cfd8ad",
@@ -72,39 +190,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:phi-air-medical:4ba06101899c68ad",
-   "company": "PHI Air Medical",
-   "title": "Marketing Intern",
-   "url": "https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Marketing-Intern_REQ002598",
-   "location": "Tempe, AZ",
-   "remote_only": false,
-   "posted_at": "2026-12-11T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-11T21:42:32+00:00",
-   "duties": [
-    "Working closely with the manager or assigned staff member and completing all allocated tasks.",
-    "Conducting desktop research or gathering information through surveys or by speaking to clients and staff.",
-    "Attending and participating in meetings, workshops, events, and exhibitions.",
-    "Liaising with clients, vendors, and suppliers on behalf of the company's managers.",
-    "Reviewing sales performance against sales targets.",
-    "Observing and carrying out sales, marketing, and operations processes."
-   ],
-   "fit": 4,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Consumer insights and research"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:nebo:3044e75873fc3278",
    "company": "Nebo",
    "title": "Paid Media Intern",
@@ -126,7 +211,8 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:university-of-pikeville:f593c8f6f87c805f",
@@ -161,7 +247,8 @@
     "Creators and community",
     "Content and copy"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:zebra-technologies:145db7057df6e7d9",
@@ -224,7 +311,8 @@
     "Brand and campaigns",
     "Content and copy"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "applied"
   },
   {
    "id": "internscout:visa:dbc82030c76c446a",
@@ -279,7 +367,8 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "coawp:cook-medical:b71e655e-110d-4245-8f6d-5ec7e26cc910",
@@ -391,7 +480,7 @@
    "url": "https://job-boards.greenhouse.io/formlabs/jobs/8439195",
    "location": "Somerville, MA",
    "remote_only": false,
-   "posted_at": "2026-12-10T21:52:06+00:00",
+   "posted_at": "2026-12-11T05:54:14+00:00",
    "season": "Spring 2027",
    "tags": [],
    "grad_only": false,
@@ -510,77 +599,8 @@
     "Content and copy",
     "Social media"
    ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:tactile-medical:d6070d9787543ba2",
-   "company": "Tactile Medical",
-   "title": "Product Marketing Intern",
-   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009",
-   "location": "Minneapolis, Minnesota",
-   "remote_only": false,
-   "posted_at": "2026-12-08T10:29:30+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$24/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 24.0,
-   "pay_max_hourly": 24.0,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-10T19:44:04+00:00",
-   "duties": [
-    "Hands-on experience with the product lifecycle, from identifying customer needs and evaluating market opportunities to product commercialization and launch.",
-    "Practical application of market research, competitive analysis, and customer insights to support product innovation and business strategy.",
-    "Exposure to upstream product strategy and downstream product marketing, including product positioning, messaging, and go-to-market planning.",
-    "Opportunities to collaborate with cross-functional teams across Marketing, Sales, Product Development, and other departments to support business initiatives.",
-    "Strengthen analytical, problem-solving, project management, and communication skills through meaningful projects and presentations to leadership."
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Consumer insights and research",
-    "Growth and lifecycle"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:ocean-spray:fa02cfacff3af594",
-   "company": "Ocean Spray",
-   "title": "Brand Management Intern",
-   "url": "https://oceanspray.wd5.myworkdayjobs.com/OceanSprayJobs/job/Lakeville-MA/Brand-Management-Intern_R5417",
-   "location": "Lakeville, MA • Boston, MA",
-   "remote_only": false,
-   "posted_at": null,
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$40/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 40.0,
-   "pay_max_hourly": 40.0,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-10T19:44:04+00:00",
-   "duties": [
-    "Conduct consumer, market, category, and competitive research to identify trends and growth opportunities.",
-    "Analyze business, sales, and consumer data across multiple sources such as Circana/IRI and Mintel to uncover actionable insights and strategic recommendations.",
-    "Support demand forecasting, innovation pipeline assessments, and commercialization planning for upcoming innovation launches.",
-    "Develop business cases, financial analyses, and growth projections for new products and brand opportunities.",
-    "Establish an understanding of the core consumer and translate consumer insights into actionable innovation recommendations.",
-    "Partner cross-functionally with Marketing, Sales, Finance, Consumer Insights, and R&D teams."
-   ],
-   "fit": 9,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Consumer insights and research",
-    "Growth and lifecycle"
-   ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:zebra-technologies:72b746ce2f376985",
@@ -617,6 +637,40 @@
    "found_by": "title"
   },
   {
+   "id": "internscout:state-of-north-carolina:8e2a9b831bfc2c00",
+   "company": "State of North Carolina",
+   "title": "Communications & Public Affairs Intern",
+   "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Communications---Public-Affairs-Intern_JR-129898",
+   "location": "Wake County, NC",
+   "remote_only": false,
+   "posted_at": "2026-12-10T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-10T03:05:07+00:00",
+   "duties": [
+    "Help support the execution of a robust communications strategy for the N.C. Department of Commerce",
+    "Creating social media content; updating Commerce website; writing press release, talking points, and speeches; researching speaking opportunities; researching policy issues; and completing briefing memos for events, m...",
+    "Social media content bank, speaking calendar, event and reporter briefing documents, research documents, website updates."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy",
+    "Partnerships and PR",
+    "Social media"
+   ],
+   "found_by": "title",
+   "dismissed": "company"
+  },
+  {
    "id": "coawp:red-bull:7b07ba7c-321d-4035-917f-bd483ece1c8a",
    "company": "Red Bull",
    "title": "Marketeer Team Lead, Student",
@@ -646,39 +700,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:state-of-north-carolina:8e2a9b831bfc2c00",
-   "company": "State of North Carolina",
-   "title": "Communications & Public Affairs Intern",
-   "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Communications---Public-Affairs-Intern_JR-129898",
-   "location": "Wake County, NC",
-   "remote_only": false,
-   "posted_at": "2026-12-09T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-10T03:05:07+00:00",
-   "duties": [
-    "Help support the execution of a robust communications strategy for the N.C. Department of Commerce",
-    "Creating social media content; updating Commerce website; writing press release, talking points, and speeches; researching speaking opportunities; researching policy issues; and completing briefing memos for events, m...",
-    "Social media content bank, speaking calendar, event and reporter briefing documents, research documents, website updates."
-   ],
-   "fit": 10,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Comms and editorial",
-    "Content and copy",
-    "Partnerships and PR",
-    "Social media"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:nestl-canada:3ea03a18-c4a1-4442-9d7d-09d075349b98",
    "company": "Nestlé Canada",
    "title": "Nespresso Influencer Community Management, Intern",
@@ -700,42 +721,6 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "yc:traceroot:105076",
-   "company": "traceroot",
-   "title": "Developer Marketing Intern",
-   "url": "https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern",
-   "location": "San Francisco, CA, US / Remote (US; CA)",
-   "remote_only": false,
-   "posted_at": null,
-   "season": null,
-   "tags": [
-    "startup"
-   ],
-   "grad_only": false,
-   "pay": "$4K - $6K / monthly",
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "YC",
-   "first_seen": "2026-12-10T03:05:07+00:00",
-   "duties": [
-    "Write the things developers actually read — technical deep dives, postmortems, and docs-as-marketing about what breaks in production agents and how to see it. Not thought leadership; specific, useful writing with real...",
-    "Run the launches — Hacker News, Product Hunt, Reddit, and X. You'll write the post, prepare the assets, be in the comments answering people all day, and do the follow-through that turns a spike into retained users.",
-    "Own SEO and GEO — comparison pages and problem-first pages that rank, and getting TraceRoot cited by ChatGPT, Claude, and Perplexity when someone asks how to debug an agent. This is a compounding channel and it will b...",
-    "Show the product, don't describe it — short demo clips, screenshots, and walkthroughs that make the thing obvious in ten seconds; plus dev-influencer collabs, hackathons, and a Discord where people actually get answers.",
-    "Know what worked — track which post, page, or launch actually drove installs and traces, and say so honestly, including when the answer is \"none of them.\" We'll set you up in PostHog; you don't need to build it."
-   ],
-   "fit": 9,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Creators and community",
-    "Content and copy"
-   ],
    "found_by": "title"
   },
   {
@@ -777,30 +762,38 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:mercer-university:b34dac37e1d03716",
-   "company": "Mercer University",
-   "title": "Admissions Marketing Intern",
-   "url": "https://merceruniversity.wd1.myworkdayjobs.com/student/job/Macon-Campus/Admissions-Marketing-Intern_JR103299",
-   "location": "Macon Campus, GA",
+   "id": "yc:traceroot:105076",
+   "company": "traceroot",
+   "title": "Developer Marketing Intern",
+   "url": "https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern",
+   "location": "San Francisco, CA, US / Remote (US; CA)",
    "remote_only": false,
    "posted_at": null,
    "season": null,
-   "tags": [],
+   "tags": [
+    "startup"
+   ],
    "grad_only": false,
-   "pay": "$10/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 10.0,
-   "pay_max_hourly": 10.0,
-   "under_floor": true,
-   "source": "InternScout",
+   "pay": "$4K - $6K / monthly",
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "YC",
    "first_seen": "2026-12-10T03:05:07+00:00",
-   "duties": [],
-   "fit": 3,
-   "fit_label": "Duties unclear",
+   "duties": [
+    "Write the things developers actually read — technical deep dives, postmortems, and docs-as-marketing about what breaks in production agents and how to see it. Not thought leadership; specific, useful writing with real...",
+    "Run the launches — Hacker News, Product Hunt, Reddit, and X. You'll write the post, prepare the assets, be in the comments answering people all day, and do the follow-through that turns a spike into retained users.",
+    "Own SEO and GEO — comparison pages and problem-first pages that rank, and getting TraceRoot cited by ChatGPT, Claude, and Perplexity when someone asks how to debug an agent. This is a compounding channel and it will b...",
+    "Show the product, don't describe it — short demo clips, screenshots, and walkthroughs that make the thing obvious in ten seconds; plus dev-influencer collabs, hackathons, and a Discord where people actually get answers.",
+    "Know what worked — track which post, page, or launch actually drove installs and traces, and say so honestly, including when the answer is \"none of them.\" We'll set you up in PostHog; you don't need to build it."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
    "fit_why": [
-    "Growth and lifecycle",
-    "Content and copy",
-    "Social media"
+    "Product marketing and launches",
+    "Creators and community",
+    "Content and copy"
    ],
    "found_by": "title"
   },
@@ -811,7 +804,7 @@
    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/NCcareersorg-Communications-Intern_JR-129896",
    "location": "Wake County, NC",
    "remote_only": false,
-   "posted_at": "2026-12-09T00:00:00+00:00",
+   "posted_at": "2026-12-10T00:00:00+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -836,7 +829,8 @@
     "Content and copy",
     "Social media"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:state-of-north-carolina:ef68a396b8bc8bf7",
@@ -845,7 +839,7 @@
    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Environmental-Education-and-Communications-Intern_JR-129913",
    "location": "Raleigh Wake, NC",
    "remote_only": false,
-   "posted_at": "2026-12-09T00:00:00+00:00",
+   "posted_at": "2026-12-10T00:00:00+00:00",
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
@@ -869,7 +863,8 @@
     "Content and copy",
     "Partnerships and PR"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:state-of-north-carolina:45c0f1cd624deb63",
@@ -878,7 +873,7 @@
    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Applied-Restoration-Ecologist---Program-Development-and-Communications-Intern_JR-129916",
    "location": "Wake County, NC",
    "remote_only": false,
-   "posted_at": "2026-12-09T00:00:00+00:00",
+   "posted_at": "2026-12-10T00:00:00+00:00",
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
@@ -899,7 +894,8 @@
     "Creators and community",
     "Content and copy"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:leland:cafe0cb491851e70",
@@ -1251,35 +1247,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:odl:f6c445ac7fb141dc",
-   "company": "ODL",
-   "title": "Digital Marketing Intern",
-   "url": "https://odl.wd5.myworkdayjobs.com/odl/job/Zeeland-MI/Digital-Marketing-Intern_R004232",
-   "location": "Zeeland, MI",
-   "remote_only": false,
-   "posted_at": null,
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-09T11:27:17+00:00",
-   "duties": [],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Growth and lifecycle",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:southern-new-hampshire-university:7a16e020cecee2a5",
    "company": "Southern New Hampshire University",
    "title": "Student - Safe Sports Network Social Media and Marketing Assistant (Work-Study Only)",
@@ -1312,7 +1279,8 @@
     "Content and copy",
     "Social media"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:southern-new-hampshire-university:f8ad10e64772f436",
@@ -1348,7 +1316,8 @@
     "Content and copy",
     "Partnerships and PR"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:southern-new-hampshire-university:308f8b05d22bc418",
@@ -1384,7 +1353,8 @@
     "Content and copy",
     "Social media"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:southern-new-hampshire-university:405305d1a4fbd1d4",
@@ -1419,7 +1389,8 @@
     "Social media",
     "Also: admin work"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:southern-new-hampshire-university:0d85ae80f2f29956",
@@ -1455,7 +1426,8 @@
     "Social media",
     "Also: admin work"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:southern-new-hampshire-university:11cfdc43e0c81434",
@@ -1484,7 +1456,8 @@
     "Social media",
     "Also: design production"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:southern-new-hampshire-university:5242ef779fc30f64",
@@ -1518,6 +1491,36 @@
     "Content and copy",
     "Partnerships and PR"
    ],
+   "found_by": "title",
+   "dismissed": "company"
+  },
+  {
+   "id": "zapply:crusoe:ashby-crusoe-a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d",
+   "company": "Crusoe",
+   "title": "Communications Intern",
+   "url": "https://jobs.ashbyhq.com/crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d",
+   "location": "San Francisco, CA - US",
+   "remote_only": false,
+   "posted_at": "2026-12-08T05:54:14+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$30/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 30.0,
+   "pay_max_hourly": 30.0,
+   "under_floor": false,
+   "source": "Zapply",
+   "first_seen": "2026-12-08T23:35:18+00:00",
+   "duties": [],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Comms and editorial"
+   ],
    "found_by": "title"
   },
   {
@@ -1548,42 +1551,13 @@
    "found_by": "title"
   },
   {
-   "id": "zapply:crusoe:ashby-crusoe-a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d",
-   "company": "Crusoe",
-   "title": "Communications Intern",
-   "url": "https://jobs.ashbyhq.com/crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d",
-   "location": "San Francisco, CA - US",
-   "remote_only": false,
-   "posted_at": "2026-12-07T21:52:06+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 30.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "source": "Zapply",
-   "first_seen": "2026-12-08T23:35:18+00:00",
-   "duties": [],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Consumer insights and research",
-    "Comms and editorial"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:state-of-north-carolina:a1e216cb16d7adc2",
    "company": "State of North Carolina",
    "title": "N.C. State Fair Public Relations Intern",
    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/NC-State-Fair-Public-Relations-Intern_JR-129908",
    "location": "Wake County Wake, NC",
    "remote_only": false,
-   "posted_at": "2026-12-09T00:00:00+00:00",
+   "posted_at": "2026-12-10T00:00:00+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -1603,7 +1577,8 @@
     "Content and copy",
     "Partnerships and PR"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:austin-sensing-company:c809583de9764f6a",
@@ -1758,7 +1733,8 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:nebo:ebe90f723a643169",
@@ -1782,7 +1758,8 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:nebo:fe0cb0406ecd145f",
@@ -1806,7 +1783,8 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:nebo:2fd721eaff95e85c",
@@ -1830,7 +1808,8 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:nebo:29159db988c54c2d",
@@ -1854,7 +1833,8 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:nebo:7beae5d18b5d65c2",
@@ -1878,7 +1858,8 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:federal-home-loan-bank-of-des-moines:97c3ba0b95760695",
@@ -2007,7 +1988,8 @@
     "Brand and campaigns",
     "Growth and lifecycle"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:university-of-pikeville:ac5436e784f08dd1",
@@ -2042,7 +2024,8 @@
     "Content and copy",
     "Social media"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:university-of-pikeville:3c6f3480a6a53a25",
@@ -2075,7 +2058,8 @@
    "fit_why": [
     "Content and copy"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:university-of-pikeville:ad65be0ce9e26374",
@@ -2111,7 +2095,8 @@
     "Comms and editorial",
     "Content and copy"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:university-of-pikeville:6ec79ddf25fa48ef",
@@ -2148,7 +2133,8 @@
     "Content and copy",
     "Also: design production"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:university-of-pikeville:f4ad4573eeb41814",
@@ -2181,7 +2167,8 @@
     "Content and copy",
     "Social media"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "internscout:schneider-electric:9ea0a7f58b72368a",
@@ -2402,7 +2389,7 @@
    "url": "https://jobs.ashbyhq.com/crusoe/c73e5d49-fcc0-4a27-97aa-020183b9002c",
    "location": "San Francisco, CA - US",
    "remote_only": false,
-   "posted_at": "2026-12-07T21:52:06+00:00",
+   "posted_at": "2026-12-08T05:54:14+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -2461,7 +2448,8 @@
     "Content and copy",
     "Also: sales calls and prospecting"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "dismissed": "company"
   },
   {
    "id": "greenhouse:duolingo:8974248002",
@@ -2490,42 +2478,6 @@
    "fit": 0,
    "fit_label": "Light on marketing",
    "fit_why": []
-  },
-  {
-   "id": "internscout:knowbe4:5835ea0fd429d979",
-   "company": "KnowBe4",
-   "title": "Brand Marketing Summer Internship (Hybrid)",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8974960002",
-   "location": "Arlington, Virginia",
-   "remote_only": false,
-   "posted_at": "2026-12-07T15:53:25+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-07T15:53:25+00:00",
-   "duties": [
-    "Work collaboratively with the full marketing team to support projects, campaigns, and programs across the department",
-    "Assist with content creation, editing, and review across a variety of channels including press releases, social posts, written communications, events, and more",
-    "Help organize assets, materials, and information to keep team work running smoothly",
-    "Contribute to the planning and execution of brand, communications, and creative initiatives",
-    "Gather and organize data to support team reporting",
-    "Gain hands-on exposure to the different functions within Brand Marketing, including Communications, Analyst Relations, Creative Services, Social Media, Customer Experience, and Content Marketing"
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Comms and editorial",
-    "Content and copy",
-    "Partnerships and PR"
-   ],
-   "found_by": "title"
   },
   {
    "id": "page:https://www.heyclicky.com/careers:intern",
@@ -2713,7 +2665,7 @@
    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4733509006",
    "location": "New York, NY",
    "remote_only": false,
-   "posted_at": "2026-12-04T21:52:06+00:00",
+   "posted_at": "2026-12-05T05:54:14+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -2896,6 +2848,99 @@
    "duties": [],
    "fit": null,
    "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:havas:7039443889fe6ef4",
+   "company": "Havas",
+   "title": "Summer Internship Program, Creative Network (General Roles), Summer 2027",
+   "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202",
+   "location": "New York - Tribeca • Chicago, IL • Boston, MA • New York - Midtown",
+   "remote_only": false,
+   "posted_at": "2026-12-04T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-03T00:00:00+00:00",
+   "duties": [
+    "Gain insight into advertising and creative communications.",
+    "Collaborate with cross-functional teams and multiple Havas agencies.",
+    "Work closely with industry leaders and learn from their expertise.",
+    "Participate in real-world projects and daily department activities.",
+    "Attend workshops and learning sessions to understand the roles of different departments.",
+    "Build presentation skills and leverage your personal strengths."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:havas:d6bcf47f2919e154",
+   "company": "Havas",
+   "title": "Summer Internship Program, Creative Network (Creative Roles), Summer 2027",
+   "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1",
+   "location": "New York - Tribeca • Chicago, IL • Boston, MA • New York - Midtown",
+   "remote_only": false,
+   "posted_at": "2026-12-04T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-03T00:00:00+00:00",
+   "duties": [
+    "Gain insight into advertising and creative communications.",
+    "Collaborate with cross-functional teams and multiple Havas agencies.",
+    "Work closely with industry leaders and learn from their expertise.",
+    "Participate in real-world projects and daily department activities.",
+    "Attend workshops and learning sessions to understand the roles of different departments.",
+    "Build presentation skills and leverage your personal strengths."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:havas:06265644ab8d51c9",
+   "company": "Havas",
+   "title": "Summer Internship Program, Health Network (Creative Roles), Summer 2027",
+   "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200",
+   "location": "New York - Midtown • New York - Tribeca",
+   "remote_only": false,
+   "posted_at": "2026-12-04T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-03T00:00:00+00:00",
+   "duties": [
+    "Gain insight into health and wellness communications.",
+    "Collaborate with cross-functional teams and multiple Havas agencies.",
+    "Work closely with industry leaders and learn from their expertise.",
+    "Participate in real-world projects and daily department activities.",
+    "Attend workshops and learning sessions to understand the roles of different departments.",
+    "Build presentation skills and leverage your personal strengths."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -3261,99 +3306,6 @@
    "duties": [],
    "fit": null,
    "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:havas:7039443889fe6ef4",
-   "company": "Havas",
-   "title": "Summer Internship Program, Creative Network (General Roles), Summer 2027",
-   "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202",
-   "location": "New York - Tribeca • Chicago, IL • Boston, MA • New York - Midtown",
-   "remote_only": false,
-   "posted_at": "2026-12-03T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-03T00:00:00+00:00",
-   "duties": [
-    "Gain insight into advertising and creative communications.",
-    "Collaborate with cross-functional teams and multiple Havas agencies.",
-    "Work closely with industry leaders and learn from their expertise.",
-    "Participate in real-world projects and daily department activities.",
-    "Attend workshops and learning sessions to understand the roles of different departments.",
-    "Build presentation skills and leverage your personal strengths."
-   ],
-   "fit": 0,
-   "fit_label": "Light on marketing",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:havas:d6bcf47f2919e154",
-   "company": "Havas",
-   "title": "Summer Internship Program, Creative Network (Creative Roles), Summer 2027",
-   "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1",
-   "location": "New York - Tribeca • Chicago, IL • Boston, MA • New York - Midtown",
-   "remote_only": false,
-   "posted_at": "2026-12-03T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-03T00:00:00+00:00",
-   "duties": [
-    "Gain insight into advertising and creative communications.",
-    "Collaborate with cross-functional teams and multiple Havas agencies.",
-    "Work closely with industry leaders and learn from their expertise.",
-    "Participate in real-world projects and daily department activities.",
-    "Attend workshops and learning sessions to understand the roles of different departments.",
-    "Build presentation skills and leverage your personal strengths."
-   ],
-   "fit": 0,
-   "fit_label": "Light on marketing",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:havas:06265644ab8d51c9",
-   "company": "Havas",
-   "title": "Summer Internship Program, Health Network (Creative Roles), Summer 2027",
-   "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200",
-   "location": "New York - Midtown • New York - Tribeca",
-   "remote_only": false,
-   "posted_at": "2026-12-03T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-03T00:00:00+00:00",
-   "duties": [
-    "Gain insight into health and wellness communications.",
-    "Collaborate with cross-functional teams and multiple Havas agencies.",
-    "Work closely with industry leaders and learn from their expertise.",
-    "Participate in real-world projects and daily department activities.",
-    "Attend workshops and learning sessions to understand the roles of different departments.",
-    "Build presentation skills and leverage your personal strengths."
-   ],
-   "fit": 0,
-   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -3800,30 +3752,6 @@
     "Content and copy",
     "Also: design production"
    ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:united-educators:5f9c14b307fa3591",
-   "company": "United Educators",
-   "title": "Creative Communications Intern",
-   "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313381007",
-   "location": "Bethesda, Maryland",
-   "remote_only": false,
-   "posted_at": "2026-12-01T14:57:06+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-01T14:57:06+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
    "found_by": "title"
   },
   {
@@ -6516,73 +6444,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:signet-jewelers:4c189ef6b189fe60",
-   "company": "Signet Jewelers",
-   "title": "Communications Digital Workplace Intern",
-   "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Communications-Digital-Workplace-Intern_REQ_84680",
-   "location": "Support Center - Akron, OH",
-   "remote_only": false,
-   "posted_at": "2026-11-21T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$18–$19.5/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 18.0,
-   "pay_max_hourly": 19.5,
-   "under_floor": true,
-   "source": "InternScout",
-   "first_seen": "2026-11-21T00:00:00+00:00",
-   "duties": [
-    "Audit and inventory existing intranet content",
-    "Identify outdated, duplicate, or redundant materials",
-    "Prepare content for future-state use through standardized naming and structure",
-    "Support the organization of content into structured repositories"
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:trace3:00e18be7817eb209",
-   "company": "Trace3",
-   "title": "Social Media Intern",
-   "url": "https://job-boards.greenhouse.io/trace3/jobs/8274822?gh_jid=8274822",
-   "location": "Irvine, CA • Grand Rapids, MI",
-   "remote_only": false,
-   "posted_at": "2026-11-20T13:17:47+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-11-20T13:17:47+00:00",
-   "duties": [
-    "Create and edit short-form videos for LinkedIn and other priority social channels, including event recaps, executive interviews, employee spotlights, partner content, client stories, and educational technology topics.",
-    "Design on-brand graphics, carousels, templates, animated posts, event promotions, quote cards, and other visual assets.",
-    "Expand Trace3’s current influencer outreach and build campaigns with influencers.",
-    "Help maintain the social content calendar and draft platform-specific posts, captions, headlines, and calls to action for review and approval.",
-    "Pitch new content concepts, recurring series, and campaign ideas. Monitor social trends, relevant technology conversations, and partner announcements to recommend timely opportunities.",
-    "Repurpose press releases, thought leadership, podcasts, presentations, client success stories, and executive messaging into social-first content."
-   ],
-   "fit": 10,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Comms and editorial",
-    "Creators and community"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:fanatics:4fe3380d9f022edd",
    "company": "Fanatics",
    "title": "Summer 2027 Intern - Growth Operations Intern - Fanatics Collect",
@@ -7002,70 +6863,6 @@
    "fit_why": [
     "Content and copy",
     "Social media"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "simplify:uline:30f3d124-8689-4553-8520-4e6bfee3b9a6",
-   "company": "Uline",
-   "title": "Marketing Intern",
-   "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Marketing-Internship---Summer-2027_R268946",
-   "location": "Waukegan, IL • Milwaukee, WI • Glenview, IL • Pleasant Prairie, WI • Kenosha, WI",
-   "remote_only": false,
-   "posted_at": "2026-11-05T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "Simplify",
-   "first_seen": "2026-11-19T04:30:07+00:00",
-   "duties": [
-    "Collaborate within a Product Management team to help manage a product line.",
-    "Research and develop potential new products.",
-    "Analyze industry and competitor information for opportunities to enhance the product line.",
-    "Establish relationships and product sourcing strategies with global manufacturers.",
-    "Create pricing recommendations based on market data.",
-    "Present a final project evaluating current product offerings and propose improvements."
-   ],
-   "fit": 0,
-   "fit_label": "Light on marketing",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "simplify:sharkninja:8255a98d-744a-4c7a-8b06-3b5a4efb25ac",
-   "company": "SharkNinja",
-   "title": "Consumer Insights Co-op",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4724022006",
-   "location": "Needham, MA",
-   "remote_only": false,
-   "posted_at": "2026-10-28T19:46:26+00:00",
-   "season": "Winter 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$28/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 28.0,
-   "pay_max_hourly": 28.0,
-   "under_floor": false,
-   "source": "Simplify",
-   "first_seen": "2026-11-19T04:30:07+00:00",
-   "duties": [
-    "Support and analyze qualitative and quantitative research to uncover trends, insights, and innovation opportunities",
-    "Assist in developing and executing research plans that drive product and marketing decisions",
-    "Translate feedback—including unmet and latent needs—into clear recommendations for new products and features",
-    "Identify whitespace opportunities and customer pain points to guide product strategy",
-    "Collaborate cross-functionally to plan research and manage timelines and resources",
-    "Synthesize insights into compelling stories that influence brand, product, and executive strategy"
-   ],
-   "fit": 4,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Brand and campaigns"
    ],
    "found_by": "title"
   },
@@ -7557,6 +7354,30 @@
     "Brand and campaigns",
     "Consumer insights and research"
    ],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:simon-property-group:5a45e2e7891c16bb",
+   "company": "Simon Property Group",
+   "title": "Intern, Marketing",
+   "url": "https://simon.wd1.myworkdayjobs.com/Simon/job/Orlando-FL/Intern--Marketing_R14238-1",
+   "location": "Orlando, FL",
+   "remote_only": false,
+   "posted_at": "2026-11-19T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-11-19T00:00:00+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
    "found_by": "title"
   },
   {
@@ -9600,6 +9421,30 @@
    "found_by": "title"
   },
   {
+   "id": "internscout:epiroc:a6432e7b1e5db1bf",
+   "company": "Epiroc",
+   "title": "Intern - Product Application & Marketing Engineer (Summer 2027)",
+   "url": "https://www.careerprofile.epiroc.com/job/Garland-Intern-Product-Application-&-Marketing-Engineer-%28Summer-2027%29-TX-75040/1457345533/",
+   "location": "Garland, TX",
+   "remote_only": false,
+   "posted_at": "2026-12-12T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-11-13T00:00:00+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
    "id": "coawp:akamai:a3b5fde6-c9eb-4e1f-9655-ebf64c33f783",
    "company": "Akamai",
    "title": "Marketing AI Innovation & Transformation, Co-op",
@@ -10066,30 +9911,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:epiroc:a6432e7b1e5db1bf",
-   "company": "Epiroc",
-   "title": "Intern - Product Application & Marketing Engineer (Summer 2027)",
-   "url": "https://www.careerprofile.epiroc.com/job/Garland-Intern-Product-Application-&-Marketing-Engineer-%28Summer-2027%29-TX-75040/1457345533/",
-   "location": "Garland, TX",
-   "remote_only": false,
-   "posted_at": "2026-11-13T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-11-13T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:bask-health:2868ddf6cc00af57",
    "company": "Bask Health",
    "title": "Technical Product Marketing Intern",
@@ -10144,7 +9965,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Communications_R173413",
    "location": "2 Locations",
    "remote_only": false,
-   "posted_at": "2026-11-12T21:51:49+00:00",
+   "posted_at": "2026-11-13T05:53:56+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -10167,70 +9988,6 @@
     "Product marketing and launches",
     "Comms and editorial",
     "Partnerships and PR"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:golden-pet-brands:52f607f6bce4da3a",
-   "company": "Golden Pet Brands",
-   "title": "Creative Team Intern",
-   "url": "https://job-boards.greenhouse.io/goldenpetbrands/jobs/4748138005",
-   "location": "Remote (USA)",
-   "remote_only": false,
-   "posted_at": "2026-11-12T16:32:35+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-11-12T16:32:35+00:00",
-   "duties": [
-    "Through our charity sponsorships, you can make a positive impact on communities worldwide. We’ve donated over $6.1 million to date.",
-    "Professional development opportunities with mentorship, continuous learning programs, empowering you to progress and excel in your career.",
-    "Virtual and in-person company events , like our annual holiday party, happy hours, and virtual cooking nights, designed to cultivate connections and enhance work-life balance."
-   ],
-   "fit": 3,
-   "fit_label": "Light on marketing",
-   "fit_why": [
-    "Creators and community"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:veeam-software:364a56cc381b3a3c",
-   "company": "Veeam Software",
-   "title": "Customer Experience Intern - Summer 2027",
-   "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5035360101",
-   "location": "Remote, Georgia, USA",
-   "remote_only": false,
-   "posted_at": "2026-11-12T16:02:06+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-11-12T16:02:06+00:00",
-   "duties": [
-    "Build and refine playbooks: Help turn lessons from past escalations into reusable playbooks, checklists, and operating standards the team can apply consistently.",
-    "Create templates and documentation: Develop and maintain templates for escalation intake, status updates, stakeholder communications, and post-escalation reviews.",
-    "Draft communications: Write and edit internal updates and stakeholder communications that are direct, accurate, and easy to act on.",
-    "Contribute to continuous improvement: Spot gaps or inconsistencies in current processes and recommend practical improvements.",
-    "Research CX best practices: Study how leading companies approach CX and recommend ideas Veeam could apply.",
-    "Synthesize customer feedback: Gather feedback from surveys, interviews, and support interactions and distill it into clear, actionable insights."
-   ],
-   "fit": 4,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Consumer insights and research",
-    "Content and copy"
    ],
    "found_by": "title"
   },
@@ -10392,7 +10149,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Media---Editorial-Generalist_R173414",
    "location": "2 Locations",
    "remote_only": false,
-   "posted_at": "2026-11-11T21:51:59+00:00",
+   "posted_at": "2026-11-12T05:54:06+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -10415,7 +10172,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Marketing-Manager_R172262",
    "location": "2 Locations",
    "remote_only": false,
-   "posted_at": "2026-11-11T21:51:59+00:00",
+   "posted_at": "2026-11-12T05:54:06+00:00",
    "season": null,
    "tags": [],
    "grad_only": true,
@@ -10438,7 +10195,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-Intern---Integrated-GTM-Strategy_R173508",
    "location": "San Francisco",
    "remote_only": false,
-   "posted_at": "2026-11-11T21:51:59+00:00",
+   "posted_at": "2026-11-12T05:54:06+00:00",
    "season": null,
    "tags": [],
    "grad_only": true,
@@ -10466,7 +10223,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411",
    "location": "San Francisco",
    "remote_only": false,
-   "posted_at": "2026-11-11T21:51:49+00:00",
+   "posted_at": "2026-11-12T05:53:56+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -10489,7 +10246,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Employee-Communications_R173412",
    "location": "2 Locations",
    "remote_only": false,
-   "posted_at": "2026-11-11T21:51:49+00:00",
+   "posted_at": "2026-11-12T05:53:56+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -10545,7 +10302,7 @@
    "url": "https://careers.criver.com/job/Wilmington-2027-Summer-Intern-Marketing-Operations-and-Excellence-MA-01887/1450060600/",
    "location": "Wilmington, MA",
    "remote_only": false,
-   "posted_at": "2026-11-11T00:00:00+00:00",
+   "posted_at": "2026-12-10T00:00:00+00:00",
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
@@ -11001,38 +10758,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:southern-poverty-law-center:148f293937216a9f",
-   "company": "Southern Poverty Law Center",
-   "title": "Intern, Editorial (Summer 2027)",
-   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8931208002",
-   "location": "Atlanta, GA • Jackson, MS • New Orleans, LA • Miami, FL • Montgomery, AL",
-   "remote_only": false,
-   "posted_at": "2026-11-06T16:04:11+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$18.4/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 18.4,
-   "pay_max_hourly": 18.4,
-   "under_floor": true,
-   "source": "InternScout",
-   "first_seen": "2026-11-06T16:04:11+00:00",
-   "duties": [
-    "Collaborate with and support the Editorial team in drafting internal and external written content.",
-    "Report and write a variety of content for internal and external organizational projects for the website and printed materials.",
-    "Perform other duties as required or assigned which are reasonably within the scope of the duties in this job classification.",
-    "Uphold our JEDI principles by seeking diverse collaborators and partners that can deliver genuine, authentic and impactful work while ensuring their contributions are directed towards the shared mission, vision and va..."
-   ],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Comms and editorial",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:charles-river-laboratories:6034a7d5-f73f-4b1b-b088-f246589ea2a3",
    "company": "Charles River Laboratories",
    "title": "Digital Media, Intern",
@@ -11161,39 +10886,6 @@
     "Growth and lifecycle",
     "Content and copy",
     "Also: sales calls and prospecting"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:esri:194a94cbb059e7f0",
-   "company": "Esri",
-   "title": "Product Marketing Internship",
-   "url": "https://job-boards.greenhouse.io/studentprogram/jobs/5286651007",
-   "location": "Redlands, CA",
-   "remote_only": false,
-   "posted_at": "2026-11-05T17:12:28+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-11-05T17:12:28+00:00",
-   "duties": [
-    "Support teams across product marketing, marketing communications, industry solutions, and marketing operations.",
-    "Contribute to campaigns that drive awareness, demand, and adoption of Esri technology.",
-    "Research markets, competitors, customer needs, and messaging opportunities.",
-    "Create content for digital, social, web, video, event, and product marketing channels."
-   ],
-   "fit": 10,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Content and copy"
    ],
    "found_by": "title"
   },
@@ -11710,39 +11402,6 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:constellation-brands:2de44f2fa951fd19",
-   "company": "Constellation Brands",
-   "title": "Marketing Technology & Digital Product Intern",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Marketing-Technology---Digital-Product_R-41658",
-   "location": "Rochester, NY • Chicago, IL",
-   "remote_only": false,
-   "posted_at": "2026-11-04T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$19–$32/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 19.0,
-   "pay_max_hourly": 32.0,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-11-04T00:00:00+00:00",
-   "duties": [
-    "Support product discovery by gathering user feedback, documenting pain points and summarizing opportunities.",
-    "Help translate business needs into process maps, requirements, user stories, acceptance criteria or simple prototypes.",
-    "Assist with product backlog organization, release planning, status tracking and product documentation.",
-    "Participate in testing new features and document results, questions and recommended improvements.",
-    "Analyze product usage, process, campaign or operational data using tools such as Excel, Power BI or similar platforms.",
-    "Create clear presentations, process guides, training materials and communications for business and technical audiences."
-   ],
-   "fit": 3,
-   "fit_label": "Light on marketing",
-   "fit_why": [
-    "Brand and campaigns"
-   ],
    "found_by": "title"
   },
   {
@@ -13346,38 +13005,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:grassroots-analytics:dfa242f072f3bc04",
-   "company": "Grassroots Analytics",
-   "title": "Marketing Intern | Spring 2027",
-   "url": "https://job-boards.greenhouse.io/grassrootsanalytics/jobs/4724145006",
-   "location": "Washington, District of Columbia, United States",
-   "remote_only": false,
-   "posted_at": "2026-10-22T14:13:04+00:00",
-   "season": "Spring 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$20/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 20.0,
-   "pay_max_hourly": 20.0,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-10-22T14:13:04+00:00",
-   "duties": [
-    "Developing an understanding of the core function and unique selling points of all GA products to inform marketing, sales, and event support",
-    "Demonstrating enthusiasm to learn, understand, and get things wrong"
-   ],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Content and copy",
-    "Partnerships and PR"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:1milk2sugars:a8874bab-efda-416f-b969-0c712db485bf",
    "company": "1milk2sugars",
    "title": "Influencer Marketing, Intern",
@@ -13890,30 +13517,6 @@
     "Product marketing and launches",
     "Content and copy"
    ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:newsbreak:8f4d4b7c55cf1c21",
-   "company": "NewsBreak",
-   "title": "Short Drama Creative Editor Intern",
-   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4722490006",
-   "location": "Mountain View, California, United States",
-   "remote_only": false,
-   "posted_at": "2026-10-15T20:31:32+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-10-15T20:31:32+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
    "found_by": "title"
   },
   {
@@ -14952,40 +14555,6 @@
    "fit_label": "Some match",
    "fit_why": [
     "Consumer insights and research"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:rf-smart:20796e38cfbde6df",
-   "company": "RF-SMART",
-   "title": "Digital Marketing Intern - Spring 2027",
-   "url": "https://job-boards.greenhouse.io/rfsmart/jobs/5441069008",
-   "location": "Jacksonville, Florida, United States",
-   "remote_only": false,
-   "posted_at": "2026-10-02T14:12:07+00:00",
-   "season": "Spring 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$20/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 20.0,
-   "pay_max_hourly": 20.0,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-10-02T14:12:07+00:00",
-   "duties": [
-    "Assist in identifying and resolving SEO site audit issues to improve our online visibility",
-    "Support various technical SEO initiatives, including content optimization and website structure improvements",
-    "Help implement SEO best practices across our digital properties (meta descriptions, title tags, internal linking)",
-    "Support the team in creating and optimizing digital content for search performance",
-    "Contribute to LinkedIn and other social media advertising efforts",
-    "Explore and test AI marketing tools to enhance our digital marketing strategies"
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Content and copy",
-    "Social media"
    ],
    "found_by": "title"
   },
@@ -16412,38 +15981,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:esri:84bd7f4c36f0e7a9",
-   "company": "Esri",
-   "title": "Marketing Internship",
-   "url": "https://job-boards.greenhouse.io/studentprogram/jobs/5235130007",
-   "location": "Redlands, CA",
-   "remote_only": false,
-   "posted_at": "2026-09-16T13:08:04+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-09-16T13:08:04+00:00",
-   "duties": [
-    "Learn how Esri’s marketing teams build awareness, engage audiences, and support business priorities.",
-    "Collaborate with marketers, writers, designers, analysts, and other partners across the company.",
-    "Support marketing initiatives through research, content development, campaign execution, analytics, or project coordination.",
-    "Build familiarity with ArcGIS and learn how geospatial technology helps organizations communicate, understand, and act on important issues."
-   ],
-   "fit": 5,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:texas-instruments:3c1799c4-dbd0-445e-ae88-f7c78ca9cd09",
    "company": "Texas Instruments",
    "title": "Web Marketing – Digital Experience Operations, Intern",
@@ -16615,37 +16152,6 @@
     "Consumer insights and research",
     "Growth and lifecycle"
    ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:national-life:b0df6ef0d858e9b4",
-   "company": "National Life",
-   "title": "Customer Experience and Transformation Intern – Summer 2027",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403604009",
-   "location": "Addison, TX • Montpelier, VT",
-   "remote_only": false,
-   "posted_at": "2026-09-14T16:41:07+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-09-14T16:41:07+00:00",
-   "duties": [
-    "Rotate across Customer Experience Center functions to learn how calls, escalations, workforce planning, learning, knowledge, quality, and improvement work fit together.",
-    "Analyze customer and agent interactions, operational data, and performance measures to identify patterns, friction points, and opportunities to improve the experience.",
-    "Support AI and digital transformation initiatives by helping measure adoption, engagement, quality, and business impact.",
-    "Help turn data into insight - creating simple analyses, dashboards, presentations, and recommendations that leaders can use to make decisions.",
-    "Participate in improvement projects that make service faster, easier, more consistent, and more valuable for customers and agents.",
-    "Partner with associates and leaders across functions, ask good questions, test ideas, and help move promising concepts from “what if?” to “let’s try it.”"
-   ],
-   "fit": 0,
-   "fit_label": "Light on marketing",
-   "fit_why": [],
    "found_by": "title"
   },
   {
@@ -17021,40 +16527,6 @@
    "fit": 3,
    "fit_label": "Duties unclear",
    "fit_why": [
-    "Comms and editorial",
-    "Creators and community"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:newsbreak:bdfa3f44139afd02",
-   "company": "NewsBreak",
-   "title": "Nearby AI Internship Program - Marketing & Operation Track",
-   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4712890006",
-   "location": "Mountain View, California, United States",
-   "remote_only": false,
-   "posted_at": "2026-09-11T18:25:11+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-09-11T18:25:11+00:00",
-   "duties": [
-    "Creative and content experiments. Draft and test ad creative, landing-page copy, and content variants with the growth lead, under the company's plain-language and compliance standards. Read the results and write up wh...",
-    "Local content production. Help build the data-backed local pages and guides that form the company's organic channel: sourcing, structuring, and quality-checking content at the editorial gate.",
-    "Organic and AI-search tracking. Track how the company's content is discovered and cited by search engines and AI assistants, and turn that into a weekly readout.",
-    "Community and partnerships groundwork. Map local organizations, publications, and community groups in launch markets and prepare the outreach the brand launch will use."
-   ],
-   "fit": 10,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
     "Comms and editorial",
     "Creators and community"
    ],
@@ -17454,41 +16926,14 @@
    "source": "InternScout",
    "first_seen": "2026-09-09T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:national-life:1398f457b529e202",
-   "company": "National Life",
-   "title": "Affiliated Distribution Strategy & Marketing Intern – Summer 2027",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4390937009",
-   "location": "Montpelier, VT",
-   "remote_only": false,
-   "posted_at": "2026-09-08T11:53:30+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-09-08T11:53:30+00:00",
-   "duties": [
-    "Collect and assess learning evaluation results and tracking metrics.",
-    "Support development of internal marketing and communication plans to promote and raise awareness for programming and initiatives.",
-    "Assist our Key Account Managers who work to support our agents’ sales activities.",
-    "Partner with cross-functional teams to conduct business analytics and industry research, transforming data-driven insights into strategic opportunities that support shared goals and drive informed decision-making.",
-    "Assist with the market research on various markets we are looking to open.",
-    "Participate in special projects and perform other duties as assigned."
-   ],
-   "fit": 4,
+   "fit": 6,
    "fit_label": "Some match",
    "fit_why": [
-    "Consumer insights and research"
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Content and copy",
+    "Also: coding"
    ],
    "found_by": "title"
   },
@@ -17510,10 +16955,19 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-09-08T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Conducting market studies for the products you are supporting",
+    "Providing product training for the sales channels",
+    "Analyzing revenue associated with key parts within your products groups.",
+    "Providing forecast information by product family",
+    "Conducting analysis of the web presence for your products to enable customers better interface with TI",
+    "Participating in new product launch activities and ensuring customers and the worldwide sales force are aware of new product introductions for the products assigned"
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Product marketing and launches"
+   ],
    "found_by": "title"
   },
   {
@@ -17534,10 +16988,19 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-09-04T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist with brand projects, managing execution, timelines and approvals",
+    "Conduct competitive and product assortment audits",
+    "Pull, organize and analyze sales and market data to identify trends and inform brand strategy decisions",
+    "Support new product development via research and analysis",
+    "Collaborate with cross-functional teams on campaign launches and selling story creation"
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns"
+   ],
    "found_by": "title"
   },
   {
@@ -17612,10 +17075,16 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-09-01T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Have strong customer service skills with the ability to directly communicate with customers in a customer centric manner.",
+    "Thorough analytical (qualitative and quantitative) skills; ability to present analysis including trends and opportunities to the business in writing and verbally."
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -17629,17 +17098,26 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$21/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 21.0,
+   "pay_max_hourly": 21.0,
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-08-28T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "New Product Introduction",
+    "Marketing Plans",
+    "Voice of the Customer",
+    "Promote Brands",
+    "Digital Marketing",
+    "Demand Generation"
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns"
+   ],
    "found_by": "title"
   },
   {
@@ -17671,7 +17149,8 @@
    "fit_label": "Light on marketing",
    "fit_why": [
     "Content and copy"
-   ]
+   ],
+   "dismissed": "work"
   },
   {
    "id": "internscout:dynamic-catholic:bf88fb25f124adc6",
@@ -17813,10 +17292,20 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-07-21T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Create and maintain web pages for the UW Foundation website using the web platform Webflow and other tools.",
+    "Implement the UW Foundation’s web content strategy under the supervision of the Manager of Content and Web Strategy as well as collaborating with other members of the Marketing and Communications team",
+    "Optimize existing web pages for better design, performance, and user experience.",
+    "Collaborate with content creators to effectively present their material online.",
+    "Conduct research on website design best practices, user experience, and accessibility standards.",
+    "Utilize AI tools for brainstorming design concepts and understanding code."
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Creators and community",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -17837,10 +17326,19 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-07-21T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Editorial and Stewardship Communications – Assist with researching, writing, editing, and proofreading communications materials that support fundraising, donor stewardship, and institutional priorities. Contribute to...",
+    "Social Media and Digital Communications – Support social media and digital communications efforts through content creation, audience engagement, performance reporting, and multimedia storytelling. Assist with developi...",
+    "UW Alumni Association Communications – Support alumni engagement and communications initiatives through content creation, promotional campaigns, and event-related communications. Assist with developing content that st..."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -17977,72 +17475,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:lucid:ec3f0dc181455b73",
-   "company": "Lucid",
-   "title": "Customer Experience Intern - Part-Time",
-   "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/5633294004",
-   "location": "Raleigh, NC",
-   "remote_only": false,
-   "posted_at": "2025-08-28T15:22:41+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2025-08-28T15:22:41+00:00",
-   "duties": [
-    "Manage technical issues by investigating and troubleshooting problems, escalating user issues, managing issue workflows and proactively identifying consumer needs",
-    "Develop and maintain technical product expertise and work closely with other support and product/engineering team members to resolve user issues",
-    "Identify and monitor key user operational metrics to help drive improvements to our product and support offerings",
-    "Collaborate with Engineering, Product Management, Marketing, and other cross-functional peers on specific user-impacting issues and bugs.",
-    "Assist in writing clear Help Center and user education content",
-    "Engage with our users in the Lucid Community"
-   ],
-   "fit": 4,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Creators and community",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:octaura:30ae93be74113232",
-   "company": "Octaura",
-   "title": "Intern, Marketing",
-   "url": "https://job-boards.greenhouse.io/octaura/jobs/4719079007",
-   "location": "New York",
-   "remote_only": false,
-   "posted_at": "2025-04-29T07:06:44+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2025-04-29T07:06:44+00:00",
-   "duties": [
-    "Octaura offers exciting summer internship opportunities, especially for those interested in fintech and electronic trading. Jumpstart your career and your entrepreneurial endeavors with a dynamic and innovative compan...",
-    "We’re looking for a creative, curious and enthusiastic summer intern to join Octaura’s Marketing team. You’ll get stuck into a variety of projects—from creating engaging content and supporting campaigns to helping bri...",
-    "Interns might be able to participate in a rotational program or sessions, spending time in different departments to gain a holistic understanding of the company. This includes assisting department heads, working close...",
-    "The energy in the office is palpable, and employees look forward to coming to work each day. Our flexibility and flat structure will allow you to make life-long connections while diving head-first into the financial a..."
-   ],
-   "fit": 4,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:617mediagroup:e1635d431792f90b",
    "company": "617MediaGroup",
    "title": "Paid Public Relations & Marketing Internship",
@@ -18073,7 +17505,7 @@
    "url": "https://careersus-shure.icims.com/jobs/4988/global-marketing-intern-%e2%80%93-shurecloud-%26-customer-value-streams/job",
    "location": "Niles, IL",
    "remote_only": false,
-   "posted_at": "2024-12-11T00:00:00+00:00",
+   "posted_at": "2024-12-12T00:00:00+00:00",
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
@@ -18084,10 +17516,22 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2024-12-08T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Content and Communications: Help create and update clear, engaging materials that explain ShureCloud, connected service offerings, software features, and customer benefits. Content may include presentations, web copy,...",
+    "Market and Customer Research: Research customer needs, industry trends, competitors, and examples of strong cloud, software, services, and lifecycle marketing. Summarize findings in a simple, useful format for the team.",
+    "Campaign and Launch Support: Support global campaigns, product or feature launches, adoption initiatives, and customer communications by coordinating materials, reviewing details, and helping teams stay aligned and on...",
+    "Customer Journey Support: Help map and improve customer touchpoints from awareness and onboarding through adoption, support, renewal, and advocacy. Assist with identifying content gaps and opportunities to make the cu...",
+    "Performance Tracking: Collect, organize, and summarize campaign, content, and customer engagement data. Help maintain simple reports or dashboards and highlight useful trends or questions for further investigation.",
+    "Program Coordination: Support project plans, meeting preparation, notes, action tracking, file organization, and follow-ups for cross-functional initiatives involving multiple teams and regions."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -18097,7 +17541,7 @@
    "url": "https://careers-sscgp.icims.com/jobs/3035/intern%2c-strategic-growth/job",
    "location": "Owensboro, KY",
    "remote_only": false,
-   "posted_at": "2024-12-11T00:00:00+00:00",
+   "posted_at": "2024-12-12T00:00:00+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -18108,10 +17552,18 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2024-12-08T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Market research, planning, and strategy.",
+    "Learning and understanding of how to use financial modeling and analytical tools to build business cases.",
+    "Assist in the review of income statements, balance sheets and cash flows to assist with trend analysis and identification of operational risks and/or opportunities.",
+    "Assist in the ad hoc project analysis as assigned to support the corporate development team.",
+    "Other duties as assigned."
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   },
   {
@@ -18121,7 +17573,7 @@
    "url": "https://careers-stonex.icims.com/jobs/17261/intern---commodity-market-intelligence/job",
    "location": "Kansas City, MO",
    "remote_only": false,
-   "posted_at": "2024-12-11T00:00:00+00:00",
+   "posted_at": "2024-12-12T00:00:00+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -18132,10 +17584,19 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2024-12-08T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Conduct market research and forecast potential results for a broad spectrum of commodities.",
+    "Communicating with stakeholders, both internally & externally, to understand and document their analysis needs and broader business objectives.",
+    "Ingesting, cleaning, maintaining large datasets to be used in analysis.",
+    "Conducting in-depth data analyses using traditional and advanced methods.",
+    "Authoring reports and communicating the results of their analysis.",
+    "Developing semi-automated reports and data analysis dashboard or platforms."
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   }
  ]
