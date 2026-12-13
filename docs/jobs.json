@@ -1,9 +1,82 @@
 {
- "updated_at": "2026-12-13T00:09:56+00:00",
+ "updated_at": "2026-12-13T13:29:59+00:00",
  "pay_floor": 20,
  "companies_checked": 176,
- "errors": [],
+ "errors": [
+  {
+   "company": "Adobe",
+   "error": "HTTP 429"
+  },
+  {
+   "company": "NVIDIA",
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Warner Bros. Discovery",
+   "error": "HTTP 429"
+  }
+ ],
  "jobs": [
+  {
+   "id": "internscout:odl:f6c445ac7fb141dc",
+   "company": "ODL",
+   "title": "Digital Marketing Intern",
+   "url": "https://odl.wd5.myworkdayjobs.com/odl/job/Zeeland-MI/Digital-Marketing-Intern_R004232",
+   "location": "Zeeland, MI",
+   "remote_only": false,
+   "posted_at": null,
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-13T13:29:59+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:metlife-stadium:0b5fbc9ae109925a",
+   "company": "MetLife Stadium",
+   "title": "Marketing & Communications Internship - Summer 2027",
+   "url": "https://www.teamworkonline.com/football-jobs/footballjobs/metlife-stadium-jobs/marketing-communications-internship-summer-2027-2192756",
+   "location": "East Rutherford, NJ",
+   "remote_only": false,
+   "posted_at": null,
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-13T13:29:59+00:00",
+   "duties": [
+    "Assist in the creation and publishing of digital content across MetLife Stadium's social media channels and website",
+    "Support the development of marketing materials for stadium events using Cava, Photoshop, and other design tools",
+    "Assist with event-day marketing and communication initiatives, including",
+    "Press operations",
+    "Social media content capture",
+    "Social media monitoring and engagement"
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Content and copy",
+    "Partnerships and PR",
+    "Social media",
+    "Also: design production"
+   ],
+   "found_by": "title"
+  },
   {
    "id": "internscout:tiffany-co:335b37a5f0c77872",
    "company": "Tiffany & Co.",
@@ -404,36 +477,6 @@
    "dismissed": "company"
   },
   {
-   "id": "internscout:zebra-technologies:145db7057df6e7d9",
-   "company": "Zebra Technologies",
-   "title": "2027 Summer Internship (US) - Solutions Marketing, LATAM",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Solutions-Marketing--LATAM_JR103618",
-   "location": "Lincolnshire, Illinois",
-   "remote_only": false,
-   "posted_at": "2026-12-11T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25.5/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.5,
-   "pay_max_hourly": 25.5,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-11T10:17:07+00:00",
-   "duties": [
-    "Review how we currently reach target accounts and find simple areas for improvement",
-    "Explore how emerging generative AI tools can help marketers research accounts and customize messages faster",
-    "Help make technical B2B messaging feel warm, accessible, relatable, and human"
-   ],
-   "fit": 4,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Product marketing and launches"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:planet:c2c3c442-64c4-44a5-a3c1-b12eafff56ec",
    "company": "Planet",
    "title": "Content Marketing – Customer Storytelling, Intern",
@@ -497,40 +540,6 @@
    "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
-  },
-  {
-   "id": "internscout:nelnet:0ebadb1ba99c6f80",
-   "company": "Nelnet",
-   "title": "Intern - Marketing Communications Strategy",
-   "url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Marketing-Communications-Strategy_R23221",
-   "location": "Lincoln, NE",
-   "remote_only": false,
-   "posted_at": null,
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-11T10:17:07+00:00",
-   "duties": [
-    "Assisting in writing, creating, organizing, and distributing of internal weekly/monthly newsletters, articles, announcements, and other various types of content that support the organization and align with corporate c...",
-    "Aiding in reviewing and copyediting content to ensure accuracy, consistency, and brand standards"
-   ],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Comms and editorial",
-    "Content and copy",
-    "Partnerships and PR",
-    "Also: design production"
-   ],
-   "found_by": "title",
-   "dismissed": "company"
   },
   {
    "id": "coawp:cook-medical:b71e655e-110d-4245-8f6d-5ec7e26cc910",
@@ -642,7 +651,7 @@
    "url": "https://job-boards.greenhouse.io/formlabs/jobs/8439195",
    "location": "Somerville, MA",
    "remote_only": false,
-   "posted_at": "2026-12-11T00:10:22+00:00",
+   "posted_at": "2026-12-11T13:31:15+00:00",
    "season": "Spring 2027",
    "tags": [],
    "grad_only": false,
@@ -667,35 +676,6 @@
     "Creators and community",
     "Partnerships and PR",
     "Also: event staffing"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "coawp:red-bull:0b60dcc1-4b7d-45e5-a92b-fed21d7549a0",
-   "company": "Red Bull",
-   "title": "Marketeer, Student",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000166468840-student-marketeer-dillard-university",
-   "location": "New Orleans, LA",
-   "remote_only": false,
-   "posted_at": "2026-12-10T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$15/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 15.0,
-   "pay_max_hourly": 15.0,
-   "under_floor": true,
-   "source": "coawp",
-   "first_seen": "2026-12-10T19:44:04+00:00",
-   "duties": [],
-   "fit": 5,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Creators and community",
-    "Content and copy",
-    "Social media"
    ],
    "found_by": "title"
   },
@@ -763,69 +743,6 @@
    ],
    "found_by": "title",
    "dismissed": "company"
-  },
-  {
-   "id": "internscout:zebra-technologies:72b746ce2f376985",
-   "company": "Zebra Technologies",
-   "title": "2027 Summer Internship (US) - Channel Communications",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Channel-Communications_JR103614",
-   "location": "Lincolnshire, Illinois",
-   "remote_only": false,
-   "posted_at": "2026-12-10T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25.5–$32/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.5,
-   "pay_max_hourly": 32.0,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-10T03:05:07+00:00",
-   "duties": [
-    "Assist with the development of our partner communications materials including drafts, edits, and suggestions for partner collateral, newsletter articles, emails, and other communications vehicles to support various pr...",
-    "Reviews content for the team and provides suggested edits and recommendations for improvements",
-    "Assists with the development of communications plans and deliverables to support Partner Appreciation Month",
-    "Helps analyze our communications effectiveness through data analysis of open rates, click rates, log ins, and other critical data points",
-    "Assists in the updating of partner program materials and inventory assets",
-    "Develop planning, organizational and leadership skills"
-   ],
-   "fit": 5,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Content and copy",
-    "Partnerships and PR"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "coawp:red-bull:7b07ba7c-321d-4035-917f-bd483ece1c8a",
-   "company": "Red Bull",
-   "title": "Marketeer Team Lead, Student",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000166317040-student-marketeer-team-lead-wallingford-ct",
-   "location": "Wallingford, CT",
-   "remote_only": false,
-   "posted_at": "2026-12-09T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$20.25/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 20.25,
-   "pay_max_hourly": 20.25,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-12-10T03:05:07+00:00",
-   "duties": [],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Consumer insights and research",
-    "Creators and community",
-    "Content and copy"
-   ],
-   "found_by": "title"
   },
   {
    "id": "internscout:state-of-north-carolina:8e2a9b831bfc2c00",
@@ -956,6 +873,40 @@
     "Product marketing and launches",
     "Creators and community",
     "Content and copy"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "zapply:tactile-medical:greenhouse-tactilemedical-4539604009",
+   "company": "Tactile Medical",
+   "title": "Product Marketing Intern",
+   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009",
+   "location": "Minneapolis, Minnesota",
+   "remote_only": false,
+   "posted_at": "2026-12-09T13:31:15+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$24/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 24.0,
+   "pay_max_hourly": 24.0,
+   "under_floor": false,
+   "source": "Zapply",
+   "first_seen": "2026-12-09T13:31:15+00:00",
+   "duties": [
+    "Hands-on experience with the product lifecycle, from identifying customer needs and evaluating market opportunities to product commercialization and launch.",
+    "Practical application of market research, competitive analysis, and customer insights to support product innovation and business strategy.",
+    "Exposure to upstream product strategy and downstream product marketing, including product positioning, messaging, and go-to-market planning.",
+    "Opportunities to collaborate with cross-functional teams across Marketing, Sales, Product Development, and other departments to support business initiatives.",
+    "Strengthen analytical, problem-solving, project management, and communication skills through meaningful projects and presentations to leadership."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Consumer insights and research",
+    "Growth and lifecycle"
    ],
    "found_by": "title"
   },
@@ -1624,13 +1575,43 @@
    "dismissed": "company"
   },
   {
+   "id": "coawp:zebra-technologies:1614bddc-4fea-4410-986b-81afbd09d5d7",
+   "company": "Zebra Technologies",
+   "title": "Solutions Marketing, Intern",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Solutions-Marketing--LATAM_JR103618",
+   "location": "Lincolnshire, IL",
+   "remote_only": false,
+   "posted_at": "2026-12-09T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": "$25.5/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 25.5,
+   "pay_max_hourly": 25.5,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-09T00:00:00+00:00",
+   "duties": [
+    "Review how we currently reach target accounts and find simple areas for improvement",
+    "Explore how emerging generative AI tools can help marketers research accounts and customize messages faster",
+    "Help make technical B2B messaging feel warm, accessible, relatable, and human"
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "zapply:crusoe:ashby-crusoe-a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d",
    "company": "Crusoe",
    "title": "Communications Intern",
    "url": "https://jobs.ashbyhq.com/crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d",
    "location": "San Francisco, CA - US",
    "remote_only": false,
-   "posted_at": "2026-12-08T00:10:22+00:00",
+   "posted_at": "2026-12-08T13:31:15+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -2518,7 +2499,7 @@
    "url": "https://jobs.ashbyhq.com/crusoe/c73e5d49-fcc0-4a27-97aa-020183b9002c",
    "location": "San Francisco, CA - US",
    "remote_only": false,
-   "posted_at": "2026-12-08T00:10:22+00:00",
+   "posted_at": "2026-12-08T13:31:15+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -2581,36 +2562,36 @@
    "dismissed": "company"
   },
   {
-   "id": "internscout:tactile-medical:d6070d9787543ba2",
-   "company": "Tactile Medical",
-   "title": "Product Marketing Intern",
-   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009",
-   "location": "Minneapolis, Minnesota",
+   "id": "coawp:zebra-technologies:ff68b2df-bf0c-43c5-a6ac-f7e9a458ab27",
+   "company": "Zebra Technologies",
+   "title": "Channel Communications, Intern",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Channel-Communications_JR103614",
+   "location": "Lincolnshire, IL",
    "remote_only": false,
-   "posted_at": "2026-12-08T10:29:30+00:00",
+   "posted_at": "2026-12-08T00:00:00+00:00",
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": "$24/hr",
+   "pay": "$25.5–$32/hr",
    "pay_currency": "USD",
-   "pay_min_hourly": 24.0,
-   "pay_max_hourly": 24.0,
+   "pay_min_hourly": 25.5,
+   "pay_max_hourly": 32.0,
    "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-08T10:29:30+00:00",
+   "source": "coawp",
+   "first_seen": "2026-12-08T00:00:00+00:00",
    "duties": [
-    "Hands-on experience with the product lifecycle, from identifying customer needs and evaluating market opportunities to product commercialization and launch.",
-    "Practical application of market research, competitive analysis, and customer insights to support product innovation and business strategy.",
-    "Exposure to upstream product strategy and downstream product marketing, including product positioning, messaging, and go-to-market planning.",
-    "Opportunities to collaborate with cross-functional teams across Marketing, Sales, Product Development, and other departments to support business initiatives.",
-    "Strengthen analytical, problem-solving, project management, and communication skills through meaningful projects and presentations to leadership."
+    "Assist with the development of our partner communications materials including drafts, edits, and suggestions for partner collateral, newsletter articles, emails, and other communications vehicles to support various pr...",
+    "Reviews content for the team and provides suggested edits and recommendations for improvements",
+    "Assists with the development of communications plans and deliverables to support Partner Appreciation Month",
+    "Helps analyze our communications effectiveness through data analysis of open rates, click rates, log ins, and other critical data points",
+    "Assists in the updating of partner program materials and inventory assets",
+    "Develop planning, organizational and leadership skills"
    ],
-   "fit": 8,
-   "fit_label": "Strong match",
+   "fit": 5,
+   "fit_label": "Some match",
    "fit_why": [
-    "Product marketing and launches",
-    "Consumer insights and research",
-    "Growth and lifecycle"
+    "Content and copy",
+    "Partnerships and PR"
    ],
    "found_by": "title"
   },
@@ -2759,6 +2740,75 @@
    "found_by": "title"
   },
   {
+   "id": "coawp:live-nation:68e1c5f7-7420-4700-9883-22907dda6550",
+   "company": "Live Nation",
+   "title": "Media & Sponsorship Content Production, Intern",
+   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Hollywood-CA-USA/Media---Sponsorship-Content-Production-Internship_JR-94810-2",
+   "location": "Hollywood, CA",
+   "remote_only": false,
+   "posted_at": "2026-12-06T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-06T00:00:00+00:00",
+   "duties": [
+    "Support all pre-production, on-set production, and wrap needs, including load-in and load-out",
+    "Maintain production calendars, budget and crew list trackers, meeting notes, call sheets, and production books across multiple projects",
+    "Provide general administrative support, including receipt tracking, maintaining project files on shared storage platforms, and managing production paperwork",
+    "Research and source gear rental houses, locations, and production vendors",
+    "Assist with in-studio Setlist.FM shoots, including crew bookings, calendar maintenance, and real-time set tasks",
+    "Participate in creative brainstorms alongside team producers, summarizing content ideas into concept overviews for written creative briefs or beat sheets"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Also: admin work",
+    "Also: event staffing"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:live-nation:3fa81376-28ad-4943-8096-ae368482199c",
+   "company": "Live Nation",
+   "title": "Media & Sponsorship National Sales, Intern",
+   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Hollywood-CA-USA/Media---Sponsorship-National-Sales-Internship_JR-94811",
+   "location": "Hollywood, CA",
+   "remote_only": false,
+   "posted_at": "2026-12-06T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-06T00:00:00+00:00",
+   "duties": [
+    "Assist in the preparation of sales materials, proposals, and client presentations.",
+    "Conduct research on prospective clients, industry trends, and competitive landscapes.",
+    "Collaborate with integrated sales & marketing, strategy, research and brand management teams to ensure flawless execution.",
+    "Participate in brainstorming sessions to develop creative partnership opportunities."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Partnerships and PR"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "coawp:marvell:eb72d17d-deb4-410b-8e09-1821c10b05a7",
    "company": "Marvell",
    "title": "Brand Strategy, Intern",
@@ -2883,7 +2933,7 @@
    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4733509006",
    "location": "New York, NY",
    "remote_only": false,
-   "posted_at": "2026-12-06T00:10:22+00:00",
+   "posted_at": "2026-12-06T13:31:15+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -3115,6 +3165,41 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:marmon-holdings:aed5b004-e680-4f4d-921f-a7731c203be0",
+   "company": "Marmon Holdings",
+   "title": "Marketing, Intern",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milford-NH/Marketing-Intern_JR0000047411-1",
+   "location": "Milford, NH",
+   "remote_only": false,
+   "posted_at": "2026-12-03T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$20–$23/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 23.0,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-03T00:00:00+00:00",
+   "duties": [
+    "Capture photos, video and interviews from employees, manufacturing, events and field activities.",
+    "Develop content and press releases on manufacturing careers, facility investments and growth.",
+    "Research industry, customers and competitors; audit and test landing page concepts.",
+    "Update sales collateral, displays and materials to current brand guidelines.",
+    "Organize files, merchandise and collateral, and support trade show and event preparation."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -4122,6 +4207,65 @@
    "found_by": "title"
   },
   {
+   "id": "coawp:live-nation:8736b89a-5d2a-4151-a0ea-1786d3ff14ef",
+   "company": "Live Nation",
+   "title": "Marketing, Intern",
+   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Las-Vegas-NV-USA/Marketing-Intern_JR-94552-3",
+   "location": "Las Vegas, NV",
+   "remote_only": false,
+   "posted_at": "2026-12-01T00:00:00+00:00",
+   "season": "Spring 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-01T00:00:00+00:00",
+   "duties": [
+    "Assisting marketing department with administrative duties",
+    "Compiling distribution list for flyers and posters",
+    "Research target markets for concerts",
+    "Research digital avenues in various markets",
+    "Capture content from concerts to be used on social media",
+    "Maintaining local concert calendars and placements"
+   ],
+   "fit": 1,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Content and copy",
+    "Social media",
+    "Also: admin work"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:live-nation:c71aa6d0-dd6a-4077-af59-0bdd370e2d7b",
+   "company": "Live Nation",
+   "title": "Regional Marketing, Intern",
+   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Miami-FL-USA/Regional-Marketing-Intern_JR-94637-2",
+   "location": "Miami, FL",
+   "remote_only": false,
+   "posted_at": "2026-12-01T00:00:00+00:00",
+   "season": "Spring 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-01T00:00:00+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
    "id": "coawp:sony-music-entertainment:5010c441-1cc3-44d7-94dd-8f470ad7f515",
    "company": "Sony Music Entertainment",
    "title": "Media, Intern",
@@ -5070,42 +5214,6 @@
    "found_by": "title"
   },
   {
-   "id": "coawp:live-nation:1cdd28fb-9365-42f6-8895-b61ba9c6b1bb",
-   "company": "Live Nation",
-   "title": "Marketing, Intern",
-   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Minneapolis-MN-USA/Marketing-Intern_JR-94541-3",
-   "location": "Minneapolis, MN",
-   "remote_only": false,
-   "posted_at": "2026-11-29T00:00:00+00:00",
-   "season": "Spring 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-11-29T00:00:00+00:00",
-   "duties": [
-    "Assisting marketing department with administrative duties",
-    "Find and develop promotional partnerships with local businesses",
-    "Assist in producing social content: weekly posts, live show content, and more.",
-    "Compiling distribution list for flyers and poster runs",
-    "Create weblistings for shows on local event calender pages",
-    "Advertising analysis and data entry into our internal systems"
-   ],
-   "fit": 2,
-   "fit_label": "Light on marketing",
-   "fit_why": [
-    "Content and copy",
-    "Partnerships and PR",
-    "Social media",
-    "Also: admin work"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:live-nation:1b56893b-c669-474f-a7f6-d67afe5b0107",
    "company": "Live Nation",
    "title": "Post Production, Intern",
@@ -5169,41 +5277,6 @@
    "fit": 4,
    "fit_label": "Some match",
    "fit_why": [
-    "Partnerships and PR",
-    "Also: admin work"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "coawp:live-nation:d0a1fab9-df49-4255-97f4-a6622813b2fe",
-   "company": "Live Nation",
-   "title": "Regional Marketing, Intern",
-   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Regional-Marketing-Intern_JR-94506",
-   "location": "Beverly Hills, CA",
-   "remote_only": false,
-   "posted_at": "2026-11-29T00:00:00+00:00",
-   "season": "Spring 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-11-29T00:00:00+00:00",
-   "duties": [
-    "Assisting marketing department with administrative duties",
-    "Compiling distribution list for flyers and posters",
-    "Conduct market research for concerts in Southern California",
-    "Research promotional partnerships in Southern California",
-    "Research potential digital partners in Southern California",
-    "Maintaining contact list for local media"
-   ],
-   "fit": 4,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Consumer insights and research",
     "Partnerships and PR",
     "Also: admin work"
    ],
@@ -8803,40 +8876,6 @@
    "found_by": "title"
   },
   {
-   "id": "notify:zebra-technologies:com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----NA-Vertical---Field-Marketing_JR103620",
-   "company": "Zebra Technologies",
-   "title": "2027 Summer Internship (US) - NA Vertical & Field Marketing",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----NA-Vertical---Field-Marketing_JR103620",
-   "location": "Lincolnshire, IL",
-   "remote_only": false,
-   "posted_at": "2026-11-18T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$24–$25.5/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 24.0,
-   "pay_max_hourly": 25.5,
-   "under_floor": false,
-   "source": "Notify",
-   "first_seen": "2026-11-18T00:00:00+00:00",
-   "duties": [
-    "Support cross-vertical marketing initiatives aligned with regional sales strategies to drive brand visibility and demand generation",
-    "Assist with the coordination and execution of field marketing programs, industry trade shows, and regional events",
-    "Help develop and localize marketing collateral and sales enablement materials tailored to key industry verticals",
-    "Collaborate across marketing, sales, and partner teams to adapt corporate campaigns and messaging for regional market needs",
-    "Develop planning, organizational and leadership skills",
-    "Increase technology knowledge and skills, especially as it relates to Zebra's product portfolio"
-   ],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:l3harris-technologies:5919845c1304c384",
    "company": "L3Harris Technologies",
    "title": "Intern, Communications",
@@ -9062,6 +9101,35 @@
     "Brand and campaigns",
     "Consumer insights and research",
     "Comms and editorial"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:zebra-technologies:e7c0aa2b-664e-463a-9cf3-6e58d86c1bd4",
+   "company": "Zebra Technologies",
+   "title": "NA Vertical & Field Marketing, Intern",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----NA-Vertical---Field-Marketing_JR103620",
+   "location": "Lincolnshire, IL",
+   "remote_only": false,
+   "posted_at": "2026-11-17T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": "$24–$25.5/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 24.0,
+   "pay_max_hourly": 25.5,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-11-17T00:00:00+00:00",
+   "duties": [],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Creators and community",
+    "Also: sales calls and prospecting"
    ],
    "found_by": "title"
   },
@@ -10581,39 +10649,6 @@
    "found_by": "title"
   },
   {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173413",
-   "company": "Adobe",
-   "title": "2027 Intern - Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Communications_R173413",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-13T00:10:06+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-12T21:51:49+00:00",
-   "duties": [
-    "Build your network by attending various meetings to understand our priorities, the business, and the role of communications.",
-    "Shadow and support the team with product announcements, speaking opportunities, and media interactions.",
-    "Contribute to the development of press materials and messaging, bringing Adobe’s product and audience stories to life.",
-    "Help drive and monitor coverage and trends to inform communications strategies.",
-    "Work together with interdisciplinary teams to assist on important projects."
-   ],
-   "fit": 7,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Comms and editorial",
-    "Partnerships and PR"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:golden-pet-brands:52f607f6bce4da3a",
    "company": "Golden Pet Brands",
    "title": "Creative Team Intern",
@@ -10640,6 +10675,40 @@
    "fit_label": "Light on marketing",
    "fit_why": [
     "Creators and community"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:veeam-software:364a56cc381b3a3c",
+   "company": "Veeam Software",
+   "title": "Customer Experience Intern - Summer 2027",
+   "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5035360101",
+   "location": "Remote, Georgia, USA",
+   "remote_only": false,
+   "posted_at": "2026-11-12T16:02:06+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-11-12T16:02:06+00:00",
+   "duties": [
+    "Build and refine playbooks: Help turn lessons from past escalations into reusable playbooks, checklists, and operating standards the team can apply consistently.",
+    "Create templates and documentation: Develop and maintain templates for escalation intake, status updates, stakeholder communications, and post-escalation reviews.",
+    "Draft communications: Write and edit internal updates and stakeholder communications that are direct, accurate, and easy to act on.",
+    "Contribute to continuous improvement: Spot gaps or inconsistencies in current processes and recommend practical improvements.",
+    "Research CX best practices: Study how leading companies approach CX and recommend ideas Veeam could apply.",
+    "Synthesize customer feedback: Gather feedback from surveys, interviews, and support interactions and distill it into clear, actionable insights."
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research",
+    "Content and copy"
    ],
    "found_by": "title"
   },
@@ -10788,140 +10857,6 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-12T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173508",
-   "company": "Adobe",
-   "title": "2027 MBA Intern - Integrated GTM Strategy",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-Intern---Integrated-GTM-Strategy_R173508",
-   "location": "San Francisco",
-   "remote_only": false,
-   "posted_at": "2026-11-13T00:10:14+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": true,
-   "pay": "$37–$50/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 37.0,
-   "pay_max_hourly": 50.0,
-   "under_floor": false,
-   "first_seen": "2026-11-11T21:51:59+00:00",
-   "duties": [],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Creators and community",
-    "Growth and lifecycle",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173414",
-   "company": "Adobe",
-   "title": "2027 Intern - Media & Editorial Generalist",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Media---Editorial-Generalist_R173414",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-13T00:10:14+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-11T21:51:59+00:00",
-   "duties": [
-    "Editorial strategy, storytelling and writing: Support Adobe’s evolving editorial strategy by helping identify story ideas, build narratives and draft and edit articles, talking points, briefing documents and pitch mat...",
-    "Media research, pitching and relationship building: Build reporter and outlet profiles, help draft and track pitches and support the team’s engagement with journalists, editors, and producers by prepping for briefings...",
-    "Help monitor media coverage and contribute to our daily coverage report. Flag trends and themes that inform our media and editorial approach.",
-    "Your own project: Over the summer, manage a small task such as performing a media landscape review, establishing AI-powered workflows, or developing an editorial strategy. Present your findings to the team at the inte..."
-   ],
-   "fit": 10,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Comms and editorial",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R172262",
-   "company": "Adobe",
-   "title": "2027 MBA Intern – Product Marketing Manager",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Marketing-Manager_R172262",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-13T00:10:06+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": true,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "first_seen": "2026-11-11T21:51:59+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173411",
-   "company": "Adobe",
-   "title": "2027 Intern - Brand Creative",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411",
-   "location": "San Francisco",
-   "remote_only": false,
-   "posted_at": "2026-11-13T00:10:06+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-11T21:51:49+00:00",
-   "duties": [],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Creators and community",
-    "Growth and lifecycle",
-    "Content and copy",
-    "Also: design production"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173412",
-   "company": "Adobe",
-   "title": "2027 Intern — Employee Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Employee-Communications_R173412",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-13T00:10:06+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "first_seen": "2026-11-11T21:51:49+00:00",
    "duties": [],
    "fit": null,
    "fit_label": "No description",
@@ -11573,10 +11508,19 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-05T17:12:28+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support teams across product marketing, marketing communications, industry solutions, and marketing operations.",
+    "Contribute to campaigns that drive awareness, demand, and adoption of Esri technology.",
+    "Research markets, competitors, customer needs, and messaging opportunities.",
+    "Create content for digital, social, web, video, event, and product marketing channels."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -12550,6 +12494,38 @@
    "found_by": "title"
   },
   {
+   "id": "coawp:cadence:a5c0dee7-c926-495d-8ca0-0c7f84796296",
+   "company": "Cadence",
+   "title": "CST – Data Center GTM, Intern",
+   "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/CST-Intern---Data-Center-GTM-Intern_R57099-1",
+   "location": "San Jose, CA",
+   "remote_only": false,
+   "posted_at": "2026-11-01T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": "$28.6–$53.12/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 28.6,
+   "pay_max_hourly": 53.12,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-11-01T00:00:00+00:00",
+   "duties": [
+    "Develop market and account intelligence reports to track new data center buildouts and the various commercial companies involved in the projects",
+    "Create Customer intelligence reports including org charts, customer contact directories, and track key champion migration between Cadence accounts and prospects",
+    "Learn internal Cadence systems and help develop customer proposals and quotes",
+    "Aggregate and organize internal executive reporting on the Data Center business",
+    "Presenting findings and deliverables to the team and leadership."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Also: sales calls and prospecting"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "internscout:accuweather:61377e2ca115299a",
    "company": "AccuWeather",
    "title": "Editorial Intern",
@@ -13102,17 +13078,27 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$21–$23/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 21.0,
+   "pay_max_hourly": 23.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-10-27T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Provide day-to-day support for the Learn & Earn program, including researching participant account issues, reward redemption questions, and missing Tokens or Tickets.",
+    "Monitor and maintain Training and Learn & Earn shared mailboxes, respond to routine inquiries using approved communications, and escalate complex issues to appropriate team members.",
+    "Process customer video testimonials by reviewing content, organizing files, applying established naming conventions, and documenting relevant information for future marketing use.",
+    "Review, evaluate, and categorize customer testimonials based on quality, content, featured products, target audiences, and potential business value.",
+    "Identify compelling customer stories, quotes, and testimonials for potential use in marketing, social media, training, and promotional communications.",
+    "Capture and organize still images from customer testimonials and training videos to build and maintain a searchable digital image library."
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -13161,17 +13147,26 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$25–$41/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 25.0,
+   "pay_max_hourly": 41.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-27T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Interface between sales and VSE BU for multiple customers and/or regions in support of Non-standard system / upgrade sales",
+    "Support execution to NSO/Upgrades strategy with sales to achieve specific market penetration, share (%) targets and growth.",
+    "Learning customer roadmap and HVPs to help position business unit NSO/Upgrade products with customer specifications and product technical capabilities.",
+    "Contributes to competitive intelligence gathering into VSE BU red teams’ analysis",
+    "Support purchase and configuration specification response coordination with VSE BU product line management required for closure of HW/SW/Process NSO/upgrade evaluations.",
+    "Learn data gathering techniques, conduct value pricing analysis, generate NSO/Upgrades collateral and recommends pricing structure of products. Partners with Sales for order closure."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -13241,9 +13236,12 @@
    "source": "Notify",
    "first_seen": "2026-10-27T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -13552,10 +13550,21 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-10-25T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Write and edit copy for inside (Travelers’ intranet), mass email, digital signage and other internal or external channels used to promote enterprise content.",
+    "Develop feature stories and series of articles for inside .",
+    "Researching topics and conducting interviews with employees to develop features and profiles.",
+    "Prepare content received from editorial to publish on the intranet site using the TeamSite database.",
+    "Collaborate on communications plans for company initiatives and projects.",
+    "Assist with internal and external coverage and other tasks at the Travelers Championship."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -13576,10 +13585,50 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-10-25T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Assist in the maintenance of experience management platform workflows and automated processes, including the identification and documentation of opportunities for simplification",
+    "Support the cleanup and modernization of technical infrastructure supporting feedback programs",
+    "Contribute to the technical implementation of digital feedback listening posts",
+    "Design and build a repeatable reporting process for digital experience listening statistics",
+    "Engage with enterprise-wide business partners to gain experience navigating complex stakeholder relationships and delivering creative solutions that meet diverse technical requirements"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:zebra-technologies:3838d190-85ff-493a-9f27-fcc47c06222c",
+   "company": "Zebra Technologies",
+   "title": "Industry Message Strategy, Intern",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Industry-Message-Strategy_JR103619",
+   "location": "Lincolnshire, IL",
+   "remote_only": false,
+   "posted_at": "2026-10-25T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-10-25T00:00:00+00:00",
+   "duties": [
+    "Research customer pain points and maps them against basic Zebra product features",
+    "Assists in organizing standard \"messaging blocks\" and drafting value proposition and key differentiators",
+    "Analyzes performance metrics, identifies engagement patterns, and proposes potential optimizations",
+    "Audits competitor positioning and industry studies, highlights competitor messaging opportunities and strengths, and synthesizes findings into clear executive summaries",
+    "Serves as a first line of review for agency-delivered assets to ensure they strictly align with Zebra's messaging frameworks and brand guidelines",
+    "Supports the execution of GTM activities by tracking timelines, milestones, and deliverables"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns"
+   ],
    "found_by": "title"
   },
   {
@@ -13692,6 +13741,38 @@
    "fit": 1,
    "fit_label": "Light on marketing",
    "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:grassroots-analytics:dfa242f072f3bc04",
+   "company": "Grassroots Analytics",
+   "title": "Marketing Intern | Spring 2027",
+   "url": "https://job-boards.greenhouse.io/grassrootsanalytics/jobs/4724145006",
+   "location": "Washington, District of Columbia, United States",
+   "remote_only": false,
+   "posted_at": "2026-10-22T14:13:04+00:00",
+   "season": "Spring 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-10-22T14:13:04+00:00",
+   "duties": [
+    "Developing an understanding of the core function and unique selling points of all GA products to inform marketing, sales, and event support",
+    "Demonstrating enthusiasm to learn, understand, and get things wrong"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -13817,6 +13898,39 @@
     "Product marketing and launches",
     "Brand and campaigns",
     "Growth and lifecycle",
+    "Content and copy"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:cadence-solutions:30645a13af272a82",
+   "company": "Cadence Solutions",
+   "title": "Growth Marketing Intern",
+   "url": "https://job-boards.greenhouse.io/solutions/jobs/4723696006",
+   "location": "Remote",
+   "remote_only": false,
+   "posted_at": "2026-10-21T12:39:14+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$7.25/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 7.25,
+   "pay_max_hourly": 7.25,
+   "under_floor": true,
+   "source": "InternScout",
+   "first_seen": "2026-10-21T12:39:14+00:00",
+   "duties": [
+    "Identify and contact patients and providers who are strong candidates for Cadence testimonials, using approved outreach workflows, scripts, and documentation processes.",
+    "Conduct and record testimonial interviews with patients, providers, and internal team members, following Cadence's consent, privacy, and compliance requirements at every step.",
+    "Use Descript to produce transcripts, organize recordings, and deliver first-cut edits for marketing team review.",
+    "Partner with the marketing team to surface strong quotes, storylines, and moments that support health system, provider, and patient-facing marketing materials.",
+    "Organize testimonial assets in Google Drive so they are consistently structured and easy for the team to locate and deploy.",
+    "Apply AI productivity tools to improve testimonial engine workflows, including outreach tracking, transcript review, and content distribution."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
     "Content and copy"
    ],
    "found_by": "title"
@@ -14245,6 +14359,40 @@
    "found_by": "title"
   },
   {
+   "id": "internscout:newsbreak:9c1f9d1e0a1a0a59",
+   "company": "NewsBreak",
+   "title": "Short Drama Creative Editor Intern",
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4722462006",
+   "location": "Mountain View, California, United States",
+   "remote_only": false,
+   "posted_at": "2026-10-15T19:14:01+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$22–$30/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 22.0,
+   "pay_max_hourly": 30.0,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-10-15T19:14:01+00:00",
+   "duties": [
+    "Cut short dramas into 15–60 second trailers and acquisition creatives (9:16, hook in the first 3 seconds) for Meta, TikTok and Google ads and in-app recommendations, mainly for titles whose partners did not supply cre...",
+    "Run quality checks on creatives submitted by content partners (specs, subtitles, hook, ad-platform policy compliance) and lightly re-edit those that do not pass",
+    "Each week, produce batches of creative variants (different hooks, end CTAs, subtitle styles) per the growth team's test plan, and iterate based on CTR/CPI data",
+    "Run TikTok / YouTube Shorts / Instagram short-drama channels: edit highlight clips and commentary-style content and keep a steady posting rhythm",
+    "Use AI tools (auto-subtitles, voice-over, translation, smart editing) to raise output and build reusable creative templates"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Growth and lifecycle",
+    "Content and copy",
+    "Social media"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "notify:axiom-space:iomspace.wd5.myworkdayjobs.com/external_career_site/job/houston/communications---marketing-intern--summer-2027-_jr100753",
    "company": "Axiom Space",
    "title": "Communications & Marketing Intern (Summer 2027)",
@@ -14428,9 +14576,14 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-13T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Contribute to a real world, business-critical project that will test your ability to think strategically, glean insights from data, solve complex problems, and clearly communicate your recommendations.",
+    "Build your professional skillset, engage in mentorship throughout the summer, and gain knowledge about the entire Land O’Lakes enterprise, opening doors to future career opportunities within the organization.",
+    "Expand your professional marketing network and connect directly with the Land O’Lakes executive leadership team.",
+    "Deliver a final presentation of your project recommendations to marketing and business leaders at the conclusion of the summer internship."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -14604,9 +14757,14 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-12T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Analyzing the distribution of Allison products throughout the globe to better understand market share in developing countries and establish a service channel that meets our global customers' needs",
+    "Maintaining a database of Allison product releases at global truck and bus manufacturers",
+    "Utilizing the Customer Value Creation Process to understand market size and trends for new global opportunities",
+    "Supporting customer event logistics and trade shows"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -14652,10 +14810,21 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-10-11T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Supplement outreach across various avenues of streaming and media",
+    "Facilitate growth of internal database of third-party playlists, press partners, radio and tastemaker contacts",
+    "Draft and edit content for singles, EPs, albums, compilations, and other as needed",
+    "Monitor correspondence and field pending PR and Promo requests",
+    "Maintain internal resources to ensure relevant info is as current as possible",
+    "Collect and source data for internal research projects and pitch decks"
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Growth and lifecycle",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -14676,10 +14845,18 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-10-11T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Draft press releases, media pitches, and other written materials to effectively convey essential messages and event details to both the media and internal stakeholders.",
+    "Assist in media relations efforts which include compiling media lists, crafting quotes, and key talking points.",
+    "Participate in department meetings and conference calls.",
+    "Coordinate with external agencies on tasks such as fact-checking, announcement schedules, and providing accompanying media assets"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Comms and editorial",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -14748,30 +14925,6 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-09T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "coawp:live-nation:2cb153b5-e4d3-42f0-8255-7f9494cbeb53",
-   "company": "Live Nation",
-   "title": "Street Marketing, Intern",
-   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Paid-Spring-Street-Marketing-Internship_JR-93561-1",
-   "location": "Calabasas, CA",
-   "remote_only": false,
-   "posted_at": "2026-10-08T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-10-08T00:00:00+00:00",
    "duties": [],
    "fit": null,
    "fit_label": "No description",
@@ -14886,9 +15039,13 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-07T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "All interns must maintain a neat, clean and well-groomed appearance per Marriott Vacations Worldwide Corporation Policy Marketing and Sales Standards of Appearance.",
+    "All interns for whom a uniform has been provided must wear the appropriate uniform. Uniforms must be neat and clean at all times. Alterations to uniforms are allowed only if prior approval has been obtained from a sup...",
+    "Non-uniformed interns should dress with good business taste and in clothing appropriate to their jobs. Good business taste does not include blue jeans, shorts, spandex pants, tank tops, midriffs, halter tops, or other..."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -14965,9 +15122,12 @@
    "source": "Notify",
    "first_seen": "2026-10-07T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 2,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Creators and community",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -15588,6 +15748,30 @@
     "Product marketing and launches",
     "Brand and campaigns"
    ],
+   "found_by": "title"
+  },
+  {
+   "id": "notify:adobe:dobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
+   "company": "Adobe",
+   "title": "2027 MBA Intern – Product Marketing Manager",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
+   "location": "San Jose, CA · San Francisco, CA",
+   "remote_only": false,
+   "posted_at": "2026-09-30T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": true,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "Notify",
+   "first_seen": "2026-09-30T00:00:00+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
    "found_by": "title"
   },
   {
@@ -16957,11 +17141,11 @@
   {
    "id": "internscout:national-life:435c4f81c8211a80",
    "company": "National Life",
-   "title": "Market Research Intern",
+   "title": "Market Research Intern – Summer 2027",
    "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009",
-   "location": "Montpelier, VT • Addison, TX",
+   "location": "Addison, TX • Montpelier, VT",
    "remote_only": false,
-   "posted_at": "2026-09-14T20:50:05+00:00",
+   "posted_at": "2026-09-14T16:38:36+00:00",
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
@@ -18122,6 +18306,30 @@
    "found_by": "title"
   },
   {
+   "id": "internscout:keeper-security:32a6b94d389a3a84",
+   "company": "Keeper Security",
+   "title": "Communications Intern",
+   "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4360734009",
+   "location": "Remote, US",
+   "remote_only": false,
+   "posted_at": "2026-08-07T15:58:23+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-08-07T15:58:23+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
    "id": "internscout:aarp:c28b4499cbaa945c",
    "company": "AARP",
    "title": "Communications and Volunteer Engagement Intern",
@@ -18357,6 +18565,30 @@
    "found_by": "title"
   },
   {
+   "id": "internscout:lucid:2adbb58ed22bd425",
+   "company": "Lucid",
+   "title": "Customer Experience Intern - Part-Time",
+   "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/5633294004",
+   "location": "Salt Lake City, UT • Raleigh, NC",
+   "remote_only": false,
+   "posted_at": "2025-08-28T15:22:41+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2025-08-28T15:22:41+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
    "id": "internscout:octaura:30ae93be74113232",
    "company": "Octaura",
    "title": "Intern, Marketing",
@@ -18411,7 +18643,7 @@
    "url": "https://careersus-shure.icims.com/jobs/4988/global-marketing-intern-%e2%80%93-shurecloud-%26-customer-value-streams/job",
    "location": "Niles, IL",
    "remote_only": false,
-   "posted_at": "2024-12-12T00:00:00+00:00",
+   "posted_at": "2024-12-13T00:00:00+00:00",
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
@@ -18447,7 +18679,7 @@
    "url": "https://careers-sscgp.icims.com/jobs/3035/intern%2c-strategic-growth/job",
    "location": "Owensboro, KY",
    "remote_only": false,
-   "posted_at": "2024-12-12T00:00:00+00:00",
+   "posted_at": "2024-12-13T00:00:00+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -18479,7 +18711,7 @@
    "url": "https://careers-stonex.icims.com/jobs/17261/intern---commodity-market-intelligence/job",
    "location": "Kansas City, MO",
    "remote_only": false,
-   "posted_at": "2024-12-12T00:00:00+00:00",
+   "posted_at": "2024-12-13T00:00:00+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
