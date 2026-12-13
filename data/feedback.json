@@ -158,6 +158,23 @@
    ],
    "at": "2026-12-12T01:38:30.422Z",
    "undo": false
+  },
+  {
+   "id": "coawp:hologic:9a2edeee-e451-43b1-bf94-a46b9a651928",
+   "reason": "other",
+   "company": "Hologic",
+   "title": "IT Project Communications & AI Video, Intern",
+   "url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12860",
+   "duties": [
+    "Help create AI-generated videos using HeyGen and related tools to support project communications and training",
+    "Assist with short training videos, launch communications, project updates, milestone announcements, and project celebration videos.",
+    "Help translate technical or complex project information into clear and engaging content for different audiences",
+    "Explore responsible ways to use generative AI to improve IT communications.",
+    "Work with project managers, business leaders, technical teams, and communications partners to understand project goals, audiences, and impacts.",
+    "Help create communications that explain what is changing, why it matters, what employees need to know, and what actions they may need to take."
+   ],
+   "at": "2026-12-13T20:15:33.783Z",
+   "undo": false
   }
  ]
 }
