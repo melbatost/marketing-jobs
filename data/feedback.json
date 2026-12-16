@@ -243,6 +243,21 @@
    "duties": [],
    "at": "2026-12-16T01:44:24.588Z",
    "undo": false
+  },
+  {
+   "id": "notify:biomed-realty:job-boards.greenhouse.io/biomedrealty/jobs/4734857006",
+   "reason": "applied",
+   "company": "BioMed Realty",
+   "title": "Internship - Marketing Communications, San Diego (Summer 2027)",
+   "url": "https://job-boards.greenhouse.io/biomedrealty/jobs/4734857006",
+   "duties": [
+    "Assist in developing and updating marketing materials such as PowerPoint presentations, brochures, tour books, videos, and website content.",
+    "Contribute to social media planning, research, and execution to elevate brand presence.",
+    "Support internal communications efforts, including drafting newsletters and announcements.",
+    "Brainstorm, research, share and implement innovative content ideas, AI use cases, and industry best practices."
+   ],
+   "at": "2026-12-16T01:44:28.154Z",
+   "undo": false
   }
  ]
 }
