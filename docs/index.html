@@ -116,8 +116,9 @@ let data = { jobs: [] };
 // data/feedback.json in the repo, where the feed reads them on its next run.
 const REPO = "melbatost/marketing-jobs", FB_PATH = "data/feedback.json";
 const REASONS = [
-  ["work", "Work isn't for me"], ["company", "Not this company"], ["location", "Location"],
-  ["pay", "Pay"], ["other", "Something else"],
+  ["work", "Work isn't for me"], ["company", "Not this company"], ["timing", "Timing's wrong"],
+  ["location", "Location"], ["pay", "Pay"], ["level", "Not my level"], ["closed", "Posting closed"],
+  ["other", "Something else"],
 ];
 const REASON_LABEL = { ...Object.fromEntries(REASONS), applied: "Applied" };
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") ?? d; } catch (e) { return d; } };

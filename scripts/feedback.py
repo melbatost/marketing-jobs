@@ -5,8 +5,9 @@ The board saves each choice to data/feedback.json through the GitHub API:
     {"decisions": [{"id": "...", "company": "...", "title": "...", "reason": "work",
                     "duties": ["..."], "url": "...", "at": "2026-12-11T...", "undo": false}]}
 
-Reasons: work (the work isn't for me), company (not this company), location, pay,
-applied (already applied), other. The latest entry for an id wins, so an undo cancels it.
+Reasons: work (the work isn't for me), company (not this company), timing (dates or season
+don't work), location, pay, level (MBA, grad or senior roles), closed (posting closed),
+applied (already applied), other. Timing, level and closed only hide that role; they don't teach. The latest entry for an id wins, so an undo cancels it.
 
 What the feed does with them:
 - Every role she passed on gets "dismissed" with her reason. The board hides those.
