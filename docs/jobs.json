@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-16T15:25:38+00:00",
+ "updated_at": "2026-12-16T23:04:28+00:00",
  "pay_floor": 20,
  "companies_checked": 176,
  "errors": [
   {
-   "company": "NVIDIA",
+   "company": "Adobe",
    "error": "HTTP 429"
   },
   {
-   "company": "Warner Bros. Discovery",
+   "company": "NVIDIA",
    "error": "HTTP 429"
   }
  ],
  "jobs": [
   {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173508",
-   "company": "Adobe",
-   "title": "2027 Intern - Integrated GTM Strategy",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Integrated-GTM-Strategy_R173508",
-   "location": "San Jose",
+   "id": "zapply:illumio:ashby-illumio-50758019-0adc-48e3-8302-a013e0fa2619",
+   "company": "Illumio",
+   "title": "Corporate Communications Intern",
+   "url": "https://jobs.ashbyhq.com/illumio/50758019-0adc-48e3-8302-a013e0fa2619",
+   "location": "Sunnyvale, California -",
    "remote_only": false,
-   "posted_at": "2026-12-15T15:26:56+00:00",
+   "posted_at": "2026-12-16T22:06:23+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -29,7 +29,204 @@
    "pay_min_hourly": null,
    "pay_max_hourly": null,
    "under_floor": false,
-   "first_seen": "2026-12-16T15:25:38+00:00",
+   "source": "Zapply",
+   "first_seen": "2026-12-16T23:04:28+00:00",
+   "duties": [],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Comms and editorial",
+    "Creators and community",
+    "Content and copy"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "zapply:planet:greenhouse-planetlabs-8458370",
+   "company": "Planet",
+   "title": "Intern, Communications",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458370",
+   "location": "San Francisco, CA",
+   "remote_only": false,
+   "posted_at": "2026-12-16T22:06:23+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "Zapply",
+   "first_seen": "2026-12-16T23:04:28+00:00",
+   "duties": [
+    "Curates, develops, and disseminates messaging and content across digital platforms to build brand awareness.",
+    "Drafts press releases, blog posts, and social media content for key channels.",
+    "Conducts media monitoring, news trend tracking, and media list development to support targeted outreach.",
+    "Collaborates with cross-functional team members in staff meetings, customer interviews, and communications workflows.",
+    "Prepares research, presentations, and administrative collateral for team projects and events."
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Content and copy",
+    "Also: admin work"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "zapply:skydio:ashby-skydio-1aea0bdd-0aa0-4aa7-b472-dd849cb07408",
+   "company": "Skydio",
+   "title": "Communications Intern",
+   "url": "https://jobs.ashbyhq.com/skydio/1aea0bdd-0aa0-4aa7-b472-dd849cb07408",
+   "location": "San Mateo, California, United...",
+   "remote_only": false,
+   "posted_at": "2026-12-16T20:06:23+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$41/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 41.0,
+   "pay_max_hourly": 41.0,
+   "under_floor": false,
+   "source": "Zapply",
+   "first_seen": "2026-12-16T23:04:28+00:00",
+   "duties": [
+    "Create engaging video content for every platform. There's no shortage of video at a drone company. Help us put it to good use, from customer-provided mission footage to testing clips from the engineering team, and tur...",
+    "Write and schedule social posts across LinkedIn, X, Instagram, and YouTube.",
+    "Run the content intake queue. Triage social and blog requests and keep them moving.",
+    "Track the conversation about Skydio in the press and online, and flag what matters to the team.",
+    "Find and engage creators relevant to our brand, from engineering to public safety and defense voices, and help build relationships with them.",
+    "Identify and pitch new and traditional media, from newsletters and podcasts to trade and national outlets, and help land stories for Skydio and our customers."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "zapply:minitab:greenhouse-minitab-8222264003",
+   "company": "Minitab",
+   "title": "Social Media Intern",
+   "url": "https://job-boards.greenhouse.io/minitab/jobs/8222264003",
+   "location": "Chicago, Illinois, United States",
+   "remote_only": false,
+   "posted_at": "2026-12-16T18:06:23+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$18/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 18.0,
+   "pay_max_hourly": 18.0,
+   "under_floor": true,
+   "source": "Zapply",
+   "first_seen": "2026-12-16T23:04:28+00:00",
+   "duties": [
+    "Create and adapt content for LinkedIn, Instagram, Facebook, X, and TikTok, including short-form videos, graphics, and captions.",
+    "Support content planning and contribute platform-specific ideas, with particular emphasis on Minitab’s TikTok strategy.",
+    "Research social media trends, conversations, and emerging formats, and recommend relevant opportunities for Minitab to participate .",
+    "Assist with community management by monitoring comments and messages, responding with team guidance, and encouraging engagement across social channels and online communities.",
+    "Review content performance and share observations to help improve future posts and audience engagement."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Creators and community",
+    "Content and copy",
+    "Social media"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:clera:3bd283d44fce1388",
+   "company": "Clera",
+   "title": "Growth & Marketing Intern / New Grad",
+   "url": "https://jobs.ashbyhq.com/Clera/5bf4d6bd-713e-4324-9294-4dc91cafc866/application",
+   "location": "San Francisco • San Francisco, California",
+   "remote_only": false,
+   "posted_at": "2026-12-16T17:03:43+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-16T23:04:28+00:00",
+   "duties": [
+    "Own growth initiatives across outbound, paid acquisition, content, SEO, partnerships, and events.",
+    "Develop hypotheses, run A/B tests, measure results, and iterate across channels.",
+    "Plan and optimize cold email programs, including deliverability, SPF, DKIM, DMARC, domain warming, and sender reputation.",
+    "Launch and optimize paid campaigns across Meta, LinkedIn, and Google.",
+    "Create and distribute blogs, email, social content, newsletters, testimonials, case studies, and product stories.",
+    "Execute SEO work including topic research, on-page optimization, and internal linking."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Growth and lifecycle",
+    "Content and copy",
+    "Also: sales calls and prospecting"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "simplify:crowdstrike:4f01b4cb-bec6-4a9c-a5d4-b1585f100e04",
+   "company": "CrowdStrike",
+   "title": "Marketing and Analytics Launch Intern",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600",
+   "location": "Redmond, WA • Sunnyvale, CA",
+   "remote_only": false,
+   "posted_at": "2026-12-16T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "Simplify",
+   "first_seen": "2026-12-16T23:04:28+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:paccar:ededca5e7b0cb65d",
+   "company": "Paccar",
+   "title": "Digital Marketing Design Intern - Summer 2027",
+   "url": "https://jobs.paccar.com/job/Lewisville-Digital-Marketing-Design-Intern-Summer-2027-TX-75067/1466995333/",
+   "location": "Lewisville, TX",
+   "remote_only": false,
+   "posted_at": null,
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-16T23:04:28+00:00",
    "duties": [],
    "fit": null,
    "fit_label": "No description",
@@ -103,36 +300,6 @@
     "Consumer insights and research",
     "Creators and community",
     "Growth and lifecycle",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173608",
-   "company": "Adobe",
-   "title": "2027 Intern - Design Program Manager, Internal Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-12-14T15:26:36+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$45–$55/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 45.0,
-   "pay_max_hourly": 55.0,
-   "under_floor": false,
-   "first_seen": "2026-12-16T15:25:38+00:00",
-   "duties": [
-    "Work at the intersection of communications, design, technology, and organizational culture to support the entirety of Adobe Design.",
-    "Explore, develop, and pilot a recurring newsletter or roundup-style communication for Adobe Design, using AI for efficiency and scalability.",
-    "Draft and edit org-wide communications, source updates and highlights from across Design, support editorial planning, and contribute to internal communications resources and channels."
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Comms and editorial",
     "Content and copy"
    ],
    "found_by": "title"
@@ -2534,7 +2701,7 @@
    "url": "https://job-boards.greenhouse.io/formlabs/jobs/8439195",
    "location": "Somerville, MA",
    "remote_only": false,
-   "posted_at": "2026-12-11T15:26:57+00:00",
+   "posted_at": "2026-12-10T23:06:23+00:00",
    "season": "Spring 2027",
    "tags": [],
    "grad_only": false,
@@ -6510,40 +6677,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:marmon-holdings:90430a96f03849c7",
-   "company": "Marmon Holdings",
-   "title": "Market Research Intern",
-   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Hartselle-AL/Market-Research-Intern_JR0000047396",
-   "location": "Hartselle, AL",
-   "remote_only": false,
-   "posted_at": "2026-12-04T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$20–$24/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 20.0,
-   "pay_max_hourly": 24.0,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-04T00:00:00+00:00",
-   "duties": [
-    "Research high-potential markets such as data centers and identify where construction activity is concentrated.",
-    "Help define customer-focused solutions such as cut-to-length wire, project services and environmental documentation.",
-    "Build a centralized market research fact base for Cerrowire leadership.",
-    "Help develop a data center strategy that turns research into actionable plans supporting sales and commercial growth.",
-    "Meet with leaders across Innovation and New Product Development to connect market insights to product, commercial and strategic decisions.",
-    "Develop recommendations and present results, including at the Marmon summer intern program presentations."
-   ],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Consumer insights and research",
-    "Growth and lifecycle"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:hubbell:d40f7095-5e33-4283-b1c3-0ddc04a477b9",
    "company": "Hubbell",
    "title": "Marketing – Customer Intelligence, Intern",
@@ -6592,37 +6725,71 @@
    "found_by": "title"
   },
   {
-   "id": "coawp:marmon-holdings:aed5b004-e680-4f4d-921f-a7731c203be0",
+   "id": "coawp:marmon-holdings:a132ff9d-36e0-4ad8-a0ea-aa69c4956244",
    "company": "Marmon Holdings",
-   "title": "Marketing, Intern",
-   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milford-NH/Marketing-Intern_JR0000047411-1",
-   "location": "Milford, NH",
+   "title": "Market Research, Intern",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Hartselle-AL/Market-Research-Intern_JR0000047396",
+   "location": "Hartselle, AL",
    "remote_only": false,
    "posted_at": "2026-12-03T00:00:00+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": "$20–$23/hr",
+   "pay": "$20–$24/hr",
    "pay_currency": "USD",
    "pay_min_hourly": 20.0,
-   "pay_max_hourly": 23.0,
+   "pay_max_hourly": 24.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "duties": [
-    "Capture photos, video and interviews from employees, manufacturing, events and field activities.",
-    "Develop content and press releases on manufacturing careers, facility investments and growth.",
-    "Research industry, customers and competitors; audit and test landing page concepts.",
-    "Update sales collateral, displays and materials to current brand guidelines.",
-    "Organize files, merchandise and collateral, and support trade show and event preparation."
+    "Research high-potential markets such as data centers and identify where construction activity is concentrated.",
+    "Help define customer-focused solutions such as cut-to-length wire, project services and environmental documentation.",
+    "Build a centralized market research fact base for Cerrowire leadership.",
+    "Help develop a data center strategy that turns research into actionable plans supporting sales and commercial growth.",
+    "Meet with leaders across Innovation and New Product Development to connect market insights to product, commercial and strategic decisions.",
+    "Develop recommendations and present results, including at the Marmon summer intern program presentations."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research",
+    "Growth and lifecycle"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:marmon-holdings:058ad126-fb88-45a3-ac95-e31946a730b5",
+   "company": "Marmon Holdings",
+   "title": "Marketing, Intern",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Hartselle-AL/Marketing-Intern_JR0000047371",
+   "location": "Hartselle, AL",
+   "remote_only": false,
+   "posted_at": "2026-12-03T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$20–$24/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 24.0,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-03T00:00:00+00:00",
+   "duties": [
+    "Create and edit marketing content, including articles, newsletters, blog posts, emails, and promotional materials, consistent with brand standards.",
+    "Help build sales tools, case studies, and digital assets for MC cable and the data center market.",
+    "Support materials, co-branded assets, and communications for the Platinum Partner distributor program.",
+    "Plan, schedule, and publish social media content; monitor engagement and compile basic performance metrics.",
+    "Assist with website updates, SEO content, and email campaigns that drive organic traffic and qualified leads.",
+    "Research industry trends, competitors, customers, and target markets, and summarize findings to support marketing strategy."
    ],
    "fit": 8,
    "fit_label": "Strong match",
    "fit_why": [
     "Brand and campaigns",
-    "Comms and editorial",
-    "Growth and lifecycle",
-    "Content and copy"
+    "Content and copy",
+    "Social media"
    ],
    "found_by": "title"
   },
@@ -13734,39 +13901,6 @@
    ]
   },
   {
-   "id": "greenhouse:pinterest:8334884",
-   "company": "Pinterest",
-   "title": "Content Enablement Intern 2027 (USA)",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884",
-   "location": "San Francisco, CA, US; Remote, US",
-   "remote_only": false,
-   "posted_at": "2026-11-04T15:54:46+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "found_by": "title",
-   "first_seen": "2026-11-18T21:34:26+00:00",
-   "duties": [
-    "Complete structured learning and apply platform, product and audience knowledge to create and maintain assigned enablement materials.",
-    "Create, update and organize presentations, templates, training materials and online content with team guidance and review.",
-    "Support training and enablement programs by preparing materials, coordinating logistics, capturing participant feedback and tracking follow-up actions.",
-    "Turn reviewed product updates, audience insights and internal documentation into clear, practical materials for defined internal audiences, incorporating team feedback before publication.",
-    "Organize project information, track follow-up items and incorporate feedback into materials and participant experiences.",
-    "Use AI to support drafting, synthesis and organization in accordance with team guidance, while verifying accuracy, quality and appropriate data handling."
-   ],
-   "fit": 4,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Consumer insights and research",
-    "Content and copy"
-   ]
-  },
-  {
    "id": "coawp:davis-county:6c9a252e-b95b-4837-a4c8-aee0c6719046",
    "company": "Davis County",
    "title": "Events Planning, Intern",
@@ -14873,157 +15007,6 @@
    "fit_why": [
     "Creators and community",
     "Growth and lifecycle"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173414",
-   "company": "Adobe",
-   "title": "2027 Intern - Media & Editorial Generalist",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Media---Editorial-Generalist_R173414",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-16T15:26:56+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "first_seen": "2026-11-16T15:26:56+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R172262",
-   "company": "Adobe",
-   "title": "2027 MBA Intern – Product Marketing Manager",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Marketing-Manager_R172262",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-16T15:26:56+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": true,
-   "pay": "$37–$50/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 37.0,
-   "pay_max_hourly": 50.0,
-   "under_floor": false,
-   "first_seen": "2026-11-16T15:26:56+00:00",
-   "duties": [],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Consumer insights and research",
-    "Creators and community"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173413",
-   "company": "Adobe",
-   "title": "2027 Intern - Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Communications_R173413",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-16T15:26:36+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-16T15:26:36+00:00",
-   "duties": [
-    "Build your network by attending various meetings to understand our priorities, the business, and the role of communications.",
-    "Shadow and support the team with product announcements, speaking opportunities, and media interactions.",
-    "Contribute to the development of press materials and messaging, bringing Adobe’s product and audience stories to life.",
-    "Help drive and monitor coverage and trends to inform communications strategies.",
-    "Work together with interdisciplinary teams to assist on important projects."
-   ],
-   "fit": 7,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Comms and editorial",
-    "Partnerships and PR"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173411",
-   "company": "Adobe",
-   "title": "2027 Intern - Brand Creative",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411",
-   "location": "San Francisco",
-   "remote_only": false,
-   "posted_at": "2026-11-16T15:26:36+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-16T15:26:36+00:00",
-   "duties": [
-    "Own an internship-long project from idea to final implementation.",
-    "Generate original concepts in brainstorms and ideation sessions, curate artwork from the creative community for brand projects, and develop visual direction through mood boards, style frames, and explorations.",
-    "Collaborate with designers, art directors, creative directors, producers, writers, and cross-functional partners.",
-    "Use a breadth of Adobe tools to prepare creative deliverables in line with brand guidelines.",
-    "Present your work, receive and apply feedback, and refine with craft."
-   ],
-   "fit": 5,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Creators and community"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173412",
-   "company": "Adobe",
-   "title": "2027 Intern — Employee Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Employee-Communications_R173412",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-16T15:26:36+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-16T15:26:36+00:00",
-   "duties": [
-    "Craft and edit employee communications, including articles, emails, campaigns, and leadership messaging.",
-    "Partner with communicators, business leaders, and subject-matter experts to turn complex topics into clear, compelling stories.",
-    "Support communications for functions across Adobe and gain exposure to different parts of the business.",
-    "Help plan and execute communications projects and campaigns from idea through launch.",
-    "Publish content across Adobe’s intranet and app, in-office digital signage, Slack, and other employee channels.",
-    "Design engaging, on-brand content using Adobe products."
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Comms and editorial",
-    "Content and copy"
    ],
    "found_by": "title"
   },
@@ -17501,6 +17484,30 @@
    "remote_only": false,
    "posted_at": "2026-11-04T00:00:00+00:00",
    "season": "Spring 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-11-04T00:00:00+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:pinterest:53b99f39-e49c-4e62-8f7f-9dd3c27e672a",
+   "company": "Pinterest",
+   "title": "Content Enablement, Intern",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884",
+   "location": "San Francisco, CA",
+   "remote_only": true,
+   "posted_at": "2026-11-04T00:00:00+00:00",
+   "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
    "pay": null,
@@ -20316,10 +20323,19 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-09T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist in the development and execution of marketing campaigns and strategic initiatives.",
+    "Analyze campaign performance data and prepare insights to support business decisions and future marketing strategies.",
+    "Support cross-functional projects with internal teams, agency partners, and key stakeholders.",
+    "Conduct research on consumer trends, market activity, and competitive insights.",
+    "Create presentations, reports, and summaries to communicate campaign results and recommendations."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   },
   {
@@ -21025,10 +21041,18 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-01T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Brainstorming and testing creative new ways to reach families, whether that's churches, parenting influencers, pediatricians, community groups, aligned brands, or ideas no one has tried yet· Bringing fresh ideas to th...",
+    "Tracking results (signups, engagement, ad performance, partner referrals) and recommending where to focus next"
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -21107,10 +21131,21 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-09-30T16:57:31+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support the planning and maintenance of social media and internal communications editorial calendars.",
+    "Research, draft, edit, and publish engaging content for channels such as LinkedIn, Instagram, careers sites, and internal communication platforms",
+    "Help tell stories about our culture, Gurus, workplace, and innovative work across the candidate and employee journeys",
+    "Support employee advocacy by helping collect stories, coordinate approvals, and amplify employee activity and accomplishments.",
+    "Monitor and respond to appropriate employee and candidate comments, questions, and reviews, escalating issues to the right stakeholders when needed.",
+    "Support employee and workplace award submissions, announcements, and related communications."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -21131,10 +21166,21 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-09-30T16:56:29+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Campaign Management: Support dealer acquisition campaigns to grow revenue, including launching and improving emails, ads and landing pages utilizing marketing automation tools and data analytics to optimize campaign p...",
+    "Testing and Measurement: Analyze marketing data and metrics to measure the effectiveness of campaigns, including A/B testing, reporting, and communicating the results.",
+    "Targeting & Messaging: Support audience segmentation and tailor messaging for ads and collateral based on product benefits, demographics, performance and behavior data.",
+    "Cross-functional Collaboration: Collaborate with other teams, such as Sales, Product Marketing, and Business Operations to align marketing efforts with overall business goals.",
+    "Market Research: Stay updated on industry trends, competitor strategies, and customer preferences to inform demand generation and customer retention strategies."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -21155,6 +21201,37 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-09-30T16:54:11+00:00",
+   "duties": [
+    "Conduct performance analysis of consumer marketing campaigns across markets on channels including Google (Search, YouTube), Meta, Email and Push, and others.",
+    "Support campaign and initiative execution, including digital campaign creation and optimizations, audience definition, messaging and creative assessment.",
+    "Synthesize learnings from analysis in research into recommendations for leadership to inform optimizations and new initiatives."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "notify:adobe:dobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
+   "company": "Adobe",
+   "title": "2027 MBA Intern – Product Marketing Manager",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
+   "location": "San Jose, CA · San Francisco, CA",
+   "remote_only": false,
+   "posted_at": "2026-09-30T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": true,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "Notify",
+   "first_seen": "2026-09-30T00:00:00+00:00",
    "duties": [],
    "fit": null,
    "fit_label": "No description",
@@ -21430,9 +21507,16 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-09-27T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Support the assigned business unit through research, analysis, and project coordination.",
+    "Collaborate with cross-functional teams to contribute to ongoing activities as part of projects assigned.",
+    "Participate in team activities by attending team meetings, learn about project methodologies, and collaborate effectively with colleagues.",
+    "Identify and suggest implementation of specific changes to processes and tools to improve performance, efficiency, and customer/client satisfaction.",
+    "Develop an understanding of internal and external relationships with stakeholders for performance expectations and needs.",
+    "Fulfill tasks and responsibilities assigned by a supervisor in a timely and efficient manner."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -21581,17 +21665,28 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$33/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 33.0,
+   "pay_max_hourly": 33.0,
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-09-25T09:37:49+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support media monitoring, development of media lists, preparation of briefing materials and tracking of media coverage and opportunities.",
+    "Assist in drafting and editing internal and external communications, including announcements, executive communications, social media content and other corporate materials.",
+    "Support the development, coordination and publishing of corporate social content, including identifying opportunities to amplify firm news, thought leadership and media coverage.",
+    "Assist with research and preparation of briefing materials, talking points and other materials for executive interviews, speaking engagements and internal communications.",
+    "Help develop and coordinate employee communications that keep colleagues informed about firm initiatives, events and other important updates.",
+    "Support the team with maintaining editorial calendars, media databases, communications materials and other tools and resources that enable an effective communications function."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -21718,10 +21813,20 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-09-24T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Helps to develop marketing plans by preparing basic market research and pricing analyses.",
+    "Presents data to manager for discussion and interpretation.",
+    "Works with leaders to develop marketing communication plans; prepares drafts of marketing communications.",
+    "Provides project management support and communicates plans, deadlines, and achievements to project team members.",
+    "Learns the role of Marketing on Value Package Introduction project teams as an observer; may support other marketing team members with assigned responsibilities.",
+    "Learns the global brand strategy and how to align work products to that strategy."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   },
   {
@@ -21742,10 +21847,20 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-09-24T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Helps to develop marketing plans by preparing basic market research and pricing analyses.",
+    "Presents data to manager for discussion and interpretation.",
+    "Works with leaders to develop marketing communication plans; prepares drafts of marketing communications.",
+    "Provides project management support and communicates plans, deadlines, and achievements to project team members.",
+    "Learns the role of Marketing on Value Package Introduction project teams as an observer; may support other marketing team members with assigned responsibilities.",
+    "Learns the global brand strategy and how to align work products to that strategy."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   },
   {
@@ -21766,10 +21881,20 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-09-24T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Helps to develop marketing plans by preparing basic market research and pricing analyses.",
+    "Presents data to manager for discussion and interpretation.",
+    "Works with leaders to develop marketing communication plans; prepares drafts of marketing communications.",
+    "Provides project management support and communicates plans, deadlines, and achievements to project team members.",
+    "Learns the role of Marketing on Value Package Introduction project teams as an observer; may support other marketing team members with assigned responsibilities.",
+    "Learns the global brand strategy and how to align work products to that strategy."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   },
   {
@@ -22714,9 +22839,11 @@
    "source": "InternScout",
    "first_seen": "2026-09-14T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 1,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Creators and community"
+   ],
    "found_by": "title"
   },
   {
