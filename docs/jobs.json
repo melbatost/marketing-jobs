@@ -1,9 +1,93 @@
 {
- "updated_at": "2026-12-17T15:06:22+00:00",
+ "updated_at": "2026-12-17T20:34:43+00:00",
  "pay_floor": 20,
  "companies_checked": 176,
- "errors": [],
+ "errors": [
+  {
+   "company": "Adobe",
+   "error": "HTTP 429"
+  },
+  {
+   "company": "NVIDIA",
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Warner Bros. Discovery",
+   "error": "HTTP 429"
+  }
+ ],
  "jobs": [
+  {
+   "id": "zapply:planet:greenhouse-planetlabs-8448331",
+   "company": "Planet",
+   "title": "Intern, GTM Business Systems & Automation",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448331",
+   "location": "San Francisco, CA",
+   "remote_only": false,
+   "posted_at": "2026-12-17T18:36:35+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "Zapply",
+   "first_seen": "2026-12-17T20:34:43+00:00",
+   "duties": [
+    "Conducts discovery sessions with go-to-market teams to map daily workflows, isolate repetitive administrative bottlenecks, and pinpoint data handoffs.",
+    "Evaluates and prioritizes automation projects using structured criteria: technical feasibility, estimated hours saved, and impact.",
+    "Builds, tests, and maintains integrations and automated sequences connecting primary GTM platforms (CRM, marketing automation, data enrichment tools, and internal communication channels).",
+    "Runs User Acceptance Testing (UAT) with end users, writes concise system documentation, and conducts walkthroughs to drive user adoption.",
+    "Monitors error logs, tracks post-launch usage, and quantifies operational ROI (e.g., hours reclaimed, data coverage improvements, lead response time reduction)."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Growth and lifecycle",
+    "Content and copy",
+    "Also: admin work"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "zapply:sharkninja:greenhouse-sharkninjaoperatingllc-4733331006",
+   "company": "SharkNinja",
+   "title": "Spring 2027: Social Media & Content Intern (January to June)",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4733331006",
+   "location": "Needham, MA, United States",
+   "remote_only": false,
+   "posted_at": "2026-12-17T17:36:35+00:00",
+   "season": "Spring 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "Zapply",
+   "first_seen": "2026-12-17T20:34:43+00:00",
+   "duties": [
+    "Support daily posting & community management across SharkNinja Canada's social media channels, including Instagram, TikTok, Facebook, and emerging platforms.",
+    "Monitor and respond to comments, messages, mentions, and consumer conversations in a timely, engaging, and brand-appropriate manner.",
+    "Help build an active, engaged community by identifying opportunities to participate in relevant conversations and cultural moments.",
+    "Support the development and execution of SharkNinja Canada's organic social content calendar, aligned with brand priorities, product launches, and local marketing campaigns.",
+    "Track key organic social metrics, including engagement, reach, follower growth, content performance, and community sentiment.",
+    "Assist in preparing weekly and monthly social performance updates, highlighting key insights and opportunities for improvement."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Creators and community",
+    "Growth and lifecycle"
+   ],
+   "found_by": "title"
+  },
   {
    "id": "internscout:hmh:7b1f703fcc761d31",
    "company": "HMH",
@@ -36,38 +120,6 @@
     "Brand and campaigns",
     "Content and copy",
     "Social media"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173508",
-   "company": "Adobe",
-   "title": "2027 Intern - Integrated GTM Strategy",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Integrated-GTM-Strategy_R173508",
-   "location": "San Jose",
-   "remote_only": false,
-   "posted_at": "2026-12-15T15:06:44+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-12-17T15:06:22+00:00",
-   "duties": [
-    "Work with a mentor to define a research question, agree on measures, and organize and check data for selected sales plays.",
-    "Use spreadsheets and reports to compare seller use, opportunity creation, conversion and win rates. Check whether sales play labels reflect actual use.",
-    "Test whether ICP fit relates to sales performance by comparing similar customer groups. With guidance, identify missing data, small samples and other possible explanations.",
-    "Research customer groups and join conversations with sales and marketing colleagues. Combine their input with analysis to identify targeting and execution improvements.",
-    "Present findings through charts and recommendations, and document the analysis. Suggest measures the team can use to test improvements.",
-    "Join business reviews with a mentor to see how teams weigh options and decide on actions. Help track agreed actions and results."
-   ],
-   "fit": 2,
-   "fit_label": "Light on marketing",
-   "fit_why": [
-    "Growth and lifecycle"
    ],
    "found_by": "title"
   },
@@ -588,10 +640,19 @@
    "under_floor": false,
    "source": "Simplify",
    "first_seen": "2026-12-16T23:04:28+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Contribute to meaningful projects that directly impact CrowdStrike's mission",
+    "Work alongside industry experts through dedicated mentorship",
+    "Build your professional network through interactions with CrowdStrike employees and leaders",
+    "Gain exposure to cutting-edge cybersecurity technology and practices",
+    "Potential fast-track consideration for future internships",
+    "Learn and develop proficiency in Snowflake data warehouse and SQL query building, understanding marketing data schemas, table relationships, and data modeling principles"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Also: coding"
+   ],
    "found_by": "title"
   },
   {
@@ -2000,36 +2061,6 @@
    "found_by": "title"
   },
   {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173608",
-   "company": "Adobe",
-   "title": "2027 Intern - Design Program Manager, Internal Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-12-14T15:06:34+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$45–$55/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 45.0,
-   "pay_max_hourly": 55.0,
-   "under_floor": false,
-   "first_seen": "2026-12-14T15:06:34+00:00",
-   "duties": [
-    "Work at the intersection of communications, design, technology, and organizational culture to support the entirety of Adobe Design.",
-    "Explore, develop, and pilot a recurring newsletter or roundup-style communication for Adobe Design, using AI for efficiency and scalability.",
-    "Draft and edit org-wide communications, source updates and highlights from across Design, support editorial planning, and contribute to internal communications resources and channels."
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Comms and editorial",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:veterans-united-home-loans:7e69e05f48af32ff",
    "company": "Veterans United Home Loans",
    "title": "SEO Intern - Kansas City Area",
@@ -3063,7 +3094,7 @@
    "url": "https://job-boards.greenhouse.io/formlabs/jobs/8439195",
    "location": "Somerville, MA",
    "remote_only": false,
-   "posted_at": "2026-12-11T15:06:52+00:00",
+   "posted_at": "2026-12-10T20:36:35+00:00",
    "season": "Spring 2027",
    "tags": [],
    "grad_only": false,
@@ -3149,6 +3180,42 @@
    "found_by": "title"
   },
   {
+   "id": "yc:traceroot:105076",
+   "company": "traceroot",
+   "title": "Developer Marketing Intern",
+   "url": "https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern",
+   "location": "San Francisco, CA, US / Remote (US; CA)",
+   "remote_only": false,
+   "posted_at": null,
+   "season": null,
+   "tags": [
+    "startup"
+   ],
+   "grad_only": false,
+   "pay": "$4K - $6K / monthly",
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "YC",
+   "first_seen": "2026-12-10T03:05:07+00:00",
+   "duties": [
+    "Write the things developers actually read — technical deep dives, postmortems, and docs-as-marketing about what breaks in production agents and how to see it. Not thought leadership; specific, useful writing with real...",
+    "Run the launches — Hacker News, Product Hunt, Reddit, and X. You'll write the post, prepare the assets, be in the comments answering people all day, and do the follow-through that turns a spike into retained users.",
+    "Own SEO and GEO — comparison pages and problem-first pages that rank, and getting TraceRoot cited by ChatGPT, Claude, and Perplexity when someone asks how to debug an agent. This is a compounding channel and it will b...",
+    "Show the product, don't describe it — short demo clips, screenshots, and walkthroughs that make the thing obvious in ten seconds; plus dev-influencer collabs, hackathons, and a Discord where people actually get answers.",
+    "Know what worked — track which post, page, or launch actually drove installs and traces, and say so honestly, including when the answer is \"none of them.\" We'll set you up in PostHog; you don't need to build it."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Creators and community",
+    "Content and copy"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "yc:deepaware-ai-robotics-center-of-silicon-valley:102117",
    "company": "DeepAware AI (Robotics Center of Silicon Valley)",
    "title": "Marketing Intern",
@@ -3183,42 +3250,6 @@
     "Brand and campaigns",
     "Comms and editorial",
     "Creators and community"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "yc:traceroot:105076",
-   "company": "traceroot",
-   "title": "Developer Marketing Intern",
-   "url": "https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern",
-   "location": "San Francisco, CA, US / Remote (US; CA)",
-   "remote_only": false,
-   "posted_at": null,
-   "season": null,
-   "tags": [
-    "startup"
-   ],
-   "grad_only": false,
-   "pay": "$4K - $6K / monthly",
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "YC",
-   "first_seen": "2026-12-10T03:05:07+00:00",
-   "duties": [
-    "Write the things developers actually read — technical deep dives, postmortems, and docs-as-marketing about what breaks in production agents and how to see it. Not thought leadership; specific, useful writing with real...",
-    "Run the launches — Hacker News, Product Hunt, Reddit, and X. You'll write the post, prepare the assets, be in the comments answering people all day, and do the follow-through that turns a spike into retained users.",
-    "Own SEO and GEO — comparison pages and problem-first pages that rank, and getting TraceRoot cited by ChatGPT, Claude, and Perplexity when someone asks how to debug an agent. This is a compounding channel and it will b...",
-    "Show the product, don't describe it — short demo clips, screenshots, and walkthroughs that make the thing obvious in ten seconds; plus dev-influencer collabs, hackathons, and a Discord where people actually get answers.",
-    "Know what worked — track which post, page, or launch actually drove installs and traces, and say so honestly, including when the answer is \"none of them.\" We'll set you up in PostHog; you don't need to build it."
-   ],
-   "fit": 9,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Creators and community",
-    "Content and copy"
    ],
    "found_by": "title"
   },
@@ -5399,7 +5430,7 @@
    "company": "Hut8",
    "title": "Videographer & Editor, Intern",
    "url": "https://job-boards.greenhouse.io/hut8/jobs/5505566008",
-   "location": "Miami, FL",
+   "location": "Miami, TX",
    "remote_only": false,
    "posted_at": "2026-12-08T00:00:00+00:00",
    "season": null,
@@ -13884,12 +13915,13 @@
     "Support post-production workflows and help prepare content for distribution.",
     "Assist with production schedules, project trackers, content calendars, and team logistics."
    ],
-   "fit": 5,
+   "fit": 2,
    "fit_label": "Some match",
    "fit_why": [
     "Content and copy"
    ],
-   "found_by": "title"
+   "found_by": "title",
+   "like_passed": "Social Content Studio, Co-op at SharkNinja"
   },
   {
    "id": "notify:centene:centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Marketing---Communications-Graduate-Summer-Intern_1667774",
@@ -15056,149 +15088,6 @@
    ],
    "fit": 0,
    "fit_label": "Light on marketing",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173414",
-   "company": "Adobe",
-   "title": "2027 Intern - Media & Editorial Generalist",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Media---Editorial-Generalist_R173414",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-17T15:06:44+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-17T15:06:44+00:00",
-   "duties": [
-    "Editorial strategy, storytelling and writing: Support Adobe’s evolving editorial strategy by helping identify story ideas, build narratives and draft and edit articles, talking points, briefing documents and pitch mat...",
-    "Media research, pitching and relationship building: Build reporter and outlet profiles, help draft and track pitches and support the team’s engagement with journalists, editors, and producers by prepping for briefings...",
-    "Help monitor media coverage and contribute to our daily coverage report. Flag trends and themes that inform our media and editorial approach.",
-    "Your own project: Over the summer, manage a small task such as performing a media landscape review, establishing AI-powered workflows, or developing an editorial strategy. Present your findings to the team at the inte..."
-   ],
-   "fit": 10,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Comms and editorial",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R172262",
-   "company": "Adobe",
-   "title": "2027 MBA Intern – Product Marketing Manager",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Marketing-Manager_R172262",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-17T15:06:44+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": true,
-   "pay": "$37–$50/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 37.0,
-   "pay_max_hourly": 50.0,
-   "under_floor": false,
-   "first_seen": "2026-11-17T15:06:44+00:00",
-   "duties": [
-    "Research customer needs, behaviors, market trends, and competitors to uncover insights and identify opportunities.",
-    "Develop positioning and messaging that clearly communicate customer value.",
-    "Partner with cross-functional teams such as Product, Marketing, and Engineering to bring customer and market perspectives into strategies.",
-    "Contribute to initiatives such as product launches, campaigns, and customer engagement.",
-    "Use AI tools to enhance how you work, solve problems, and explore new ideas.",
-    "Develop and share recommendations that influence adoption, awareness, and business decisions."
-   ],
-   "fit": 7,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Consumer insights and research"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173413",
-   "company": "Adobe",
-   "title": "2027 Intern - Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Communications_R173413",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-17T15:06:34+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "first_seen": "2026-11-17T15:06:34+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173411",
-   "company": "Adobe",
-   "title": "2027 Intern - Brand Creative",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411",
-   "location": "San Francisco",
-   "remote_only": false,
-   "posted_at": "2026-11-17T15:06:34+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-17T15:06:34+00:00",
-   "duties": [
-    "Own an internship-long project from idea to final implementation.",
-    "Generate original concepts in brainstorms and ideation sessions, curate artwork from the creative community for brand projects, and develop visual direction through mood boards, style frames, and explorations.",
-    "Collaborate with designers, art directors, creative directors, producers, writers, and cross-functional partners.",
-    "Use a breadth of Adobe tools to prepare creative deliverables in line with brand guidelines.",
-    "Present your work, receive and apply feedback, and refine with craft."
-   ],
-   "fit": 5,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Creators and community"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173412",
-   "company": "Adobe",
-   "title": "2027 Intern — Employee Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Employee-Communications_R173412",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-17T15:06:34+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "first_seen": "2026-11-17T15:06:34+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
    "fit_why": [],
    "found_by": "title"
   },
@@ -21644,6 +21533,30 @@
    "found_by": "title"
   },
   {
+   "id": "notify:adobe:dobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
+   "company": "Adobe",
+   "title": "2027 MBA Intern – Product Marketing Manager",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
+   "location": "San Jose, CA · San Francisco, CA",
+   "remote_only": false,
+   "posted_at": "2026-09-30T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": true,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "Notify",
+   "first_seen": "2026-09-30T00:00:00+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
    "id": "notify:icf:bs.com/icfexternal_career_site/job/reston-va/xmlname-2027-summer-intern--communications-specialist--reston--va-_r2603319",
    "company": "ICF",
    "title": "2027 Summer Intern, Communications Specialist (Reston, VA)",
@@ -21662,8 +21575,8 @@
    "source": "Notify",
    "first_seen": "2026-09-30T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "fit": 0,
+   "fit_label": "Duties unclear",
    "fit_why": [],
    "found_by": "title"
   },
@@ -22023,9 +21936,14 @@
    "source": "coawp",
    "first_seen": "2026-09-27T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy",
+    "Partnerships and PR",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -22570,9 +22488,14 @@
    "source": "coawp",
    "first_seen": "2026-09-21T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -22991,10 +22914,21 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-09-15T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Identify and capture customer problems and opportunities. Leverage those to develop short-term and long-term new product development strategies and innovative solutions that respond to customer needs, competitive offe...",
+    "Develop segment and business reviews; work closely with stakeholders to ensure broad alignment of strategies and execution plans.",
+    "Support sales growth, retention and profitability through strategic planning and execution of marketing programs.",
+    "Lead new product launches including target customer selection, value proposition development, and pricing.",
+    "Support marketing strategy including creating and implementing strategies and plans for products and programs. This includes on-going market research, program development and positioning, pricing strategies and budget...",
+    "Collaborate with other departments to produce world-class marketing collateral materials and manage the development of marketing and sales aid/promotional materials to effectively promote and sell our products."
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Consumer insights and research",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -23151,9 +23085,14 @@
    "source": "coawp",
    "first_seen": "2026-09-14T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Creators and community"
+   ],
    "found_by": "title"
   },
   {
@@ -23422,18 +23361,30 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$21–$23/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 21.0,
+   "pay_max_hourly": 23.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-09-10T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
+   "duties": [
+    "Support the planning, production, editing, and publishing of video content across YouTube, social media, and other digital channels.",
+    "Assist with on-site video production activities, including camera operation, lighting setup, audio recording, and production support within training and demonstration environments.",
+    "Edit video footage using Adobe Creative Suite applications to create clear, engaging, and on-brand content.",
+    "Help develop video content that answers customer questions and showcases Watts products, services, and solutions.",
+    "Participate in content planning, creative brainstorming, and video concept development sessions.",
+    "Coordinate content review and approval processes with internal stakeholders."
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media"
+   ],
+   "found_by": "title",
+   "like_passed": "Social Content Studio, Co-op at SharkNinja"
   },
   {
    "id": "internscout:accuweather:af99881ff9ec1fdd",
@@ -23612,10 +23563,17 @@
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-09-01T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Skin Health brands include NEUTROGENA®, AVEENO®, CLEAN & CLEAR®, LUBRIDERM® and JOHNSON’S® Baby",
+    "Self Care brands include TYLENOL®, MOTRIN®, ZYRTEC®, BENADRYL®, SUDAFED®, BAND-AID®, and LISTERINE®"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Comms and editorial"
+   ],
    "found_by": "title"
   },
   {
