@@ -1,9 +1,187 @@
 {
- "updated_at": "2026-12-18T15:01:41+00:00",
+ "updated_at": "2026-12-18T20:32:34+00:00",
  "pay_floor": 20,
  "companies_checked": 176,
- "errors": [],
+ "errors": [
+  {
+   "company": "Adobe",
+   "error": "HTTP 429"
+  },
+  {
+   "company": "NVIDIA",
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Warner Bros. Discovery",
+   "error": "HTTP 429"
+  }
+ ],
  "jobs": [
+  {
+   "id": "simplify:pods:ab8ca9fd-72c4-49c4-a7a7-ba613d25b7f4",
+   "company": "PODS",
+   "title": "Marketing Analytics/Business Intelligence Intern",
+   "url": "https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a",
+   "location": "Clearwater, FL",
+   "remote_only": false,
+   "posted_at": "2026-12-18T15:28:54+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "Simplify",
+   "first_seen": "2026-12-18T20:32:34+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "simplify:learfield-amplify:57cc8a1b-b03b-4434-a85d-ea4519640146",
+   "company": "Learfield Amplify",
+   "title": "Marketing Data & Analyst Intern",
+   "url": "https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1",
+   "location": "Irvine, CA",
+   "remote_only": false,
+   "posted_at": "2026-12-18T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "Simplify",
+   "first_seen": "2026-12-18T20:32:34+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:tools-for-humanity:f577b363-0b98-4fa4-91f2-826dc7a5554a",
+   "company": "Tools for Humanity",
+   "title": "Communications, Intern",
+   "url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529916-communications-intern",
+   "location": "New York City, NY",
+   "remote_only": false,
+   "posted_at": "2026-12-18T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-18T20:32:34+00:00",
+   "duties": [
+    "Creating and managing a daily compilation of news clips relevant to the work of the office.",
+    "Monitoring the Office’s presence in the media.",
+    "Observing court proceedings including noteworthy arraignments, hearings, trials, and sentencings, and reporting back to the Press Office.",
+    "Monitoring social media platforms, including Twitter and Facebook.",
+    "Political Science, English, Journalism, or Communications Major, or a student with a Pre-Law concentration is preferred."
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Comms and editorial",
+    "Partnerships and PR",
+    "Social media"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:rocket-companies:bb3ac9052a7c31d8",
+   "company": "Rocket Companies",
+   "title": "Marketing Application Developer Intern",
+   "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398",
+   "location": "Detroit, MI",
+   "remote_only": false,
+   "posted_at": "2026-12-17T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-18T20:32:34+00:00",
+   "duties": [],
+   "fit": 1,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Creators and community"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:ohiohealth:9b02fd1fbe832be2",
+   "company": "Ohiohealth",
+   "title": "Customer Insights Intern",
+   "url": "https://ohiohealth.wd5.myworkdayjobs.com/ohiohealthjobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/Customer-Insights-Intern_JR159438",
+   "location": "Ohio",
+   "remote_only": false,
+   "posted_at": "2026-12-16T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-18T20:32:34+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:nordson:d250e52b374850bd",
+   "company": "Nordson",
+   "title": "Marketing Intern",
+   "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---South-Carolina---Clinton/Marketing-Intern_REQ53356",
+   "location": "USA - South Carolina - Clinton",
+   "remote_only": false,
+   "posted_at": null,
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-18T20:32:34+00:00",
+   "duties": [
+    "Assist with market research, competitive analysis, and customer insight projects.",
+    "Support Voice of the Customer (VOC) activities, including surveys, interviews, and analysis of customer feedback.",
+    "Assist with product portfolio analysis, market segmentation, and market opportunity assessments.",
+    "Support Product Managers with new product development (NPD) and stage-gate activities.",
+    "Help develop presentations, business cases, and strategic marketing recommendations.",
+    "Gather and organize market intelligence, competitor information, and industry trends."
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research"
+   ],
+   "found_by": "title"
+  },
   {
    "id": "simplify:barracuda-networks:6ade82f1-dc04-4dff-bdcf-3b7e470348c9",
    "company": "Barracuda Networks",
@@ -459,32 +637,6 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "simplify:rocket-companies:d6ae1c65-3f4b-4166-b260-10f074529239",
-   "company": "Rocket Companies",
-   "title": "Marketing Application Developer Intern",
-   "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398",
-   "location": "Detroit, MI",
-   "remote_only": false,
-   "posted_at": "2026-12-17T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "Simplify",
-   "first_seen": "2026-12-18T15:01:41+00:00",
-   "duties": [],
-   "fit": 1,
-   "fit_label": "Duties unclear",
-   "fit_why": [
-    "Creators and community"
-   ],
    "found_by": "title"
   },
   {
@@ -2263,29 +2415,6 @@
    "found_by": "title"
   },
   {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173508",
-   "company": "Adobe",
-   "title": "2027 Intern - Integrated GTM Strategy",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Integrated-GTM-Strategy_R173508",
-   "location": "San Jose",
-   "remote_only": false,
-   "posted_at": "2026-12-15T15:02:44+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "first_seen": "2026-12-15T15:02:44+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
    "id": "simplify:carnival-corporation:08c52f5e-b5a7-49ac-b1df-fb4a54a4b700",
    "company": "Carnival Corporation",
    "title": "Casino Marketing Analytics & AI Automation Intern",
@@ -2733,34 +2862,6 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173608",
-   "company": "Adobe",
-   "title": "2027 Intern - Design Program Manager, Internal Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-12-14T15:02:39+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$45–$55/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 45.0,
-   "pay_max_hourly": 55.0,
-   "under_floor": false,
-   "first_seen": "2026-12-14T15:02:39+00:00",
-   "duties": [],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Comms and editorial",
-    "Creators and community",
-    "Growth and lifecycle",
-    "Content and copy"
-   ],
    "found_by": "title"
   },
   {
@@ -3815,6 +3916,42 @@
    "found_by": "title"
   },
   {
+   "id": "yc:traceroot:105076",
+   "company": "traceroot",
+   "title": "Developer Marketing Intern",
+   "url": "https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern",
+   "location": "San Francisco, CA, US / Remote (US; CA)",
+   "remote_only": false,
+   "posted_at": null,
+   "season": null,
+   "tags": [
+    "startup"
+   ],
+   "grad_only": false,
+   "pay": "$4K - $6K / monthly",
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "YC",
+   "first_seen": "2026-12-10T03:05:07+00:00",
+   "duties": [
+    "Write the things developers actually read — technical deep dives, postmortems, and docs-as-marketing about what breaks in production agents and how to see it. Not thought leadership; specific, useful writing with real...",
+    "Run the launches — Hacker News, Product Hunt, Reddit, and X. You'll write the post, prepare the assets, be in the comments answering people all day, and do the follow-through that turns a spike into retained users.",
+    "Own SEO and GEO — comparison pages and problem-first pages that rank, and getting TraceRoot cited by ChatGPT, Claude, and Perplexity when someone asks how to debug an agent. This is a compounding channel and it will b...",
+    "Show the product, don't describe it — short demo clips, screenshots, and walkthroughs that make the thing obvious in ten seconds; plus dev-influencer collabs, hackathons, and a Discord where people actually get answers.",
+    "Know what worked — track which post, page, or launch actually drove installs and traces, and say so honestly, including when the answer is \"none of them.\" We'll set you up in PostHog; you don't need to build it."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Creators and community",
+    "Content and copy"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "yc:deepaware-ai-robotics-center-of-silicon-valley:102117",
    "company": "DeepAware AI (Robotics Center of Silicon Valley)",
    "title": "Marketing Intern",
@@ -3849,42 +3986,6 @@
     "Brand and campaigns",
     "Comms and editorial",
     "Creators and community"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "yc:traceroot:105076",
-   "company": "traceroot",
-   "title": "Developer Marketing Intern",
-   "url": "https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern",
-   "location": "San Francisco, CA, US / Remote (US; CA)",
-   "remote_only": false,
-   "posted_at": null,
-   "season": null,
-   "tags": [
-    "startup"
-   ],
-   "grad_only": false,
-   "pay": "$4K - $6K / monthly",
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "YC",
-   "first_seen": "2026-12-10T03:05:07+00:00",
-   "duties": [
-    "Write the things developers actually read — technical deep dives, postmortems, and docs-as-marketing about what breaks in production agents and how to see it. Not thought leadership; specific, useful writing with real...",
-    "Run the launches — Hacker News, Product Hunt, Reddit, and X. You'll write the post, prepare the assets, be in the comments answering people all day, and do the follow-through that turns a spike into retained users.",
-    "Own SEO and GEO — comparison pages and problem-first pages that rank, and getting TraceRoot cited by ChatGPT, Claude, and Perplexity when someone asks how to debug an agent. This is a compounding channel and it will b...",
-    "Show the product, don't describe it — short demo clips, screenshots, and walkthroughs that make the thing obvious in ten seconds; plus dev-influencer collabs, hackathons, and a Discord where people actually get answers.",
-    "Know what worked — track which post, page, or launch actually drove installs and traces, and say so honestly, including when the answer is \"none of them.\" We'll set you up in PostHog; you don't need to build it."
-   ],
-   "fit": 9,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Creators and community",
-    "Content and copy"
    ],
    "found_by": "title"
   },
@@ -8534,6 +8635,32 @@
    "found_by": "title"
   },
   {
+   "id": "coawp:bose:681c81c2-1135-4c71-b505-1cdc81815014",
+   "company": "Bose",
+   "title": "Copywriter, Co-op",
+   "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Copywriter-Co-op_R29365",
+   "location": "Framingham, MA • New York City, NY",
+   "remote_only": false,
+   "posted_at": "2026-12-02T00:00:00+00:00",
+   "season": "Spring 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": "$22–$28/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 22.0,
+   "pay_max_hourly": 28.0,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-02T00:00:00+00:00",
+   "duties": [],
+   "fit": 1,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Content and copy"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "coawp:hatch:3ab73fb6-1648-411f-a27d-e8016faef4a5",
    "company": "Hatch",
    "title": "Marketing and Communications, Intern",
@@ -10661,6 +10788,37 @@
     "Growth and lifecycle",
     "Content and copy",
     "Also: sales calls and prospecting"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:bose:dff4104b-2159-4663-8d88-f7778ccdef05",
+   "company": "Bose",
+   "title": "Experiential Partnerships, Co-op",
+   "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-NY---Manhattan/Experiential-Partnerships-Co-op_R29414",
+   "location": "New York City, NY • Framingham, MA",
+   "remote_only": false,
+   "posted_at": "2026-11-29T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$22–$28/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 22.0,
+   "pay_max_hourly": 28.0,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-11-29T00:00:00+00:00",
+   "duties": [
+    "Manage the end-to-end development and execution of experiential marketing programs, from concept through post-event recap.",
+    "Collaborate with cross-functional teams to translate brand, partnership, and product objectives into compelling live experiences."
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Partnerships and PR"
    ],
    "found_by": "title"
   },
@@ -14952,143 +15110,6 @@
     "Consumer insights and research",
     "Comms and editorial"
    ]
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173414",
-   "company": "Adobe",
-   "title": "2027 Intern - Media & Editorial Generalist",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Media---Editorial-Generalist_R173414",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-18T15:02:44+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "first_seen": "2026-11-18T15:02:44+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R172262",
-   "company": "Adobe",
-   "title": "2027 MBA Intern – Product Marketing Manager",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Marketing-Manager_R172262",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-18T15:02:44+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": true,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "first_seen": "2026-11-18T15:02:44+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173413",
-   "company": "Adobe",
-   "title": "2027 Intern - Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Communications_R173413",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-18T15:02:39+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-18T15:02:39+00:00",
-   "duties": [
-    "Build your network by attending various meetings to understand our priorities, the business, and the role of communications.",
-    "Shadow and support the team with product announcements, speaking opportunities, and media interactions.",
-    "Contribute to the development of press materials and messaging, bringing Adobe’s product and audience stories to life.",
-    "Help drive and monitor coverage and trends to inform communications strategies.",
-    "Work together with interdisciplinary teams to assist on important projects."
-   ],
-   "fit": 7,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Comms and editorial",
-    "Partnerships and PR"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173411",
-   "company": "Adobe",
-   "title": "2027 Intern - Brand Creative",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411",
-   "location": "San Francisco",
-   "remote_only": false,
-   "posted_at": "2026-11-18T15:02:39+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "first_seen": "2026-11-18T15:02:39+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173412",
-   "company": "Adobe",
-   "title": "2027 Intern — Employee Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Employee-Communications_R173412",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-18T15:02:39+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-18T15:02:39+00:00",
-   "duties": [
-    "Craft and edit employee communications, including articles, emails, campaigns, and leadership messaging.",
-    "Partner with communicators, business leaders, and subject-matter experts to turn complex topics into clear, compelling stories.",
-    "Support communications for functions across Adobe and gain exposure to different parts of the business.",
-    "Help plan and execute communications projects and campaigns from idea through launch.",
-    "Publish content across Adobe’s intranet and app, in-office digital signage, Slack, and other employee channels.",
-    "Design engaging, on-brand content using Adobe products."
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Comms and editorial",
-    "Content and copy"
-   ],
-   "found_by": "title"
   },
   {
    "id": "internscout:l3harris-technologies:5919845c1304c384",
@@ -20573,30 +20594,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:grassroots-analytics:dfa242f072f3bc04",
-   "company": "Grassroots Analytics",
-   "title": "Marketing Intern | Spring 2027",
-   "url": "https://job-boards.greenhouse.io/grassrootsanalytics/jobs/4724145006",
-   "location": "Washington, District of Columbia, United States",
-   "remote_only": false,
-   "posted_at": "2026-10-22T14:13:04+00:00",
-   "season": "Spring 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$20/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 20.0,
-   "pay_max_hourly": 20.0,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-10-22T14:13:04+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:1milk2sugars:a8874bab-efda-416f-b969-0c712db485bf",
    "company": "1milk2sugars",
    "title": "Influencer Marketing, Intern",
@@ -20848,9 +20845,11 @@
    "source": "Notify",
    "first_seen": "2026-10-20T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 1,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Creators and community"
+   ],
    "found_by": "title"
   },
   {
@@ -21645,9 +21644,15 @@
    "source": "coawp",
    "first_seen": "2026-10-07T00:00:00+00:00",
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Creators and community",
+    "Content and copy",
+    "Also: design production"
+   ],
    "found_by": "title",
    "dismissed": "company"
   },
@@ -22336,6 +22341,30 @@
    "found_by": "title"
   },
   {
+   "id": "notify:adobe:dobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
+   "company": "Adobe",
+   "title": "2027 MBA Intern – Product Marketing Manager",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
+   "location": "San Jose, CA · San Francisco, CA",
+   "remote_only": false,
+   "posted_at": "2026-09-30T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": true,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "Notify",
+   "first_seen": "2026-09-30T00:00:00+00:00",
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
    "id": "notify:icf:bs.com/icfexternal_career_site/job/reston-va/xmlname-2027-summer-intern--communications-specialist--reston--va-_r2603319",
    "company": "ICF",
    "title": "2027 Summer Intern, Communications Specialist (Reston, VA)",
@@ -22809,10 +22838,22 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-09-25T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Working on meaningful projects that support real customer, market, and business challenges",
+    "Taking advantage of training, networking, mentorship, and exposure to senior leadership",
+    "Developing foundational skills in marketing, business analysis, project management, and communication",
+    "Customer, market, and business insights: researching customer needs, market trends, competitive dynamics, product opportunities, and business performance",
+    "Marketing program support: supporting product marketing, vertical marketing, field marketing, go-to-market activities, messaging, customer engagement, or channel initiatives",
+    "Marketing execution and measurement: supporting content, campaigns, events, digital activities, program execution, performance tracking, and recommendations to business stakeholders"
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -23515,9 +23556,15 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-09-18T00:00:00+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Research and propose best practices, innovative approaches, notable programs of industry peers, etc.",
+    "Performs assigned duties, under direction of experienced personnel, to gain knowledge and experience",
+    "Performs business analyses and provides recommendations to leadership for business and process changes",
+    "Receives training and performs duties in several functions in order to become familiar with line and staff functions, management viewpoints, company policies, and best practices",
+    "Observes experienced team members to acquire knowledge of methods, procedures, and standards required for performance of departmental duties"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -23630,10 +23677,18 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-09-16T13:08:04+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Learn how Esri’s marketing teams build awareness, engage audiences, and support business priorities.",
+    "Collaborate with marketers, writers, designers, analysts, and other partners across the company.",
+    "Support marketing initiatives through research, content development, campaign execution, analytics, or project coordination.",
+    "Build familiarity with ArcGIS and learn how geospatial technology helps organizations communicate, understand, and act on important issues."
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -24038,10 +24093,19 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-09-11T15:00:58+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist in the development and tracking of product launch plans, deliverables, and milestones",
+    "Help coordinate cross-functional teams and resources to ensure launch readiness",
+    "Support process improvement initiatives by researching and recommending new tools, methodologies, and best practices",
+    "Contribute to launch metrics reporting and benchmarking to assess performance and impact",
+    "Participate in meetings with stakeholders from Product Marketing, Engineering, Sales, Operations, and Customer Support",
+    "Prepare communications and status updates for various internal audiences"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches"
+   ],
    "found_by": "title"
   },
   {
@@ -24610,30 +24674,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:keeper-security:32a6b94d389a3a84",
-   "company": "Keeper Security",
-   "title": "Communications Intern",
-   "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4360734009",
-   "location": "Remote, US",
-   "remote_only": false,
-   "posted_at": "2026-08-07T15:58:23+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-08-07T15:58:23+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:aarp:c28b4499cbaa945c",
    "company": "AARP",
    "title": "Communications and Volunteer Engagement Intern",
@@ -24901,30 +24941,6 @@
    "fit_why": [
     "Creators and community"
    ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:lucid:2adbb58ed22bd425",
-   "company": "Lucid",
-   "title": "Customer Experience Intern - Part-Time",
-   "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/5633294004",
-   "location": "Salt Lake City, UT • Raleigh, NC",
-   "remote_only": false,
-   "posted_at": "2025-08-28T15:22:41+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2025-08-28T15:22:41+00:00",
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
    "found_by": "title"
   },
   {
