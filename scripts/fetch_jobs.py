@@ -30,6 +30,8 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parent.parent
 COMPANIES_FILE = ROOT / "companies.json"
 OUT_FILE = ROOT / "docs" / "jobs.json"
+LINKEDIN_FILE = ROOT / "data" / "linkedin.json"  # LinkedIn alert roles matched by hand to the employer's own posting
+WORKDAY_MAX = 600  # NVIDIA alone has more than 200 "intern" results
 FEEDBACK_FILE = ROOT / "data" / "feedback.json"  # Maia's Not interested choices, saved by the board
 DESC_FILE = ROOT / "data" / "descriptions.json"  # cached posting text, so each posting is fetched once
 DESC_RETRY_HOURS = 20  # try a failed description again after this long
@@ -471,7 +473,7 @@ def from_workday(company):
     host, site = company["slug"].split("/", 1)
     tenant = host.split(".")[0]
     jobs, offset = [], 0
-    while offset < 200:
+    while offset < WORKDAY_MAX:
         data = None
         for attempt in range(3):  # Workday answers 429 when it thinks we're too fast; wait and retry
             with describe._workday_lock:
@@ -971,6 +973,23 @@ def check(company):
         return [], {"company": company["name"], "error": str(e)[:200]}
 
 
+def from_linkedin_file():
+    """Roles from Maia's LinkedIn job alerts. Each entry is added by hand with the
+    employer's own posting link, never a LinkedIn link, so the usual filters still apply."""
+    if not LINKEDIN_FILE.exists():
+        return []
+    jobs = []
+    for x in json.loads(LINKEDIN_FILE.read_text()):
+        company = {"name": x["company"], "slug": re.sub(r"[^a-z0-9]+", "-", x["company"].lower()).strip("-")}
+        location = x.get("location", "")
+        job = make_job(company, "linkedin", x.get("id") or clean_url(x["url"]), x["title"], clean_url(x["url"]), location,
+                       x.get("remote_only", remote_only_from_location(location)), x.get("posted_at"), None,
+                       x.get("season") or season_of(x["title"]))
+        job["source"] = "LinkedIn"
+        jobs.append(job)
+    return jobs
+
+
 def main():
     companies, errors = load_companies()
     previous = {}
@@ -993,6 +1012,10 @@ def main():
             jobs.extend(fetch())
         except (HTTPError, URLError, TimeoutError, ValueError) as e:
             errors.append({"company": name, "error": str(e)[:200]})
+    try:
+        jobs.extend(from_linkedin_file())
+    except (ValueError, KeyError) as e:
+        errors.append({"company": "LinkedIn alerts", "error": str(e)[:200]})
 
     # List roles from a company we track pick up that company's tags (like startup).
     tags_by_name = {re.sub(r"[^a-z0-9]", "", c["name"].lower()): c.get("tags", []) for c in companies}
@@ -1014,6 +1037,8 @@ def main():
         seen_roles.update(k for k in (key, link) if k)
         posted = j.get("posted_at")
         j["first_seen"] = previous.get(j["id"]) or (posted if posted and posted < old_cutoff else stamp)
+        # Maia is in Madrid in spring 2027, so remote spring roles stay visible.
+        j["remote_spring"] = bool(j["remote_only"]) and (j.get("season") or "").startswith("Spring")
         unique[j["id"]] = j
     jobs = sorted(unique.values(), key=lambda j: (j["first_seen"], j["posted_at"] or ""), reverse=True)
     desc_stats = add_descriptions(jobs, stamp)

@@ -232,7 +232,7 @@ function render() {
   const rows = data.jobs.filter((j) => {
     if (!prefs.showPassed && passedReason(j)) return false;
     if (prefs.startupsOnly && !j.tags.includes("startup")) return false;
-    if (prefs.hideRemote && j.remote_only) return false;
+    if (prefs.hideRemote && j.remote_only && !j.remote_spring) return false;
     if (prefs.hideUnderFloor && j.under_floor) return false;
     if (prefs.hideB2BFinance && j.tags.includes("b2b-finance")) return false;
     if (prefs.hideB2B && (j.tags.includes("b2b") || j.tags.includes("b2b-finance"))) return false;
@@ -263,7 +263,7 @@ function render() {
     if (j.like_applied) badges.push(`<span class="badge good" title="${esc(j.like_applied)}">Like one you applied to</span>`);
     if (j.tags.includes("startup")) badges.push(`<span class="badge">Startup</span>`);
     if (j.season) badges.push(`<span class="badge">${esc(j.season)}</span>`);
-    if (j.remote_only) badges.push(`<span class="badge">Remote only</span>`);
+    if (j.remote_only) badges.push(`<span class="badge">${j.remote_spring ? "Remote spring" : "Remote only"}</span>`);
     if (j.grad_only) badges.push(`<span class="badge">MBA/PhD</span>`);
     if (j.under_floor) badges.push(`<span class="badge warn">Under $${data.pay_floor}/hr</span>`);
     if (j.tags.includes("b2b-finance")) badges.push(`<span class="badge">B2B finance</span>`);
