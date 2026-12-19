@@ -1,8 +1,12 @@
 {
- "updated_at": "2026-12-19T19:50:49+00:00",
+ "updated_at": "2026-12-19T23:03:51+00:00",
  "pay_floor": 20,
  "companies_checked": 176,
  "errors": [
+  {
+   "company": "Spotify",
+   "error": "The read operation timed out"
+  },
   {
    "company": "Adobe",
    "error": "HTTP 429"
@@ -17,6 +21,31 @@
   }
  ],
  "jobs": [
+  {
+   "id": "internscout:major-league-baseball:6fbc2f2ba68d0b5d",
+   "company": "Major League Baseball",
+   "title": "JRTC Intern, Marketing, Retail & Athletic Operations",
+   "url": "https://www.mlb.com/careers/jobs/league?gh_jid=8498461",
+   "location": "Vero Beach, Florida",
+   "remote_only": false,
+   "posted_at": "2026-12-17T15:50:55+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-19T23:03:51+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
   {
    "id": "coawp:a-n-publishing:d145cc28-9e83-4ab9-aa00-d83e8a027d3f",
    "company": "A.N. Publishing",
@@ -1216,31 +1245,6 @@
     "Partnerships and PR",
     "Social media"
    ]
-  },
-  {
-   "id": "internscout:major-league-baseball:0d25081b52de49dc",
-   "company": "Major League Baseball",
-   "title": "JRTC Intern, Marketing, Retail & Athletic Operations",
-   "url": "https://www.mlb.com/careers/jobs/league?gh_jid=8498461",
-   "location": "Vero Beach, Florida",
-   "remote_only": false,
-   "posted_at": "2026-12-17T15:50:55+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-18T15:01:41+00:00",
-   "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
   },
   {
    "id": "coawp:corsair:aa012e9c-af6a-42fb-bc66-11e84211adc6",
@@ -3122,6 +3126,65 @@
    "found_by": "title"
   },
   {
+   "id": "internscout:argonne-national-laboratory:e12727bca09c4ef4",
+   "company": "Argonne National Laboratory",
+   "title": "Photon Sciences Communications Content Enhancement Intern",
+   "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Photon-Sciences-Communications-Content-Enhancement-Intern_423852",
+   "location": "Lemont, IL USA",
+   "remote_only": false,
+   "posted_at": "2026-12-14T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-14T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Comms and editorial",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
+   "found_by": "title",
+   "dismissed": "applied"
+  },
+  {
+   "id": "internscout:argonne-national-laboratory:47bdb8773ee0e18d",
+   "company": "Argonne National Laboratory",
+   "title": "AI for Strategic Communications Intern",
+   "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/AI-for-Strategic-Communications-Intern_423853",
+   "location": "Lemont, IL USA",
+   "remote_only": false,
+   "posted_at": "2026-12-14T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-14T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": 3,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
+   "found_by": "title",
+   "dismissed": "applied"
+  },
+  {
    "id": "internscout:southern-new-hampshire-university:fa0fbdb93b948768",
    "company": "Southern New Hampshire University",
    "title": "Student - Graduate Assistant, Creative Communications",
@@ -4210,6 +4273,36 @@
     "Content and copy",
     "Partnerships and PR",
     "Also: design production"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:delta-dental:d7da95ab-1cf3-46ab-997b-26172d64c1e8",
+   "company": "Delta Dental",
+   "title": "Internal Communications, Intern",
+   "url": "https://rhsc.wd5.myworkdayjobs.com/Delta_Dental_of_Michigan/job/Okemos-MI/Internship--Internal-Communications_JR101523",
+   "location": "Okemos, MI",
+   "remote_only": false,
+   "posted_at": "2026-12-10T00:00:00+00:00",
+   "season": "Spring 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-10T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Comms and editorial",
+    "Creators and community",
+    "Content and copy",
+    "Partnerships and PR"
    ],
    "found_by": "title"
   },
@@ -10430,18 +10523,30 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$18/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 18.0,
+   "pay_max_hourly": 18.0,
+   "under_floor": true,
    "source": "InternScout",
    "first_seen": "2026-12-01T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Collect quantitative and qualitative data from marketing campaigns",
+    "Assist in marketing activities to promote survey engagement",
+    "Prepare digital, print, and social media marketing materials",
+    "Help distribute marketing materials",
+    "Help organize and staff marketing events",
+    "Liaise with student and alumni groups to increase community awareness and buy-in"
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Creators and community",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -20690,6 +20795,41 @@
    "found_by": "title"
   },
   {
+   "id": "internscout:newsbreak:9c1f9d1e0a1a0a59",
+   "company": "NewsBreak",
+   "title": "Short Drama Creative Editor Intern",
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4722462006",
+   "location": "Mountain View, California, United States",
+   "remote_only": false,
+   "posted_at": "2026-10-15T19:14:01+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$22–$30/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 22.0,
+   "pay_max_hourly": 30.0,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-10-15T19:14:01+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Cut short dramas into 15–60 second trailers and acquisition creatives (9:16, hook in the first 3 seconds) for Meta, TikTok and Google ads and in-app recommendations, mainly for titles whose partners did not supply cre...",
+    "Run quality checks on creatives submitted by content partners (specs, subtitles, hook, ad-platform policy compliance) and lightly re-edit those that do not pass",
+    "Each week, produce batches of creative variants (different hooks, end CTAs, subtitle styles) per the growth team's test plan, and iterate based on CTR/CPI data",
+    "Run TikTok / YouTube Shorts / Instagram short-drama channels: edit highlight clips and commentary-style content and keep a steady posting rhythm",
+    "Use AI tools (auto-subtitles, voice-over, translation, smart editing) to raise output and build reusable creative templates"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Growth and lifecycle",
+    "Content and copy",
+    "Social media"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "notify:axiom-space:iomspace.wd5.myworkdayjobs.com/external_career_site/job/houston/communications---marketing-intern--summer-2027-_jr100753",
    "company": "Axiom Space",
    "title": "Communications & Marketing Intern (Summer 2027)",
@@ -23400,11 +23540,11 @@
   {
    "id": "internscout:national-life:435c4f81c8211a80",
    "company": "National Life",
-   "title": "Market Research Intern",
+   "title": "Market Research Intern – Summer 2027",
    "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009",
-   "location": "Montpelier, VT • Addison, TX",
+   "location": "Addison, TX • Montpelier, VT",
    "remote_only": false,
-   "posted_at": "2026-09-14T20:50:05+00:00",
+   "posted_at": "2026-09-14T16:38:36+00:00",
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
@@ -23430,6 +23570,74 @@
     "Consumer insights and research",
     "Growth and lifecycle"
    ],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:national-life:f47d33c6a2e01014",
+   "company": "National Life",
+   "title": "Digital Marketing Intern – Summer 2027",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403684009",
+   "location": "Addison, TX • Montpelier, VT",
+   "remote_only": false,
+   "posted_at": "2026-09-14T16:47:32+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-09-14T16:47:32+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Design engaging social media graphics and visual assets using Canva, Adobe Photoshop and other Adobe Creative Cloud tools.",
+    "Support the creation of content for TikTok, Instagram, Facebook and LinkedIn, adapting creative to the needs and best practices of each platform.",
+    "Assist with short-form video, motion graphics, carousels, static graphics and other social-first creative.",
+    "Help translate campaign concepts, business priorities and communications needs into compelling social content.",
+    "Apply National Life Group brand standards consistently across social creative."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media",
+    "Also: design production"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:national-life:b0df6ef0d858e9b4",
+   "company": "National Life",
+   "title": "Customer Experience and Transformation Intern – Summer 2027",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403604009",
+   "location": "Addison, TX • Montpelier, VT",
+   "remote_only": false,
+   "posted_at": "2026-09-14T16:41:07+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-09-14T16:41:07+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Rotate across Customer Experience Center functions to learn how calls, escalations, workforce planning, learning, knowledge, quality, and improvement work fit together.",
+    "Analyze customer and agent interactions, operational data, and performance measures to identify patterns, friction points, and opportunities to improve the experience.",
+    "Support AI and digital transformation initiatives by helping measure adoption, engagement, quality, and business impact.",
+    "Help turn data into insight - creating simple analyses, dashboards, presentations, and recommendations that leaders can use to make decisions.",
+    "Participate in improvement projects that make service faster, easier, more consistent, and more valuable for customers and agents.",
+    "Partner with associates and leaders across functions, ask good questions, test ideas, and help move promising concepts from “what if?” to “let’s try it.”"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
+   "fit_why": [],
    "found_by": "title"
   },
   {
@@ -23911,6 +24119,40 @@
    "found_by": "title"
   },
   {
+   "id": "internscout:national-life:1398f457b529e202",
+   "company": "National Life",
+   "title": "Affiliated Distribution Strategy & Marketing Intern – Summer 2027",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4390937009",
+   "location": "Montpelier, VT",
+   "remote_only": false,
+   "posted_at": "2026-09-08T11:53:30+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-09-08T11:53:30+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Collect and assess learning evaluation results and tracking metrics.",
+    "Support development of internal marketing and communication plans to promote and raise awareness for programming and initiatives.",
+    "Assist our Key Account Managers who work to support our agents’ sales activities.",
+    "Partner with cross-functional teams to conduct business analytics and industry research, transforming data-driven insights into strategic opportunities that support shared goals and drive informed decision-making.",
+    "Assist with the market research on various markets we are looking to open.",
+    "Participate in special projects and perform other duties as assigned."
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "internscout:worthington-enterprises:d295947249c62e6f",
    "company": "Worthington Enterprises",
    "title": "Brand Marketing Intern",
@@ -24221,6 +24463,38 @@
    "found_by": "title"
   },
   {
+   "id": "internscout:keeper-security:32a6b94d389a3a84",
+   "company": "Keeper Security",
+   "title": "Communications Intern",
+   "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4360734009",
+   "location": "Remote, US",
+   "remote_only": false,
+   "posted_at": "2026-08-07T15:58:23+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-08-07T15:58:23+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Support the Communications and Social Media teams with projects and daily tasks, including updating and maintaining the company’s media page, content creation for social media, announcement planning and execution, and...",
+    "Exhibit a high level of professionalism and creative thinking",
+    "Show a strong desire to learn along with a drive to succeed in assigned tasks"
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Content and copy",
+    "Social media"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "internscout:university-of-wyoming:8b1535fb7add74e1",
    "company": "University of Wyoming",
    "title": "Hourly Pooled - Marketing Intern, Website - Institutional Advancement & UW Foundation",
@@ -24459,6 +24733,41 @@
    "fit_label": "Light on marketing",
    "fit_why": [
     "Creators and community"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:lucid:2adbb58ed22bd425",
+   "company": "Lucid",
+   "title": "Customer Experience Intern - Part-Time",
+   "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/5633294004",
+   "location": "Salt Lake City, UT • Raleigh, NC",
+   "remote_only": false,
+   "posted_at": "2025-08-28T15:22:41+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2025-08-28T15:22:41+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Manage technical issues by investigating and troubleshooting problems, escalating user issues, managing issue workflows and proactively identifying consumer needs",
+    "Develop and maintain technical product expertise and work closely with other support and product/engineering team members to resolve user issues",
+    "Identify and monitor key user operational metrics to help drive improvements to our product and support offerings",
+    "Collaborate with Engineering, Product Management, Marketing, and other cross-functional peers on specific user-impacting issues and bugs.",
+    "Assist in writing clear Help Center and user education content",
+    "Engage with our users in the Lucid Community"
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Creators and community",
+    "Content and copy"
    ],
    "found_by": "title"
   },
