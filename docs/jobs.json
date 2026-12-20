@@ -1,14 +1,47 @@
 {
- "updated_at": "2026-12-20T14:34:58+00:00",
+ "updated_at": "2026-12-20T20:06:24+00:00",
  "pay_floor": 20,
  "companies_checked": 176,
  "errors": [
+  {
+   "company": "Adobe",
+   "error": "HTTP 429"
+  },
+  {
+   "company": "NVIDIA",
+   "error": "HTTP 429"
+  },
   {
    "company": "Warner Bros. Discovery",
    "error": "HTTP 429"
   }
  ],
  "jobs": [
+  {
+   "id": "internscout:koppers:bfea5f416ddd29f8",
+   "company": "Koppers",
+   "title": "Remote Corporate Communications Intern (5-10 hrs/week)",
+   "url": "https://koppers.wd5.myworkdayjobs.com/Koppers/job/Pittsburgh-PA/Remote-Corporate-Communications-Intern--5-10-hrs-week-_REQ03203",
+   "location": "Pittsburgh, PA",
+   "remote_only": false,
+   "posted_at": null,
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-20T20:06:24+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
   {
    "id": "coawp:intuitive-surgical:cb56e0b3-8b37-4599-8b99-7079019dc039",
    "company": "Intuitive Surgical",
@@ -2113,6 +2146,31 @@
    "found_by": "title"
   },
   {
+   "id": "coawp:first-financial-bank:e897dacc-c3f3-4e55-b230-586b0cb84224",
+   "company": "First Financial Bank",
+   "title": "Marketing – Specialty Line of Business, Intern",
+   "url": "https://bankatfirst.wd1.myworkdayjobs.com/FFB/job/OH---Mason---4680-Parkway-Drive---45040/Intern--Marketing--Summit-Funding-Group-_R9488",
+   "location": "Mason, OH",
+   "remote_only": false,
+   "posted_at": "2026-12-17T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-17T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
    "id": "simplify:crowdstrike:4f01b4cb-bec6-4a9c-a5d4-b1585f100e04",
    "company": "CrowdStrike",
    "title": "Marketing and Analytics Launch Intern",
@@ -2689,42 +2747,39 @@
    "first_seen": "2026-12-16T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Comms and editorial",
+    "Creators and community"
+   ],
    "found_by": "title"
   },
   {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173508",
-   "company": "Adobe",
-   "title": "2027 Intern - Integrated GTM Strategy",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Integrated-GTM-Strategy_R173508",
-   "location": "San Jose",
+   "id": "coawp:first-financial-bank:48ca54c6-4b2f-4e14-b756-4e389cfab7b3",
+   "company": "First Financial Bank",
+   "title": "Marketing, Intern",
+   "url": "https://bankatfirst.wd1.myworkdayjobs.com/FFB/job/OH---Cincinnati---5th-St/Intern--Marketing_R9473",
+   "location": "Cincinnati, OH",
    "remote_only": false,
-   "posted_at": "2026-12-15T14:36:03+00:00",
+   "posted_at": "2026-12-16T00:00:00+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
    "under_floor": false,
-   "first_seen": "2026-12-15T14:36:03+00:00",
+   "source": "coawp",
+   "first_seen": "2026-12-16T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [
-    "Work with a mentor to define a research question, agree on measures, and organize and check data for selected sales plays.",
-    "Use spreadsheets and reports to compare seller use, opportunity creation, conversion and win rates. Check whether sales play labels reflect actual use.",
-    "Test whether ICP fit relates to sales performance by comparing similar customer groups. With guidance, identify missing data, small samples and other possible explanations.",
-    "Research customer groups and join conversations with sales and marketing colleagues. Combine their input with analysis to identify targeting and execution improvements.",
-    "Present findings through charts and recommendations, and document the analysis. Suggest measures the team can use to test improvements.",
-    "Join business reviews with a mentor to see how teams weigh options and decide on actions. Help track agreed actions and results."
-   ],
-   "fit": 2,
-   "fit_label": "Light on marketing",
-   "fit_why": [
-    "Growth and lifecycle"
-   ],
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
    "found_by": "title"
   },
   {
@@ -3208,37 +3263,6 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173608",
-   "company": "Adobe",
-   "title": "2027 Intern - Design Program Manager, Internal Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-12-14T14:35:58+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$45–$55/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 45.0,
-   "pay_max_hourly": 55.0,
-   "under_floor": false,
-   "first_seen": "2026-12-14T14:35:58+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Work at the intersection of communications, design, technology, and organizational culture to support the entirety of Adobe Design.",
-    "Explore, develop, and pilot a recurring newsletter or roundup-style communication for Adobe Design, using AI for efficiency and scalability.",
-    "Draft and edit org-wide communications, source updates and highlights from across Design, support editorial planning, and contribute to internal communications resources and channels."
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Comms and editorial",
-    "Content and copy"
-   ],
    "found_by": "title"
   },
   {
@@ -9118,10 +9142,19 @@
    "source": "coawp",
    "first_seen": "2026-12-02T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Perform research on clients, trends, brands and emerging media/technology",
+    "Create pitch deck materials",
+    "Present, in small groups or independently, to department points of contact",
+    "Track and update information as needed by the business",
+    "Collectively work on a community service project"
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community"
+   ],
    "found_by": "title"
   },
   {
@@ -11845,14 +11878,14 @@
    "fit_why": []
   },
   {
-   "id": "internscout:eulerity:60e8271f09eb3135",
+   "id": "internscout:eulerity:ae7d40d8102dbba1",
    "company": "Eulerity",
    "title": "Digital Marketing Intern - Technical AI & Automation",
    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4732314006",
    "location": "New York, NY",
    "remote_only": false,
    "posted_at": "2026-11-25T14:52:06+00:00",
-   "season": null,
+   "season": "Spring 2027",
    "tags": [],
    "grad_only": false,
    "pay": "$18–$20/hr",
@@ -13099,6 +13132,43 @@
    ]
   },
   {
+   "id": "coawp:first-premier-bank:1566e0c8-8262-4b6d-8344-de7e2ca0eeda",
+   "company": "First PREMIER Bank",
+   "title": "Marketing – Creative Services, Intern",
+   "url": "https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Marketing-Internship---Creative-Services_R-563-1",
+   "location": "Sioux Falls, SD",
+   "remote_only": false,
+   "posted_at": "2026-11-23T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-11-23T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Show interest in omnichannel marketing acquisition, including digital, direct mail, and affiliate marketing",
+    "Assist in creating and developing content, with a focus on digital channels and social media",
+    "Contribute creative ideas that align with brand and business goals",
+    "Help organize and maintain creative files, templates and brand assets",
+    "Show interest in product and audience research, market planning, and trend analysis",
+    "Compile and present findings to business units and senior leadership"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Content and copy",
+    "Social media"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "coawp:illumio:0ae6cb8a-4ee8-4dcb-97d0-c7da999dcf56",
    "company": "Illumio",
    "title": "Content Strategist, Intern",
@@ -14024,170 +14094,6 @@
    "fit_why": [
     "Brand and campaigns",
     "Creators and community"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173414",
-   "company": "Adobe",
-   "title": "2027 Intern - Media & Editorial Generalist",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Media---Editorial-Generalist_R173414",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-20T14:36:03+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-20T14:36:03+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Editorial strategy, storytelling and writing: Support Adobe’s evolving editorial strategy by helping identify story ideas, build narratives and draft and edit articles, talking points, briefing documents and pitch mat...",
-    "Media research, pitching and relationship building: Build reporter and outlet profiles, help draft and track pitches and support the team’s engagement with journalists, editors, and producers by prepping for briefings...",
-    "Help monitor media coverage and contribute to our daily coverage report. Flag trends and themes that inform our media and editorial approach.",
-    "Your own project: Over the summer, manage a small task such as performing a media landscape review, establishing AI-powered workflows, or developing an editorial strategy. Present your findings to the team at the inte..."
-   ],
-   "fit": 10,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Comms and editorial",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R172262",
-   "company": "Adobe",
-   "title": "2027 MBA Intern – Product Marketing Manager",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Marketing-Manager_R172262",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-20T14:36:03+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": true,
-   "pay": "$37–$50/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 37.0,
-   "pay_max_hourly": 50.0,
-   "under_floor": false,
-   "first_seen": "2026-11-20T14:36:03+00:00",
-   "remote_spring": false,
-   "duties": [],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Consumer insights and research",
-    "Creators and community"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173413",
-   "company": "Adobe",
-   "title": "2027 Intern - Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Communications_R173413",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-20T14:35:58+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-20T14:35:58+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Build your network by attending various meetings to understand our priorities, the business, and the role of communications.",
-    "Shadow and support the team with product announcements, speaking opportunities, and media interactions.",
-    "Contribute to the development of press materials and messaging, bringing Adobe’s product and audience stories to life.",
-    "Help drive and monitor coverage and trends to inform communications strategies.",
-    "Work together with interdisciplinary teams to assist on important projects."
-   ],
-   "fit": 7,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Comms and editorial",
-    "Partnerships and PR"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173411",
-   "company": "Adobe",
-   "title": "2027 Intern - Brand Creative",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411",
-   "location": "San Francisco",
-   "remote_only": false,
-   "posted_at": "2026-11-20T14:35:58+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-20T14:35:58+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Own an internship-long project from idea to final implementation.",
-    "Generate original concepts in brainstorms and ideation sessions, curate artwork from the creative community for brand projects, and develop visual direction through mood boards, style frames, and explorations.",
-    "Collaborate with designers, art directors, creative directors, producers, writers, and cross-functional partners.",
-    "Use a breadth of Adobe tools to prepare creative deliverables in line with brand guidelines.",
-    "Present your work, receive and apply feedback, and refine with craft."
-   ],
-   "fit": 5,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Creators and community"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "workday:adobe.wd5.myworkdayjobs.com/external_experienced:R173412",
-   "company": "Adobe",
-   "title": "2027 Intern — Employee Communications",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Employee-Communications_R173412",
-   "location": "2 Locations",
-   "remote_only": false,
-   "posted_at": "2026-11-20T14:35:58+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25–$30/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 30.0,
-   "under_floor": false,
-   "first_seen": "2026-11-20T14:35:58+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Craft and edit employee communications, including articles, emails, campaigns, and leadership messaging.",
-    "Partner with communicators, business leaders, and subject-matter experts to turn complex topics into clear, compelling stories.",
-    "Support communications for functions across Adobe and gain exposure to different parts of the business.",
-    "Help plan and execute communications projects and campaigns from idea through launch.",
-    "Publish content across Adobe’s intranet and app, in-office digital signage, Slack, and other employee channels.",
-    "Design engaging, on-brand content using Adobe products."
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Comms and editorial",
-    "Content and copy"
    ],
    "found_by": "title"
   },
@@ -18814,14 +18720,14 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:fgs-global:c6fa4765259a7115",
+   "id": "internscout:fgs-global:08e4f8f349dbac31",
    "company": "FGS Global",
    "title": "Intern, Social Media & Digital Strategy",
    "url": "https://job-boards.greenhouse.io/fgsglobal/jobs/5281319007",
    "location": "Washington, District of Columbia, United States",
    "remote_only": false,
    "posted_at": "2026-11-02T08:33:36+00:00",
-   "season": "Spring 2027",
+   "season": null,
    "tags": [],
    "grad_only": false,
    "pay": null,
@@ -22080,6 +21986,31 @@
     "Product marketing and launches",
     "Brand and campaigns"
    ],
+   "found_by": "title"
+  },
+  {
+   "id": "notify:adobe:dobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
+   "company": "Adobe",
+   "title": "2027 MBA Intern – Product Marketing Manager",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-mba-intern---product-marketing-manager_r172262",
+   "location": "San Jose, CA · San Francisco, CA",
+   "remote_only": false,
+   "posted_at": "2026-09-30T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": true,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "Notify",
+   "first_seen": "2026-09-30T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
    "found_by": "title"
   },
   {
