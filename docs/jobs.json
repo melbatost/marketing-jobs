@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T11:30:08+00:00",
+ "updated_at": "2026-12-23T19:00:21+00:00",
  "pay_floor": 20,
  "companies_checked": 176,
  "errors": [
@@ -17,6 +17,41 @@
   }
  ],
  "jobs": [
+  {
+   "id": "internscout:nowadays:214d61571a325519",
+   "company": "Nowadays",
+   "title": "Winter Marketing & Growth Intern",
+   "url": "https://jobs.ashbyhq.com/nowadays/68aa59ac-4182-44fe-bdb3-69399ede9590/application",
+   "location": "San Francisco • San Francisco, California",
+   "remote_only": false,
+   "posted_at": "2026-12-23T05:41:52+00:00",
+   "season": "Winter 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-23T19:00:21+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Plan, write and post content for Nowadays on LinkedIn, Instagram and X, and help the team post from their own accounts",
+    "Turn product launches and updates into public posts, short videos and changelog highlights, working with engineering",
+    "Prepare for conferences and trade shows: booth materials, swag, attendee outreach, pre-event emails and post-event follow-ups",
+    "Build a scalable conference system (templates, checklists and a calendar) so every event runs the same way",
+    "Travel with the team to conferences and events, meet people in person, and capture photos and video for content"
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Content and copy",
+    "Social media"
+   ],
+   "found_by": "title"
+  },
   {
    "id": "coawp:henry-ford-health:d6a0e97e-b6ce-4610-8c3e-6b4b956bf1f0",
    "company": "Henry Ford Health",
@@ -2089,17 +2124,22 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$35/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 35.0,
+   "pay_max_hourly": 35.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-12-18T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Support assigned Marketing teams with business initiatives, research, projects, and day-to-day activities.",
+    "Collaborate with cross-functional partners to understand how different teams contribute to business success.",
+    "Participate in team meetings, leadership discussions, educational opportunities, and professional development activities.",
+    "Demonstrate initiative, accountability, and effective communication throughout assigned projects."
+   ],
+   "fit": 1,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -2139,18 +2179,30 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$35/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 35.0,
+   "pay_max_hourly": 35.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-12-18T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Help pitch stories to beauty, lifestyle, health, and trade media for brands like Cetaphil and Alastin, working alongside our agency partners.",
+    "Draft press releases, media pitches, and fact sheets for brand news and product launches.",
+    "Brainstorm creative earned media and social ideas for upcoming brand and company moments.",
+    "Draft LinkedIn posts, employee newsletter stories, and intranet updates.",
+    "Help prepare for Town Halls and employee events, including slides, run-of-show documents, logistics, and capturing photos and content on the day.",
+    "Gather stories and photos for employee spotlights and internal features."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -2469,9 +2521,14 @@
    "source": "Notify",
    "first_seen": "2026-12-18T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Research artists",
+    "Analyze audience or streaming trends and prepare findings for internal teams.",
+    "Deliverables may include short reports or presentations.",
+    "The intern will also complete a capstone project with the larger intern class."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -3116,40 +3173,6 @@
    "found_by": "title"
   },
   {
-   "id": "simplify:crowdstrike:4f01b4cb-bec6-4a9c-a5d4-b1585f100e04",
-   "company": "CrowdStrike",
-   "title": "Marketing and Analytics Launch Intern",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600",
-   "location": "Redmond, WA • Sunnyvale, CA",
-   "remote_only": false,
-   "posted_at": "2026-12-16T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "Simplify",
-   "first_seen": "2026-12-16T23:04:28+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Contribute to meaningful projects that directly impact CrowdStrike's mission",
-    "Work alongside industry experts through dedicated mentorship",
-    "Build your professional network through interactions with CrowdStrike employees and leaders",
-    "Gain exposure to cutting-edge cybersecurity technology and practices",
-    "Potential fast-track consideration for future internships",
-    "Learn and develop proficiency in Snowflake data warehouse and SQL query building, understanding marketing data schemas, table relationships, and data modeling principles"
-   ],
-   "fit": 0,
-   "fit_label": "Light on marketing",
-   "fit_why": [
-    "Also: coding"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:samsung-research-america:514923e9-da61-4a05-afc3-ecbf27bf839f",
    "company": "Samsung Research America",
    "title": "Open Innovation – Visual Display Partnerships, Intern",
@@ -3711,10 +3734,22 @@
    "source": "coawp",
    "first_seen": "2026-12-16T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Project Leadership: Lead the planning, development, and launch of a new internal online branded merchandise store for TTM employees.",
+    "Content Creation: Support the design and development of internal and external communications, including digital content, executive presentations, newsletters, and print collateral.",
+    "Event Execution: Coordinate the logistics, planning, and execution of company events and employee engagement activities.",
+    "Brand Management: Act as a brand steward, ensuring consistency across all marketing materials and visual communications.",
+    "Marketing Operations: Organize project materials, track timelines, and manage tasks to ensure marketing initiatives are delivered on time and on budget.",
+    "Team Collaboration: Partner with cross-functional team members on rapid-response marketing projects as business needs evolve."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -4493,10 +4528,20 @@
    "source": "Notify",
    "first_seen": "2026-12-15T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Research target audiences, customer needs, industry use cases, and partner opportunities to advise marketing plans.",
+    "Support coordinated campaigns across web, email, paid media, organic social, webinars, and events.",
+    "Help develop campaign and co-marketing content, including briefs, case studies, blogs, presentations, and social assets.",
+    "Coordinate assets, schedules, partner inputs, team member reviews, and approvals.",
+    "Maintain campaign and partner program trackers; analyze results and recommend improvements.",
+    "Lead a focused project in campaign or partner strategy, audience prioritization, or program optimization, and present recommendations to interested parties."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -17533,6 +17578,31 @@
    "found_by": "title"
   },
   {
+   "id": "coawp:environmental-defense-fund:b924bda4-8517-4b24-b979-0cfa33e0d4b7",
+   "company": "Environmental Defense Fund",
+   "title": "Strategic Communications, Intern",
+   "url": "https://osv-edf.wd5.myworkdayjobs.com/Confidential/job/Washington-DC/Strategic-Communications-Intern--EDF-Action_REQ-002785",
+   "location": "Washington, DC • Boulder, CO • Boston, MA • Raleigh, NC • Home, WA • San Francisco, CA • Austin, TX",
+   "remote_only": false,
+   "posted_at": "2026-11-16T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-11-16T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
    "id": "coawp:formlabs:03603958-9023-45cb-bbc3-c65d08693c9e",
    "company": "Formlabs",
    "title": "Go-to-Market MBA, Intern",
@@ -25828,35 +25898,6 @@
     "Product marketing and launches",
     "Brand and campaigns",
     "Comms and editorial",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:texas-instruments:d1834081e13c8184",
-   "company": "Texas Instruments",
-   "title": "Systems Marketing Engineering Intern (SEM)",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017540",
-   "location": "Dallas, TX",
-   "remote_only": false,
-   "posted_at": "2026-09-11T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-09-11T00:00:00+00:00",
-   "remote_spring": false,
-   "duties": [],
-   "fit": 5,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Growth and lifecycle",
     "Content and copy"
    ],
    "found_by": "title"
