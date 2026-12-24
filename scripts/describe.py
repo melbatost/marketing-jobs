@@ -15,6 +15,7 @@ import json
 import re
 import threading
 import time
+from http.client import HTTPException
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
@@ -204,13 +205,13 @@ def fetch_description(url):
                 text = fn(m.groupdict())
                 if text:
                     return text[:MAX_TEXT]
-            except (HTTPError, URLError, TimeoutError, ValueError, KeyError):
+            except (HTTPException, OSError, ValueError, KeyError):
                 pass
             break
     try:
         text = _json_ld(url)
         return text[:MAX_TEXT] if text else None
-    except (HTTPError, URLError, TimeoutError, ValueError):
+    except (HTTPException, OSError, ValueError):
         return None
 
 

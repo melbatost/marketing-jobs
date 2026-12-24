@@ -24,6 +24,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import describe  # noqa: E402
 import feedback  # noqa: E402
+from http.client import HTTPException
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
@@ -969,7 +970,7 @@ def check(company):
         return BOARDS[company["board"]](company), None
     except HTTPError as e:
         return [], {"company": company["name"], "error": f"HTTP {e.code}"}
-    except (URLError, TimeoutError, ValueError) as e:
+    except (HTTPException, OSError, ValueError) as e:
         return [], {"company": company["name"], "error": str(e)[:200]}
 
 
@@ -1010,7 +1011,7 @@ def main():
     for name, fetch in LISTS.items():
         try:
             jobs.extend(fetch())
-        except (HTTPError, URLError, TimeoutError, ValueError) as e:
+        except (HTTPException, OSError, ValueError) as e:
             errors.append({"company": name, "error": str(e)[:200]})
     try:
         jobs.extend(from_linkedin_file())
