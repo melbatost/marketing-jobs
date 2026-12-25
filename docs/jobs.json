@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T19:50:14+00:00",
+ "updated_at": "2026-12-25T00:16:40+00:00",
  "pay_floor": 20,
  "companies_checked": 176,
  "errors": [
@@ -9,10 +9,6 @@
   },
   {
    "company": "NVIDIA",
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Warner Bros. Discovery",
    "error": "HTTP 429"
   }
  ],
@@ -1783,39 +1779,6 @@
    "found_by": "title"
   },
   {
-   "id": "coawp:corsair:8e0cfe2f-fc20-4c19-bc33-08e040273d1d",
-   "company": "Corsair",
-   "title": "Elgato Social Media, Intern",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9037",
-   "location": "Milpitas, CA",
-   "remote_only": false,
-   "posted_at": "2026-12-18T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$25/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 25.0,
-   "pay_max_hourly": 25.0,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-12-18T15:01:41+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Manage daily posting across Elgato’s social channels, from drafting and scheduling to publishing and keeping the social calendar on track",
-    "Join Elgato streams on camera and in chat, engaging directly with our community in real time",
-    "Gain practical experience in content planning / brand voice / copywriting / analytics while learning the life cycle of community and content marketing"
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Creators and community",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:corsair:c5c2cb9a-4323-453d-8292-dc34a8263242",
    "company": "Corsair",
    "title": "Esports Partnerships, Intern",
@@ -2349,42 +2312,6 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "coawp:hmh:e1cc7820-996d-4d9b-bee5-ef1641511b7b",
-   "company": "HMH",
-   "title": "Marketing & Communications, Intern",
-   "url": "https://hmhw.wd12.myworkdayjobs.com/HMH_Careers/job/Houston-TX/Marketing---Communications-Intern_JR102411",
-   "location": "Houston, TX",
-   "remote_only": false,
-   "posted_at": "2026-12-16T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-12-18T15:01:41+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Brand management",
-    "Social media management",
-    "Event planning & organization",
-    "Content creation",
-    "Website updates",
-    "Internal newsletter"
-   ],
-   "fit": 9,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Content and copy",
-    "Social media"
-   ],
    "found_by": "title"
   },
   {
@@ -3019,6 +2946,39 @@
     "Product marketing and launches",
     "Brand and campaigns",
     "Consumer insights and research",
+    "Content and copy"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:corsair:54fc3b13e813d630",
+   "company": "Corsair",
+   "title": "Elgato Social Media Intern",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9037",
+   "location": "Milpitas, CA",
+   "remote_only": false,
+   "posted_at": "2026-12-18T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$25/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 25.0,
+   "pay_max_hourly": 25.0,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-18T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Manage daily posting across Elgato’s social channels, from drafting and scheduling to publishing and keeping the social calendar on track",
+    "Join Elgato streams on camera and in chat, engaging directly with our community in real time",
+    "Gain practical experience in content planning / brand voice / copywriting / analytics while learning the life cycle of community and content marketing"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
     "Content and copy"
    ],
    "found_by": "title"
@@ -12760,18 +12720,22 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$21–$25/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 21.0,
+   "pay_max_hourly": 25.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-11-30T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Comms and editorial",
+    "Creators and community",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -12803,43 +12767,6 @@
    "fit": 4,
    "fit_label": "Some match",
    "fit_why": [
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "coawp:zotec-partners:0e14ae29-109f-4c26-b92a-2adadb3c0b86",
-   "company": "Zotec Partners",
-   "title": "Advocacy & Government Affairs Specialist, Intern",
-   "url": "https://zotecpartners.applytojob.com/apply/Uv7Ux2fzCn",
-   "location": "Carmel, IN",
-   "remote_only": false,
-   "posted_at": "2026-11-30T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-11-30T00:00:00+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Research and draft twice-weekly legislative blog posts covering state and federal policy developments.",
-    "Monitor legislative and regulatory alerts, maintain accurate tracking records, and flag relevant developments for review.",
-    "Create, schedule, and publish social media content, maintain a content calendar, and monitor engagement and performance.",
-    "Assist with every-other-week podcast production, including audio and video editing, episode publishing, and promotional clips.",
-    "Analyze policy issues and help develop briefs, talking points, PowerPoint presentations, and other advocacy materials for internal and external audiences.",
-    "Track advocacy campaigns and content performance, support newsletters and reporting, and identify opportunities for audience growth."
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Brand and campaigns",
-    "Comms and editorial",
-    "Growth and lifecycle",
     "Content and copy"
    ],
    "found_by": "title"
@@ -17639,10 +17566,19 @@
    "source": "InternScout",
    "first_seen": "2026-11-18T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Construct needs-based market segmentation views",
+    "Develop value proposition and value package for marketing collateral",
+    "Create incentive campaigns that target and drive new customer business",
+    "Participate in customer events to display products and collect voice of customer",
+    "Gather market intelligence and trends to develop business insights and actions"
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns"
+   ],
    "found_by": "title"
   },
   {
@@ -19466,40 +19402,6 @@
    "fit_label": "Light on marketing",
    "fit_why": [
     "Growth and lifecycle"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "coawp:l-occitane-en-provence:9d1677b1-c0ce-4276-993d-74cda888692b",
-   "company": "L'Occitane en Provence",
-   "title": "Erborian Sales & Marketing, Intern",
-   "url": "https://loccitaneenprovence.applytojob.com/apply/HbYKC1RYft",
-   "location": "New York City, NY",
-   "remote_only": false,
-   "posted_at": "2026-11-09T00:00:00+00:00",
-   "season": "Spring 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$19/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 19.0,
-   "pay_max_hourly": 19.0,
-   "under_floor": true,
-   "source": "coawp",
-   "first_seen": "2026-11-09T00:00:00+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Competitor analysis",
-    "Marketing coordination",
-    "Assist with Marketing plan",
-    "Wholesale calendar update (Sales events, Samplings etc.)",
-    "Kit development (packaging, assembly instructions, POs)",
-    "New product setup (comps, forms, regulatory review)"
-   ],
-   "fit": 4,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Consumer insights and research"
    ],
    "found_by": "title"
   },
@@ -24160,18 +24062,23 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$29–$50/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 29.0,
+   "pay_max_hourly": 50.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-09-29T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Comms and editorial",
+    "Creators and community"
+   ],
    "found_by": "title"
   },
   {
@@ -24507,17 +24414,21 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-09-28T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Current class standing of sophomore, (second-year college student) or above",
+    "Committed and available to work for the entire length of the program",
+    "Access to own housing and transportation to/from the assigned internship site"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -25093,9 +25004,14 @@
    "first_seen": "2026-09-23T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Creators and community",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -25537,42 +25453,6 @@
    "found_by": "title"
   },
   {
-   "id": "coawp:texas-instruments:3548d018-6ad2-489a-86c5-c9453cd67d54",
-   "company": "Texas Instruments",
-   "title": "Portfolio Marketing Engineering, Intern",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017852",
-   "location": "Dallas, TX",
-   "remote_only": false,
-   "posted_at": "2026-09-18T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-09-18T00:00:00+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Collaborating with Worldwide Marketing teams to influence customer experience and content strategy for digital platforms and live events.",
-    "Supporting the execution of strategic marketing projects that drive revenue growth and serve evolving customer needs.",
-    "Utilizing data analytics to gain insights into customer behavior and product portfolio performance.",
-    "Developing and delivering engaging content to showcase TI’s product portfolios and system engineering strategies across various digital channels.",
-    "Interface directly with cross-functional teams to identify key marketing objectives, competitive trends, and technology roadmaps.",
-    "Assist in the management of product portfolios , gaining a deep understanding of product lines, priorities, and market structures."
-   ],
-   "fit": 9,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Consumer insights and research",
-    "Growth and lifecycle",
-    "Content and copy"
-   ],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:worthington-enterprises:a5240fa53272320a",
    "company": "Worthington Enterprises",
    "title": "Digital Commerce/ Marketing Intern",
@@ -25701,41 +25581,6 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "coawp:texas-instruments:3c1799c4-dbd0-445e-ae88-f7c78ca9cd09",
-   "company": "Texas Instruments",
-   "title": "Web Marketing – Digital Experience Operations, Intern",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018000",
-   "location": "Dallas, TX",
-   "remote_only": false,
-   "posted_at": "2026-09-16T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-09-16T00:00:00+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Leveraging data to guide the creation and optimization of sales and marketing programs to drive business roadmaps.",
-    "Improving how we collect, join and analyze data across our customer touch-points such as TI.com and promotional content.",
-    "Developing an understanding of how to use the Customer Data Platform (CDP) and other marketing technology to create audience segments and deliver a customer-focused experience across digital channels.",
-    "Enabling fast reporting by building an ecosystem that allows for quick access to valuable insights, and training teams to use this ecosystem effectively.",
-    "Analyzing key performance indicators to provide improvement recommendations for sales and marketing programs.",
-    "Experimenting to find the best approach, looking for innovative solutions, and challenging the status quo!"
-   ],
-   "fit": 6,
-   "fit_label": "Some match",
-   "fit_why": [
-    "Growth and lifecycle",
-    "Content and copy"
-   ],
    "found_by": "title"
   },
   {
@@ -26224,41 +26069,6 @@
    "fit_label": "Strong match",
    "fit_why": [
     "Product marketing and launches"
-   ],
-   "found_by": "title"
-  },
-  {
-   "id": "coawp:texas-instruments:04a4f6df-432f-4a05-b2be-954639b0a0ee",
-   "company": "Texas Instruments",
-   "title": "Communications, Intern",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017565",
-   "location": "Dallas, TX",
-   "remote_only": false,
-   "posted_at": "2026-09-11T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-09-11T00:00:00+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Crafting compelling, audience-centric messaging, and distributing content in various formats and channels for internal and external audiences.",
-    "Building a strong understanding of TI's corporate, employee and leader communication strategies to ensure communication initiatives are aligned.",
-    "Helping to drive communications activities that support employee engagement and ensure employees understand the priorities and focus of TI.",
-    "Understanding and leveraging internal and external communications channels: company intranet and leader blogs, digital and site signage, employee emails, search, paid advertising, automated campaigns, social media and..."
-   ],
-   "fit": 8,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Brand and campaigns",
-    "Comms and editorial",
-    "Content and copy"
    ],
    "found_by": "title"
   },
