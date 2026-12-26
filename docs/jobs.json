@@ -1,9 +1,68 @@
 {
- "updated_at": "2026-12-26T14:55:30+00:00",
+ "updated_at": "2026-12-26T20:08:45+00:00",
  "pay_floor": 20,
  "companies_checked": 176,
  "errors": [],
  "jobs": [
+  {
+   "id": "internscout:henkel:9a12e52654725cc7",
+   "company": "Henkel",
+   "title": "Pricing and Analytics Intern",
+   "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel",
+   "location": "Rocky Hill, CT",
+   "remote_only": false,
+   "posted_at": "2026-12-26T15:56:46+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-26T20:08:45+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:nordson:d250e52b374850bd",
+   "company": "Nordson",
+   "title": "Marketing Intern",
+   "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---South-Carolina---Clinton/Marketing-Intern_REQ53356",
+   "location": "USA - South Carolina - Clinton",
+   "remote_only": false,
+   "posted_at": null,
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-26T20:08:45+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Assist with market research, competitive analysis, and customer insight projects.",
+    "Support Voice of the Customer (VOC) activities, including surveys, interviews, and analysis of customer feedback.",
+    "Assist with product portfolio analysis, market segmentation, and market opportunity assessments.",
+    "Support Product Managers with new product development (NPD) and stage-gate activities.",
+    "Help develop presentations, business cases, and strategic marketing recommendations.",
+    "Gather and organize market intelligence, competitor information, and industry trends."
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research"
+   ],
+   "found_by": "title"
+  },
   {
    "id": "simplify:hubbell:a01983fe-1c07-49b2-a8b4-705ffdc38624",
    "company": "Hubbell",
@@ -1990,7 +2049,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
    "location": "San Jose",
    "remote_only": false,
-   "posted_at": "2026-12-23T14:55:39+00:00",
+   "posted_at": "2026-12-23T20:08:55+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -2388,6 +2447,40 @@
    "found_by": "title"
   },
   {
+   "id": "internscout:brennan-center-for-justice:208a1fbf936d6abb",
+   "company": "Brennan Center for Justice",
+   "title": "Summer 2027 Communications, Brennan en Español Undergraduate Internship",
+   "url": "https://brennancenter.applytojob.com/apply/mUp0SyZQKi/Summer-2027-Communications-Brennan-En-Espaol-Undergraduate-Internship",
+   "location": "New York, NY",
+   "remote_only": false,
+   "posted_at": "2026-12-23T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": "$18.4/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 18.4,
+   "pay_max_hourly": 18.4,
+   "under_floor": true,
+   "source": "InternScout",
+   "first_seen": "2026-12-23T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Helping the BEE team with research for different projects, including our newsletter. Writing social media messaging and assisting with social media posting.",
+    "Contributing to videos for our social media platforms, including helping with writing scripts, and editing and recording of videos. (Experience on-camera is a plus but not required.)",
+    "Monitoring both coverage in the Spanish-language and Latino press, and announcements and events by Latino organizations."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Comms and editorial",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
+   "found_by": "title"
+  },
+  {
    "id": "internscout:tarte-cosmetics:55f1608a3047b6f1",
    "company": "tarte cosmetics",
    "title": "Summer 2027 Social Media Internship to Founder & CEO",
@@ -2610,40 +2703,6 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
-   "found_by": "title"
-  },
-  {
-   "id": "internscout:brennan-center-for-justice:208a1fbf936d6abb",
-   "company": "Brennan Center for Justice",
-   "title": "Summer 2027 Communications, Brennan en Español Undergraduate Internship",
-   "url": "https://brennancenter.applytojob.com/apply/mUp0SyZQKi/Summer-2027-Communications-Brennan-En-Espaol-Undergraduate-Internship",
-   "location": "New York, NY",
-   "remote_only": false,
-   "posted_at": "2026-12-23T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": "$18.4/hr",
-   "pay_currency": "USD",
-   "pay_min_hourly": 18.4,
-   "pay_max_hourly": 18.4,
-   "under_floor": true,
-   "source": "InternScout",
-   "first_seen": "2026-12-23T00:00:00+00:00",
-   "remote_spring": false,
-   "duties": [
-    "Helping the BEE team with research for different projects, including our newsletter. Writing social media messaging and assisting with social media posting.",
-    "Contributing to videos for our social media platforms, including helping with writing scripts, and editing and recording of videos. (Experience on-camera is a plus but not required.)",
-    "Monitoring both coverage in the Spanish-language and Latino press, and announcements and events by Latino organizations."
-   ],
-   "fit": 10,
-   "fit_label": "Strong match",
-   "fit_why": [
-    "Product marketing and launches",
-    "Comms and editorial",
-    "Content and copy",
-    "Partnerships and PR"
-   ],
    "found_by": "title"
   },
   {
@@ -3952,6 +4011,40 @@
     "Partnerships and PR",
     "Social media"
    ]
+  },
+  {
+   "id": "internscout:unanet:402d9dc799cf0aea",
+   "company": "Unanet",
+   "title": "Marketing Operations Intern",
+   "url": "https://job-boards.greenhouse.io/unanet/jobs/8236321003",
+   "location": "Remote",
+   "remote_only": false,
+   "posted_at": "2026-12-18T12:03:31+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-18T12:03:31+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Support lead imports and related data checks, following established processes and review steps.",
+    "Assist with website page updates using approved templates and workflows.",
+    "Help build, QA, and coordinate email campaigns, including checking links, audiences, content details, and tracking information.",
+    "Support active campaigns and recurring Marketing Operations tasks, helping keep work moving while learning how different marketing tactics fit together.",
+    "Document work status, questions, and handoffs so campaign owners and teammates have clear next steps."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy"
+   ],
+   "found_by": "title"
   },
   {
    "id": "coawp:a-n-publishing:d145cc28-9e83-4ab9-aa00-d83e8a027d3f",
@@ -6060,7 +6153,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Integrated-GTM-Strategy_R173508",
    "location": "San Jose",
    "remote_only": false,
-   "posted_at": "2026-12-15T14:55:48+00:00",
+   "posted_at": "2026-12-15T20:09:20+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -6254,6 +6347,38 @@
    ],
    "found_by": "title",
    "like_applied": "Internship - Internal Communications at Tiffany & Co."
+  },
+  {
+   "id": "coawp:wasserman:c421e672-888a-4a68-a873-ff8bee335f5f",
+   "company": "Wasserman",
+   "title": "Marketing and Client Services – Football, Intern",
+   "url": "https://teamwass.wd5.myworkdayjobs.com/wassermancareers/job/USA-CA---Larkspur-Office-SF/Spring-2027-Internship---Marketing-and-Client-Services--Football_R6014",
+   "location": "Larkspur, CA",
+   "remote_only": false,
+   "posted_at": "2026-12-16T00:00:00+00:00",
+   "season": "Spring 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-16T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": 2,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Content and copy",
+    "Partnerships and PR",
+    "Also: sales calls and prospecting",
+    "Also: admin work"
+   ],
+   "found_by": "title"
   },
   {
    "id": "coawp:illumio:9e5bdc7a-6ed1-4092-bae2-8c62db3120d3",
@@ -6763,7 +6888,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608",
    "location": "2 Locations",
    "remote_only": false,
-   "posted_at": "2026-12-14T14:55:39+00:00",
+   "posted_at": "2026-12-14T20:08:55+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -9036,6 +9161,31 @@
    "found_by": "title"
   },
   {
+   "id": "internscout:tepper-sports-entertainment:de74aaa0d2867046",
+   "company": "Tepper Sports & Entertainment",
+   "title": "Marketing Analytics Intern",
+   "url": "https://jobs.dayforcehcm.com/en-US/cp87/CANDIDATEPORTAL/jobs/6083",
+   "location": "Charlotte, NC",
+   "remote_only": false,
+   "posted_at": "2026-12-10T05:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-10T05:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
    "id": "yc:traceroot:105076",
    "company": "traceroot",
    "title": "Developer Marketing Intern",
@@ -9246,10 +9396,19 @@
    "source": "coawp",
    "first_seen": "2026-12-10T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Catalogs and organizes our customer stories within our Planet Asset Library (PAL)",
+    "Takes an inventory of past customer stories and proof points, map them against strategic initiatives, update them, publish them in the internal PAL, and share where to find them with external-facing teams.",
+    "Interviews internal stakeholders and research customer outcomes, then turn raw input into clear, compelling, on-brand copy",
+    "Writes, edits, and packages stories for use across sales, marketing, and social channels",
+    "Maintains the intake process for capturing new customer stories"
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title",
    "dismissed": "applied"
   },
@@ -9297,10 +9456,17 @@
    "source": "coawp",
    "first_seen": "2026-12-10T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support the commercial team on strategic initiatives that drive CARVYKTI growth, including earlier-line adoption, treatment-center expansion and patient access.",
+    "Conduct market and competitive research on the multiple myeloma and broader cell therapy landscape (e.g., bispecifics, other CAR-T therapies) and synthesize findings into clear, actionable insights.",
+    "Analyze internal and syndicated data (e.g., sales, account and claims data) to identify trends, opportunities and gaps, and help build dashboards and trackers."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Consumer insights and research",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -9322,10 +9488,19 @@
    "source": "coawp",
    "first_seen": "2026-12-10T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Full ownership to reorganize and optimize event storage and inventory assets in HQ and our event agency",
+    "Support event logistics planning, including booth shipping, inventory management and event setup",
+    "Collaborate with fulfillment and facilities team to align on shipping schedules and event setup",
+    "Support all other Marketing / Sales Teams with the logistics of special projects i.e. Partnership and Community, Dental Teams"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Creators and community",
+    "Partnerships and PR",
+    "Also: event staffing"
+   ],
    "found_by": "title"
   },
   {
@@ -9472,9 +9647,14 @@
    "source": "coawp",
    "first_seen": "2026-12-10T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Participates in the collection and preparation of data relative to the work of the department.",
+    "Assists in studies to objectivity ascertain the efficiency, economy and effectiveness of department or Hospital operations, policies and procedures.",
+    "Assists management in facilitating new programs and/or procedures.",
+    "Performs related duties as required. All responsibilities noted here are considered essential functions of the job under the Americans with Disabilities Act. Duties not mentioned here, but considered related are not e..."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -9522,10 +9702,19 @@
    "source": "Notify",
    "first_seen": "2026-12-10T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support sales projects and strategic initiatives across employer groups, payers/health plans, health systems, PBMs, and direct-to-consumer markets.",
+    "Assist with Request for Proposal (RFP) development and review, including gathering information, preparing supporting materials, and completing detailed reviews of RFP components.",
+    "Conduct market, industry, and competitive research to identify relevant trends and insights that can support sales strategies and business decisions.",
+    "Assist with data and analytics research, organizing findings and translating information into clear, actionable insights.",
+    "Prepare and organize raw materials, research, and supporting documentation for presentations, proposals, and other stakeholder-facing deliverables.",
+    "Partner with team members and cross-functional stakeholders on various projects and initiatives."
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Consumer insights and research"
+   ],
    "found_by": "title"
   },
   {
@@ -9547,10 +9736,19 @@
    "source": "Notify",
    "first_seen": "2026-12-10T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Respond to event inquiries and maintain information in event management software",
+    "Assist with administrative tasks, client documents, reporting and floor plans",
+    "Attend client meetings and venue site tours",
+    "Assist Event Sales Managers with event preparation and onsite execution",
+    "Support projects and initiatives that enhance team operations and the overall client experience",
+    "Assist with team meetings, offsites and outings"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Also: admin work"
+   ],
    "found_by": "title"
   },
   {
@@ -9572,10 +9770,21 @@
    "source": "Notify",
    "first_seen": "2026-12-10T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Digital Campaign Optimization:",
+    "Ongoing evaluation of “next gen” campaigns in support of S&P DJI business priorities as well as past campaign stats to determine trends by platform, geography and target audiences and propose recommendations for futur...",
+    "Research new enhancements within “next gen” platforms and define any new tactics that can expand our reach to target audiences.",
+    "Assist with many of the tasks associated with the migration to the new S&P Global/Indices web site.",
+    "Social Media – Competitive Analysis:",
+    "Research key partners and competitors’ social media channels and report on key findings"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -9614,17 +9823,59 @@
    "season": null,
    "tags": [],
    "grad_only": false,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
+   "under_floor": false,
+   "source": "Notify",
+   "first_seen": "2026-12-10T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Serve as a positive and professional brand ambassador for Travel + Leisure Co.",
+    "Engage, excite, and incentivize prospective customers to attend a sales-preview tour.",
+    "Screen and qualify potential customers based on company guidelines",
+    "Make sales-tour reservations and collect required deposits",
+    "Attend all scheduled training sessions, department meetings",
+    "Keep current on marketing information and materials, as well as industry trends"
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:visa:dbc82030c76c446a",
+   "company": "Visa",
+   "title": "Staff Research Scientist Intern - PhD Quantum Security, Communications, and/or Networking",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1",
+   "location": "Foster City, CA",
+   "remote_only": false,
+   "posted_at": "2026-12-10T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": true,
    "pay": null,
    "pay_currency": null,
    "pay_min_hourly": null,
    "pay_max_hourly": null,
    "under_floor": false,
-   "source": "Notify",
+   "source": "InternScout",
    "first_seen": "2026-12-10T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Quantum security",
+    "Quantum communications",
+    "Quantum networking",
+    "Quantum cryptography",
+    "Tackle complex challenges in fraud detection, risk modeling, secure transactions, and large-scale financial data analysis",
+    "These efforts empower Visa and its partners to maintain leadership in efficiency, security, and innovation across global payments"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -9654,31 +9905,6 @@
    "found_by": "title"
   },
   {
-   "id": "internscout:visa:dbc82030c76c446a",
-   "company": "Visa",
-   "title": "Staff Research Scientist Intern - PhD Quantum Security, Communications, and/or Networking",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1",
-   "location": "Foster City, CA",
-   "remote_only": false,
-   "posted_at": "2026-12-10T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": true,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "InternScout",
-   "first_seen": "2026-12-10T00:00:00+00:00",
-   "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
    "id": "internscout:lansing-board-of-water-light:abdb985892c05584",
    "company": "Lansing Board of Water & Light",
    "title": "Intern, Public Relations & Mktg.",
@@ -9689,18 +9915,28 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$23/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 23.0,
+   "pay_max_hourly": 23.0,
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-12-10T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Photograph BWL events, programs, employees, facilities, and community activities as assigned.",
+    "Capture professional headshots and other employees and leadership photography in accordance with established organizational standards.",
+    "Produce staged and on-location photographs for BWL's corporate stock photography library.",
+    "Follow established photography, file-management, and digital-asset procedures to ensure images are properly captured, organized, stored, and accessible.",
+    "Digitize historic photographs by scanning and creating high-quality digital files in accordance with established archival procedures.",
+    "Upload digitized photographs to BWL's collections database and apply appropriate metadata, keywords, tags, and descriptive information."
+   ],
+   "fit": 3,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Creators and community",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -9722,10 +9958,18 @@
    "source": "coawp",
    "first_seen": "2026-12-09T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Location : Austin, Texas",
+    "Arrangement: Full-time or part-time. Part-time candidates are expected to commit a minimum of 20 hours per week."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -9748,9 +9992,14 @@
    "first_seen": "2026-12-09T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Creators and community",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -9772,10 +10021,22 @@
    "source": "coawp",
    "first_seen": "2026-12-09T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support the development and execution of marketing campaigns across digital, social media, email, and other communication channels",
+    "Help maintain the company’s content calendar and coordinate upcoming campaigns, announcements, and events",
+    "Monitor marketing performance and prepare reports using website, email, and social media analytics",
+    "Organize and maintain marketing assets, including photos, videos, presentation materials, and brand resources",
+    "Assist with maintaining consistent brand messaging and visual standards across company materials",
+    "Collaborate with engineering, business development, recruiting, and leadership teams to communicate technical information to different audiences"
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -9822,9 +10083,13 @@
    "source": "coawp",
    "first_seen": "2026-12-09T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Each internship is for 16 hours per week for 15 weeks",
+    "Will be well supervised and participate in a meaningful learning experience",
+    "Upon completion of the internship, the student will be evaluated through a written review by the internship supervisor"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -9854,14 +10119,14 @@
    "found_by": "title"
   },
   {
-   "id": "coawp:zebra-technologies:1614bddc-4fea-4410-986b-81afbd09d5d7",
-   "company": "Zebra Technologies",
-   "title": "Solutions Marketing, Intern",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Solutions-Marketing--LATAM_JR103618",
-   "location": "Lincolnshire, IL",
+   "id": "coawp:wasserman:3ab5ecea-69ed-4a59-8e13-92ecdfb92621",
+   "company": "Wasserman",
+   "title": "Football, Intern",
+   "url": "https://teamwass.wd5.myworkdayjobs.com/wassermancareers/job/USA-NV---Las-Vegas-Office/Spring-2027-Internship---Football_R5630",
+   "location": "Las Vegas, NV",
    "remote_only": false,
    "posted_at": "2026-12-09T00:00:00+00:00",
-   "season": "Summer 2027",
+   "season": "Spring 2027",
    "tags": [],
    "grad_only": false,
    "pay": null,
@@ -9872,10 +10137,51 @@
    "source": "coawp",
    "first_seen": "2026-12-09T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Supports day-to-day schedules of clients, client service team, and agents, which includes appointments, travel logistics, interviews, family affairs, and marketing commitments.",
+    "Supports client “off field” relationships and communicates with their agents, keeping them informed on their clients’ needs.",
+    "Prepares invoices, reports, memos, letters, financial statements and other documents, using Word, Excel spreadsheets, or presentation software. Maintains department databases and generates reports as required.",
+    "Track and log brands/campaigns and requests for our clients",
+    "Monitor social media for our client highlights and new items related to Wasserman's Football athletes",
+    "Help execute social media plans, as well as marketing deliverables for campaigns, interviews, events."
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Social media"
+   ],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:zebra-technologies:1614bddc-4fea-4410-986b-81afbd09d5d7",
+   "company": "Zebra Technologies",
+   "title": "Solutions Marketing, Intern",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Solutions-Marketing--LATAM_JR103618",
+   "location": "Lincolnshire, IL",
+   "remote_only": false,
+   "posted_at": "2026-12-09T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": "$25.5/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 25.5,
+   "pay_max_hourly": 25.5,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-09T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Review how we currently reach target accounts and find simple areas for improvement",
+    "Explore how emerging generative AI tools can help marketers research accounts and customize messages faster",
+    "Help make technical B2B messaging feel warm, accessible, relatable, and human"
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches"
+   ],
    "found_by": "title"
   },
   {
@@ -9922,10 +10228,19 @@
    "source": "coawp",
    "first_seen": "2026-12-09T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Take photos and videos during HR special events and maintain digital photo archives.",
+    "Create graphics for promotional materials using software such as Canva, Microsoft Word, Microsoft PowerPoint, etc.",
+    "Assist with posting jobs to external platforms such as Handshake, LinkedIn, and NYC Jobs.",
+    "Assist with the planning, coordination, and execution of HR events and special projects.",
+    "Prepare and distribute communications for daily operations and special initiatives.",
+    "Assist with the digitalization of physical files, including scanning, organizing, and saving documents in the appropriate digital formats."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -9972,10 +10287,19 @@
    "source": "Notify",
    "first_seen": "2026-12-09T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Researching target audiences, customer needs, industry use cases, and partner opportunities to inform marketing plans",
+    "Supporting integrated campaigns across web, email, paid media, organic social, webinars, and events",
+    "Developing campaign and co-marketing content, including briefs, case studies, blogs, presentations, and social assets",
+    "Coordinating assets, schedules, partner inputs, and approvals; maintaining trackers and analyzing results to recommend improvements",
+    "Leading a focused project in campaign or partner strategy, audience prioritization, or program optimization, and presenting recommendations to collaborators"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -9997,10 +10321,17 @@
    "source": "InternScout",
    "first_seen": "2026-12-09T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Content Development : Assist with the creation of written, visual, and multimedia content, including written copy, social media content, photography, and video to support campus communications and drive student engage...",
+    "Social Media Management : Assist with the management of the SNHU On Campus social media channels, including Instagram, Facebook, YouTube, and TikTok. Participate in social media planning meetings to brainstorm content...",
+    "Communications Support : Manage the SNHU TV channel by curating, scheduling, and repurposing existing social media content. Provide analytics support using Sprout Social by tagging posts according to content topics, e..."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title",
    "dismissed": "company"
   },
@@ -10048,10 +10379,18 @@
    "source": "InternScout",
    "first_seen": "2026-12-08T23:26:15+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Conduct outreach to potential experts via email, LinkedIn, and other creative channels to bring top experts onto the platform.",
+    "Experiment with and develop new outreach strategies to continually improve response and conversion rates.",
+    "Manage expert relationships through every step of the onboarding process—from first touchpoint to going live on the platform.",
+    "Collaborate closely with internal teams to ensure a smooth and engaging experience for new experts.",
+    "Track progress and performance metrics to identify opportunities for improvement and scale successful recruiting tactics."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -10135,11 +10474,24 @@
    "source": "coawp",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
+   "duties": [
+    "Assist in the organization and execution of community relations strategies",
+    "Help create and implement social media strategies",
+    "Support the development of digital content, including social media posts, graphics, and other branded assets",
+    "Assist with internal company communications, including employee newsletters, company-wide announcements, and organizational updates",
+    "Assist in the planning, coordination, and execution of internal and external events",
+    "Support employee engagement initiatives and activities that promote company culture"
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Comms and editorial",
+    "Creators and community",
+    "Content and copy",
+    "Social media"
+   ],
+   "found_by": "title",
+   "like_applied": "Internship - Internal Communications at Tiffany & Co."
   },
   {
    "id": "coawp:state-of-north-carolina:80195916-1ba5-4444-8231-cae827925b00",
@@ -10161,9 +10513,13 @@
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 3,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Creators and community",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title",
    "dismissed": "company"
   },
@@ -10186,10 +10542,20 @@
    "source": "coawp",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "NCcareers.org is North Carolina's free, statewide website that helps North Carolinians explore careers, find education and training programs, and plan their next steps. It is managed by the Labor & Economic Analysis D...",
+    "•Assist with creating and scheduling social media content that promotes NCcareers.org and mobile app.",
+    "•Contribute to developing an outreach strategy to increase awareness and engagement.",
+    "•Write and edit blog posts.",
+    "•Gather, develop, edit, and organize toolkit resources to better support users.",
+    "•Review NCcareers.org and the app, offering usability feedback and suggestions for improvement."
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title",
    "dismissed": "company"
   },
@@ -10212,10 +10578,19 @@
    "source": "coawp",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Help support the execution of a robust communications strategy for the N.C. Department of Commerce",
+    "Creating social media content; updating Commerce website; writing press release, talking points, and speeches; researching speaking opportunities; researching policy issues; and completing briefing memos for events, m...",
+    "Social media content bank, speaking calendar, event and reporter briefing documents, research documents, website updates."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy",
+    "Partnerships and PR",
+    "Social media"
+   ],
    "found_by": "title",
    "dismissed": "company"
   },
@@ -10239,9 +10614,14 @@
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 3,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Creators and community",
+    "Content and copy",
+    "Social media",
+    "Also: design production"
+   ],
    "found_by": "title",
    "dismissed": "company"
   },
@@ -10265,18 +10645,22 @@
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 3,
+   "fit_label": "Duties unclear",
+   "fit_why": [
+    "Creators and community",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title",
    "dismissed": "company"
   },
   {
-   "id": "coawp:zebra-technologies:ff68b2df-bf0c-43c5-a6ac-f7e9a458ab27",
-   "company": "Zebra Technologies",
-   "title": "Channel Communications, Intern",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Channel-Communications_JR103614",
-   "location": "Lincolnshire, IL",
+   "id": "coawp:wasserman:a371830c-191c-428e-8cee-e15604d9e9ac",
+   "company": "Wasserman",
+   "title": "Brands & Properties, Intern",
+   "url": "https://teamwass.wd5.myworkdayjobs.com/wassermancareers/job/USA-CA---Los-Angeles-HQ/Summer-2027-Internship---Brands---Properties_R5889",
+   "location": "Los Angeles, CA • Chicago, IL • Washington, DC • Raleigh, NC • Wyoming • Wisconsin • West Virginia • Washington • Virginia • Vermont • Utah • Texas • Tennessee • South Dakota • South Carolina • Rhode Island • Pennsylvania • Oregon • Oklahoma City, OK • Ohio • North Dakota • North Carolina • New York City, NY • New Mexico • New Jersey • New Hampshire • Nevada • Nebraska • Montana • Missouri • Mississippi • Minnesota • Michigan • Massachusetts • Maryland City, MD • Maine • Louisiana • Kentucky • Kansas • Iowa • Indiana • Illinois • Idaho • Hawaii • Georgia • Florida • Delaware • Connecticut • Colorado • California • Arkansas • Arizona • Alaska • Alabama • Brooklyn, NY",
    "remote_only": false,
    "posted_at": "2026-12-08T00:00:00+00:00",
    "season": "Summer 2027",
@@ -10294,6 +10678,41 @@
    "fit": null,
    "fit_label": "No description",
    "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "coawp:zebra-technologies:ff68b2df-bf0c-43c5-a6ac-f7e9a458ab27",
+   "company": "Zebra Technologies",
+   "title": "Channel Communications, Intern",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Channel-Communications_JR103614",
+   "location": "Lincolnshire, IL",
+   "remote_only": false,
+   "posted_at": "2026-12-08T00:00:00+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": "$25.5–$32/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 25.5,
+   "pay_max_hourly": 32.0,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-08T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [
+    "Assist with the development of our partner communications materials including drafts, edits, and suggestions for partner collateral, newsletter articles, emails, and other communications vehicles to support various pr...",
+    "Reviews content for the team and provides suggested edits and recommendations for improvements",
+    "Assists with the development of communications plans and deliverables to support Partner Appreciation Month",
+    "Helps analyze our communications effectiveness through data analysis of open rates, click rates, log ins, and other critical data points",
+    "Assists in the updating of partner program materials and inventory assets",
+    "Develop planning, organizational and leadership skills"
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Content and copy",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -10315,10 +10734,22 @@
    "source": "coawp",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Draft and edit content such as blog posts, customer stories, newsletters, web copy, and social posts on LinkedIn.",
+    "Help plan our presence at trade shows, industry events, and partner events: booth materials, logistics, and follow-up.",
+    "Support drafting press releases and media pitches, maintaining journalist and analyst lists, and producing coverage.",
+    "Keep brand assets consistent across presentations, product collateral, and the website",
+    "Track campaign and channel performance in tools like Google Analytics and HubSpot and share weekly results.",
+    "Research competitors and edge AI market trends and summarize findings for the team."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Comms and editorial",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -10365,10 +10796,19 @@
    "source": "coawp",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist with game day preparation, breakdown, and execution of activations",
+    "Engage and interact with fans to promote various sponsored promotions",
+    "Serve as a frontline representative of the organization, engaging professionally with fans and clientele",
+    "Collect images, videos, and other materials for sponsorship recaps",
+    "Provide support to sponsor related activations on game days",
+    "Manage all sponsor-related equipment and supplies and ensure they are in proper working order"
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -10390,10 +10830,21 @@
    "source": "coawp",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "+ Own filming for Hut 8 Studios projects, from shot planning and capture to organized, edit-ready footage.",
+    "+ Edit video from raw footage to final delivery for both long-form and short-form content.",
+    "+ Cut footage to a script, choosing the B-roll and pacing that tell a clear story.",
+    "+ Drive quick-turn edits, including event recaps, that keep the content pipeline moving and free the team for larger productions.",
+    "+ Keep every cut on brand by following Hut 8's brand guidelines for video.",
+    "+ Own the organization of footage, project files, and exports so the team can find and reuse assets quickly."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -10415,10 +10866,18 @@
    "source": "coawp",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist with planning and execution of marketing campaigns across digital and traditional channels.",
+    "Create and update marketing content, presentations, email communications, and promotional materials.",
+    "Support event planning, webinars, partner meetings, and customer engagement activities.",
+    "Monitor campaign performance and provide recommendations for improvement."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -10432,18 +10891,27 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist team members with content gathering and planning.",
+    "Gather and organize press releases, emails, phone calls, social media and viewer tips.",
+    "Develop and pitch story ideas."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy",
+    "Partnerships and PR",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -10457,18 +10925,28 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$24/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 24.0,
+   "pay_max_hourly": 24.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Hands-on experience with the product lifecycle, from identifying customer needs and evaluating market opportunities to product commercialization and launch.",
+    "Practical application of market research, competitive analysis, and customer insights to support product innovation and business strategy.",
+    "Exposure to upstream product strategy and downstream product marketing, including product positioning, messaging, and go-to-market planning.",
+    "Opportunities to collaborate with cross-functional teams across Marketing, Sales, Product Development, and other departments to support business initiatives.",
+    "Strengthen analytical, problem-solving, project management, and communication skills through meaningful projects and presentations to leadership."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Consumer insights and research",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -10482,18 +10960,27 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$18/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 18.0,
+   "pay_max_hourly": 18.0,
+   "under_floor": true,
    "source": "coawp",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support the EMEA marketing team in creating and delivering marketing campaigns",
+    "Support the checking of translations in European languages that support blogs, e-books and other marketing collaterals",
+    "Develop EMEA campaigns for demand generation or building brand awareness",
+    "Develop global campaign map to help leverage marketing campaigns across the globe",
+    "Research channels and advertising partners",
+    "Research new ways in which Minitab can add value to customers"
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns"
+   ],
    "found_by": "title"
   },
   {
@@ -10690,10 +11177,22 @@
    "source": "Notify",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Planning and running a content calendar that could include LinkedIn, X, Instagram, and YouTube",
+    "Capturing photo and video of hardware builds, tests, and team activities",
+    "Writing posts and blog articles, and supporting our PR agency on press releases, media outreach, and coverage tracking for company milestones",
+    "Working with engineers to clear content for public release, including export-control review",
+    "Applying our brand book and messaging platform across the website and every piece of content",
+    "Writing design briefs, managing review and feedback, and creating quick-turn social graphics and short videos that follow our brand book"
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -10715,10 +11214,21 @@
    "source": "Notify",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Researching customer needs, emerging use cases, and market trends to find opportunities for Local AI.",
+    "Analyzing the competitive landscape and translating findings into recommendations for product differentiation, positioning, and growth.",
+    "Defining target audiences, customer value propositions, and messaging that explain technical capabilities in clear, compelling terms.",
+    "Collaborating with cross-functional teams on product and go-to-market initiatives, such as launch planning, partner enablement, content, or adoption programs.",
+    "Defining success metrics, evaluating business impact, and presenting actionable recommendations to team leaders."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Consumer insights and research",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -10740,10 +11250,20 @@
    "source": "Notify",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Coordinate department-wide projects and initiatives involving multiple Communications teams by monitoring timelines, tracking deliverables, identifying dependencies, and following up on action items.",
+    "Collaborate with internal stakeholders and creative team to develop digital graphics, brochures and other collateral.",
+    "Support construction-related communications efforts, including customer-facing messaging and digital updates",
+    "Develop presentations and briefing materials for department leadership",
+    "Conduct periodic on-site visits to airport facilities to support content development, campaign execution, and cross-team coordination"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -10790,10 +11310,18 @@
    "source": "InternScout",
    "first_seen": "2026-12-08T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist with planning and execution of marketing campaigns across digital and traditional channels.",
+    "Create and update marketing content, presentations, email communications, and promotional materials.",
+    "Support event planning, webinars, partner meetings, and customer engagement activities.",
+    "Monitor campaign performance and provide recommendations for improvement."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -10933,9 +11461,13 @@
    "first_seen": "2026-12-07T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -10989,6 +11521,31 @@
    "found_by": "title"
   },
   {
+   "id": "coawp:wasserman:766ced38-940e-4f2c-8eb6-435616f1082c",
+   "company": "Wasserman",
+   "title": "Media – Next Gen, Intern",
+   "url": "https://teamwass.wd5.myworkdayjobs.com/wassermancareers/job/USA-MA---Boston-Office/Spring-2027-Internship---Media--Next-Gen_R5910",
+   "location": "Boston, MA • New Jersey • New Hampshire • Nevada • Nebraska • Montana • Missouri • Mississippi • Minnesota • Michigan • Massachusetts • Maryland City, MD • Maine • Louisiana • Kentucky • Kansas • Iowa • Washington, DC • Indiana • Illinois • Idaho • Hawaii • Georgia • Florida • Delaware • Connecticut • Columbia, SC • Colorado • California • Arkansas • Arizona • Alaska • Alabama • Wyoming • Wisconsin • Washington • Virginia • Vermont • Utah • Texas • Tennessee • Pennsylvania • Oregon • Oklahoma City, OK • Ohio • North Dakota • North Carolina",
+   "remote_only": false,
+   "posted_at": "2026-12-07T00:00:00+00:00",
+   "season": "Spring 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "coawp",
+   "first_seen": "2026-12-07T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
    "id": "coawp:mouser:b441a02e-c788-49e7-bd38-80a739a0e3f3",
    "company": "Mouser",
    "title": "Technical Content, Intern",
@@ -11007,10 +11564,19 @@
    "source": "coawp",
    "first_seen": "2026-12-07T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Completes all assigned content creation and editing activities.",
+    "Creates non-technical blogs and other written content to be used in marketing materials and third-party media sites.",
+    "Compiles and analyzes content performance metrics.",
+    "Complete assigned projects to impact the department or organization.",
+    "Gain an understanding of degree utilization in the workplace.",
+    "Cross train in other departments as desired."
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -11032,10 +11598,17 @@
    "source": "coawp",
    "first_seen": "2026-12-07T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Compile coverage reports and highlights for the team and leadership.",
+    "Draft and proofread press materials, pitches, and briefing documents.",
+    "Support executive media opportunities with logistics and follow-up.",
+    "Help track PR agency activity and results."
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -11057,10 +11630,21 @@
    "source": "coawp",
    "first_seen": "2026-12-07T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Participate in regular meetings with both internal and external customers.",
+    "Research and write press releases and other Marketing copy on various topics.",
+    "Assist with events and other marketing-related duties.",
+    "Gather information/data for metrics and analytics.",
+    "Complete assigned projects to impact the department or organization.",
+    "Gain an understanding of degree utilization in the workplace."
+   ],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -11157,10 +11741,22 @@
    "source": "Notify",
    "first_seen": "2026-12-07T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Monitor local, national, trade and emerging media for coverage of the Port Authority, its facilities, executive leadership and issues of strategic importance to the agency.",
+    "Compile and distribute daily press clips and real-time news alerts, exercising sound judgment in identifying coverage relevant to agency leadership and business lines.",
+    "Track breaking news and emerging issues, helping the team maintain situational awareness and respond to a rapidly changing news environment.",
+    "Compile, organize and maintain media interview transcripts, press materials, media contact lists and other institutional communications resources.",
+    "Coordinate media access requests and clearances for journalists conducting interviews, filming or reporting on-site at Port Authority facilities, in accordance with established protocols.",
+    "Provide logistical and administrative support for press conferences, media tours, executive interviews, major announcements and other public-facing events."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy",
+    "Partnerships and PR",
+    "Also: admin work"
+   ],
    "found_by": "title"
   },
   {
@@ -11182,10 +11778,22 @@
    "source": "Notify",
    "first_seen": "2026-12-07T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Collaborate with the Social Media team to conceptualize, develop and produce engaging content for Instagram, TikTok, LinkedIn and other social media platforms.",
+    "Write and edit social media copy, video scripts and other digital communications materials.",
+    "Design graphics and assist with photography, video production and editing.",
+    "Research emerging social media trends, platform features and creative storytelling opportunities.",
+    "Assist with social media content planning and campaign execution.",
+    "Conduct periodic on-site visits to Port Authority facilities to support content development and production."
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media",
+    "Also: design production"
+   ],
    "found_by": "title"
   },
   {
@@ -11208,9 +11816,14 @@
    "first_seen": "2026-12-07T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Comms and editorial",
+    "Creators and community",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
    "found_by": "title",
    "dismissed": "company"
   },
@@ -11275,18 +11888,30 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-06T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support all pre-production, on-set production, and wrap needs, including load-in and load-out",
+    "Maintain production calendars, budget and crew list trackers, meeting notes, call sheets, and production books across multiple projects",
+    "Provide general administrative support, including receipt tracking, maintaining project files on shared storage platforms, and managing production paperwork",
+    "Research and source gear rental houses, locations, and production vendors",
+    "Assist with in-studio Setlist.FM shoots, including crew bookings, calendar maintenance, and real-time set tasks",
+    "Participate in creative brainstorms alongside team producers, summarizing content ideas into concept overviews for written creative briefs or beat sheets"
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Also: admin work",
+    "Also: event staffing"
+   ],
    "found_by": "title"
   },
   {
@@ -11300,18 +11925,27 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-06T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist in the preparation of sales materials, proposals, and client presentations.",
+    "Conduct research on prospective clients, industry trends, and competitive landscapes.",
+    "Collaborate with integrated sales & marketing, strategy, research and brand management teams to ensure flawless execution.",
+    "Participate in brainstorming sessions to develop creative partnership opportunities."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Consumer insights and research",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -11583,9 +12217,13 @@
    "first_seen": "2026-12-04T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "fit": 4,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -11599,18 +12237,27 @@
    "season": "Spring 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$17/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 17.0,
+   "pay_max_hourly": 17.0,
+   "under_floor": true,
    "source": "coawp",
    "first_seen": "2026-12-04T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Create & Contribute: Assist in researching, writing, and producing news stories for broadcast and digital platforms",
+    "Be Where the Action Is: Work alongside reporters, anchors, producers, and photographers—both in the newsroom and out in the field",
+    "Pitch Ideas: Bring fresh story ideas to the table and help shape coverage that matters to our audience",
+    "Get Hands-On: Learn how to shoot video, frame compelling visuals, and understand what makes a story stand out",
+    "Behind the Scenes: Gain exposure to control room operations and how live broadcasts come together in real time"
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -11632,10 +12279,19 @@
    "source": "coawp",
    "first_seen": "2026-12-04T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Create & Contribute: Assist in researching, writing, and producing news stories for broadcast and digital platforms",
+    "Be Where the Action Is: Work alongside reporters, anchors, producers, and photographers—both in the newsroom and out in the field",
+    "Pitch Ideas: Bring fresh story ideas to the table and help shape coverage that matters to our audience",
+    "Get Hands-On: Learn how to shoot video, frame compelling visuals, and understand what makes a story stand out",
+    "Behind the Scenes: Gain exposure to control room operations and how live broadcasts come together in real time"
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -11699,18 +12355,25 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": true,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$50/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 50.0,
+   "pay_max_hourly": 50.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assess market readiness by mapping current processes, content needs, data sources, and local requirements to identify opportunities for adapting global AI solutions.",
+    "Support an AI pilot with local stakeholders, coordinating solution setup, testing, feedback, and evaluation of business value and content quality.",
+    "Develop recommendations and a replication playbook that captures key learnings, outcomes, and best practices to support future AI deployment across additional markets.",
+    "Develop framework to measure any business impacts, such as cost avoidance, cost savings, productivity gain, and opportunity cost avoidance."
+   ],
+   "fit": 5,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -11759,10 +12422,20 @@
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support the go-to-market team with day-to-day administrative tasks, including taking and distributing meeting and recap notes, tracking action items, and organizing files and shared trackers.",
+    "Assist with event-related coordination such as compiling sponsor and partner materials, scheduling and logistics follow-ups, and preparing summaries and reference documents for team use.",
+    "Support tentpole event asset management for national pitch decks, one sheets, and mini decks, and flagging outdated, expired, or sold assets.",
+    "Audit and maintain event sponsorship materials with the latest updates and best-in-class examples.",
+    "Review client and sponsor recaps and identify key stats like social performance for use in materials.",
+    "Maintain the event Photo Gallery and organize SharePoint materials."
+   ],
+   "fit": 2,
+   "fit_label": "Light on marketing",
+   "fit_why": [
+    "Product marketing and launches",
+    "Also: admin work"
+   ],
    "found_by": "title"
   },
   {
@@ -11801,18 +12474,28 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$20–$24/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 24.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Research high-potential markets such as data centers and identify where construction activity is concentrated.",
+    "Help define customer-focused solutions such as cut-to-length wire, project services and environmental documentation.",
+    "Build a centralized market research fact base for Cerrowire leadership.",
+    "Help develop a data center strategy that turns research into actionable plans supporting sales and commercial growth.",
+    "Meet with leaders across Innovation and New Product Development to connect market insights to product, commercial and strategic decisions.",
+    "Develop recommendations and present results, including at the Marmon summer intern program presentations."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Consumer insights and research",
+    "Growth and lifecycle"
+   ],
    "found_by": "title"
   },
   {
@@ -11826,18 +12509,29 @@
    "season": null,
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$20–$24/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 24.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Create and edit marketing content, including articles, newsletters, blog posts, emails, and promotional materials, consistent with brand standards.",
+    "Help build sales tools, case studies, and digital assets for MC cable and the data center market.",
+    "Support materials, co-branded assets, and communications for the Platinum Partner distributor program.",
+    "Plan, schedule, and publish social media content; monitor engagement and compile basic performance metrics.",
+    "Assist with website updates, SEO content, and email campaigns that drive organic traffic and qualified leads.",
+    "Research industry trends, competitors, customers, and target markets, and summarize findings to support marketing strategy."
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -11851,18 +12545,30 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$17/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 17.0,
+   "pay_max_hourly": 17.0,
+   "under_floor": true,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Media and influencer contact research",
+    "Social media filming",
+    "Content creation via Canva",
+    "Mailings",
+    "Marketing strategy brainstorms",
+    "Pitch and press release writing"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Creators and community",
+    "Content and copy",
+    "Partnerships and PR",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -11876,18 +12582,29 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$17/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 17.0,
+   "pay_max_hourly": 17.0,
+   "under_floor": true,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Help build press materials such as media lists, press kits, and pitch letters that highlight our upcoming books and authors",
+    "Collaborate with the Adult Nonfiction marketing team on influencer campaign development, research, and mailings",
+    "Monitor media coverage and research creative opportunities for book features, author interviews, and trending topics",
+    "Keep our Monday.com internal events log up to date with new publicity leads and media opportunities",
+    "Assist with publicity mailings and other physical material prep and support",
+    "Spearhead media contact research projects to strengthen existing relationships and discover new outlets and contacts"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -11901,18 +12618,31 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist with scheduling and production of digital blog and social content",
+    "Prepare materials and research participants for influencer outreach",
+    "Assist in the planning, creation, and execution of email campaigns (e.g., list segmentation, content setup, scheduling, tracking)",
+    "Support the email and content marketing calendar: help draft listicle and quiz posts, schedule content, and monitor engagement and performance",
+    "Perform administrative digital marketing tasks such as maintaining calendars, updating dashboards, and documenting processes and workflows",
+    "Support digital marketing campaigns by creating assets and coordinating mailings"
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Creators and community",
+    "Content and copy",
+    "Social media",
+    "Also: admin work"
+   ],
    "found_by": "title"
   },
   {
@@ -11926,18 +12656,26 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$17/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 17.0,
+   "pay_max_hourly": 17.0,
+   "under_floor": true,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Assist with incoming requests from global partners, with guidance from the Director and Associate Manager.",
+    "Help update marketing and publicity plans and tracking grids, including International Media, Cover Reveal, POS, and Events."
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -11951,18 +12689,30 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$17/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 17.0,
+   "pay_max_hourly": 17.0,
+   "under_floor": true,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Help create, schedule, and track social media posts for the Kids and YA teams.",
+    "Draft newsletters, press releases, and promotional copy with guidance from the marketing team.",
+    "Research influencers, bloggers, and educators for book promotion campaigns.",
+    "Help pitch fall titles to influencers and media.",
+    "Help organize book launches, school visits, and other events.",
+    "Brainstorm ways to engage readers and the people who help them discover books."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Comms and editorial",
+    "Creators and community"
+   ],
    "found_by": "title"
   },
   {
@@ -11976,18 +12726,28 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$17/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 17.0,
+   "pay_max_hourly": 17.0,
+   "under_floor": true,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Support the development and distribution of advanced galley and final copy mailings, including brainstorming creative concepts and coordinating shipments.",
+    "Receive training in Canva and assist in creating engaging graphics for newsletters and social media.",
+    "Contribute to the planning and implementation of social media marketing strategies to promote key titles and initiatives.",
+    "Assist with the coordination and on-site execution of events such as Anderson’s Bookshop’s annual LITapalooza and YAMFest.",
+    "Draft and edit marketing copy for newsletters, advertisements, and other promotional materials.",
+    "Maintain and update account information in internal databases and spreadsheets."
+   ],
+   "fit": 7,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Content and copy",
+    "Social media"
+   ],
    "found_by": "title"
   },
   {
@@ -12001,18 +12761,27 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
+   "pay": "$17/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 17.0,
+   "pay_max_hourly": 17.0,
+   "under_floor": true,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Help coordinate advance reading copy and promotional mailings to booksellers.",
+    "Draft and proofread copy for bookseller newsletters, ads, and promotional materials.",
+    "Support bookstore promotions, author events, and trade show preparation.",
+    "Research bookstores and promotional opportunities.",
+    "Maintain contact and title information, and track campaign progress and results."
+   ],
+   "fit": 9,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Brand and campaigns",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -12026,18 +12795,28 @@
    "season": "Summer 2027",
    "tags": [],
    "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
+   "pay": "$20/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 20.0,
+   "pay_max_hourly": 20.0,
    "under_floor": false,
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Reading and evaluating submissions",
+    "Writing reader’s reports",
+    "Providing editorial feedback on acquired projects",
+    "Writing flap, selling, and catalog copy",
+    "Reviewing novel and picture book passes",
+    "Comp title research"
+   ],
+   "fit": 6,
+   "fit_label": "Some match",
+   "fit_why": [
+    "Comms and editorial",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -12059,10 +12838,22 @@
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Set up and launch Google Maps pins for Neighbor listings, working directly with hosts by phone, email and text to gather details, photos and verification",
+    "Optimize each pin's categories, descriptions, photos, service areas and attributes to raise rank, impressions, calls and clicks",
+    "Keep every pin within Google's guidelines",
+    "Track pin performance across rank, impressions, actions, calls and clicks, and share what you're learning with the team each week",
+    "Spot the slow, manual steps in the workflow and fix them with templates, automations or AI tools",
+    "Pitch and run small experiments on ranking and conversion, then bring back the results with a recommendation"
+   ],
+   "fit": 8,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Growth and lifecycle",
+    "Content and copy",
+    "Partnerships and PR"
+   ],
    "found_by": "title"
   },
   {
@@ -12086,10 +12877,22 @@
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": true,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
+   "duties": [
+    "Write clear, on-brand first drafts of ad copy (paid social, paid search, and display) across multiple variations for testing",
+    "Support creative copy needs, including video scripts, text overlays, headlines, and static concepts, in partnership with the Creative team",
+    "Draft lifecycle copy, including email nurture flows, newsletters, and promotional sends, that supports the client's funnel and pipeline goals",
+    "Support additional copy needs across the Integrated Content team as they come up, such as landing page copy, social captions, and sales enablement content",
+    "Research client industries, buyer personas, and competitors to inform messaging and make sure copy speaks to a B2B audience",
+    "Apply each client's brand voice, tone, and messaging guidelines consistently across every deliverable"
+   ],
+   "fit": 10,
+   "fit_label": "Strong match",
+   "fit_why": [
+    "Product marketing and launches",
+    "Brand and campaigns",
+    "Growth and lifecycle",
+    "Content and copy"
+   ],
    "found_by": "title"
   },
   {
@@ -12111,9 +12914,16 @@
    "source": "coawp",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Support the Client Leadership team in managing day-to-day client relationships and project needs.",
+    "Support project setup and organization within agency project management tools.",
+    "Assist with client communication, including meeting notes, recaps, and follow-ups.",
+    "Help ensure client feedback, decisions, and priorities are clearly communicated to internal teams.",
+    "Help manage project timelines and deliverables to keep the team on track.",
+    "Contribute to research and preparation for client meetings and presentations."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -12136,9 +12946,16 @@
    "source": "Notify",
    "first_seen": "2026-12-03T00:00:00+00:00",
    "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
+   "duties": [
+    "Gain insight into advertising and creative communications.",
+    "Collaborate with cross-functional teams and multiple Havas agencies.",
+    "Work closely with industry leaders and learn from their expertise.",
+    "Participate in real-world projects and daily department activities.",
+    "Attend workshops and learning sessions to understand the roles of different departments.",
+    "Build presentation skills and leverage your personal strengths."
+   ],
+   "fit": 0,
+   "fit_label": "Light on marketing",
    "fit_why": [],
    "found_by": "title"
   },
@@ -12811,6 +13628,56 @@
     "Creators and community",
     "Content and copy"
    ]
+  },
+  {
+   "id": "internscout:sony-music:afaf56fa5eff51d2",
+   "company": "Sony Music",
+   "title": "Summer 2027 Sony Music Nashville Marketing & Digital Internship, Nashville, TN - Onsite",
+   "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966020002",
+   "location": "United States, Tennessee, Nashville",
+   "remote_only": false,
+   "posted_at": "2026-12-01T11:02:29+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-01T11:02:29+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:sphere-entertainment-co:8ba079fb196f74f0",
+   "company": "Sphere Entertainment Co.",
+   "title": "Strategy & Consumer Insights - Summer 2027 Graduate Student Associate",
+   "url": "https://www.sphereentertainmentco.com/job/5312195007?gh_jid=5312195007",
+   "location": "New York City, NY",
+   "remote_only": false,
+   "posted_at": "2026-12-01T09:04:41+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": true,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-12-01T09:04:41+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
   },
   {
    "id": "simplify:philips:883f3578-6388-45b6-86ec-f8d88f86337b",
@@ -14250,31 +15117,6 @@
    "found_by": "title"
   },
   {
-   "id": "coawp:bose:dff4104b-2159-4663-8d88-f7778ccdef05",
-   "company": "Bose",
-   "title": "Experiential Partnerships, Co-op",
-   "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-NY---Manhattan/Experiential-Partnerships-Co-op_R29414",
-   "location": "New York City, NY • Framingham, MA",
-   "remote_only": false,
-   "posted_at": "2026-11-29T00:00:00+00:00",
-   "season": null,
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-11-29T00:00:00+00:00",
-   "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:colliers:cfcf1872-1eb4-460c-be99-93bbaec06ec7",
    "company": "Colliers",
    "title": "Brokerage Marketing, Intern",
@@ -14877,7 +15719,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Marketing-Manager_R172262",
    "location": "2 Locations",
    "remote_only": false,
-   "posted_at": "2026-11-26T14:55:48+00:00",
+   "posted_at": "2026-11-26T20:09:20+00:00",
    "season": null,
    "tags": [],
    "grad_only": true,
@@ -14906,7 +15748,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Media---Editorial-Generalist_R173414",
    "location": "2 Locations",
    "remote_only": false,
-   "posted_at": "2026-11-26T14:55:48+00:00",
+   "posted_at": "2026-11-26T20:09:20+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -14938,7 +15780,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Communications_R173413",
    "location": "2 Locations",
    "remote_only": false,
-   "posted_at": "2026-11-26T14:55:39+00:00",
+   "posted_at": "2026-11-26T20:08:55+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -14972,7 +15814,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411",
    "location": "San Francisco",
    "remote_only": false,
-   "posted_at": "2026-11-26T14:55:39+00:00",
+   "posted_at": "2026-11-26T20:08:55+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -15005,7 +15847,7 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Employee-Communications_R173412",
    "location": "2 Locations",
    "remote_only": false,
-   "posted_at": "2026-11-26T14:55:39+00:00",
+   "posted_at": "2026-11-26T20:08:55+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -16633,13 +17475,13 @@
    "found_by": "title"
   },
   {
-   "id": "greenhouse:ogilvy:4757353005",
+   "id": "greenhouse:ogilvy:4757364005",
    "company": "Ogilvy",
    "title": "2027 Ogilvy Creative Summer Internship",
-   "url": "https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005",
-   "location": "New York, New York",
+   "url": "https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005",
+   "location": "Chicago, United States",
    "remote_only": false,
-   "posted_at": "2026-11-21T20:15:27+00:00",
+   "posted_at": "2026-11-21T20:15:29+00:00",
    "season": null,
    "tags": [],
    "grad_only": false,
@@ -16649,7 +17491,7 @@
    "pay_max_hourly": 0.01,
    "under_floor": true,
    "found_by": "title",
-   "first_seen": "2026-11-21T20:15:27+00:00",
+   "first_seen": "2026-11-21T20:15:29+00:00",
    "remote_spring": false,
    "duties": [
     "Art Director: You think BIG, translating ideas simply for impactful solutions across various platforms. You're a team player with a strong visual sensibility and craft.",
@@ -16663,11 +17505,11 @@
    ]
   },
   {
-   "id": "coawp:ogilvy:f563b51e-889c-485a-9f1c-71979380de01",
+   "id": "coawp:ogilvy:b0d8f295-9a31-4e0f-9fff-fd01559d19b8",
    "company": "Ogilvy",
    "title": "Creative, Intern",
-   "url": "https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005",
-   "location": "Chicago, IL",
+   "url": "https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005",
+   "location": "New York City, NY",
    "remote_only": false,
    "posted_at": "2026-11-21T00:00:00+00:00",
    "season": "Summer 2027",
@@ -18251,31 +19093,6 @@
    "found_by": "title"
   },
   {
-   "id": "coawp:environmental-defense-fund:b924bda4-8517-4b24-b979-0cfa33e0d4b7",
-   "company": "Environmental Defense Fund",
-   "title": "Strategic Communications, Intern",
-   "url": "https://osv-edf.wd5.myworkdayjobs.com/Confidential/job/Washington-DC/Strategic-Communications-Intern--EDF-Action_REQ-002785",
-   "location": "Washington, DC • Boulder, CO • Boston, MA • Raleigh, NC • United States • San Francisco, CA • Austin, TX",
-   "remote_only": false,
-   "posted_at": "2026-11-16T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-11-16T00:00:00+00:00",
-   "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:formlabs:03603958-9023-45cb-bbc3-c65d08693c9e",
    "company": "Formlabs",
    "title": "Go-to-Market MBA, Intern",
@@ -18918,6 +19735,31 @@
    "under_floor": false,
    "source": "InternScout",
    "first_seen": "2026-11-13T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:veeam-software:364a56cc381b3a3c",
+   "company": "Veeam Software",
+   "title": "Customer Experience Intern - Summer 2027",
+   "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5035360101",
+   "location": "Remote, Georgia, USA",
+   "remote_only": false,
+   "posted_at": "2026-11-12T16:02:06+00:00",
+   "season": "Summer 2027",
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
+   "first_seen": "2026-11-12T16:02:06+00:00",
    "remote_spring": false,
    "duties": [],
    "fit": null,
@@ -21645,31 +22487,6 @@
    "found_by": "title"
   },
   {
-   "id": "coawp:zebra-technologies:3838d190-85ff-493a-9f27-fcc47c06222c",
-   "company": "Zebra Technologies",
-   "title": "Industry Message Strategy, Intern",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Industry-Message-Strategy_JR103619",
-   "location": "Lincolnshire, IL",
-   "remote_only": false,
-   "posted_at": "2026-10-25T00:00:00+00:00",
-   "season": "Summer 2027",
-   "tags": [],
-   "grad_only": false,
-   "pay": null,
-   "pay_currency": null,
-   "pay_min_hourly": null,
-   "pay_max_hourly": null,
-   "under_floor": false,
-   "source": "coawp",
-   "first_seen": "2026-10-25T00:00:00+00:00",
-   "remote_spring": false,
-   "duties": [],
-   "fit": null,
-   "fit_label": "No description",
-   "fit_why": [],
-   "found_by": "title"
-  },
-  {
    "id": "coawp:boston-scientific:148beb6f-f60f-45a8-a4a2-260504a169ad",
    "company": "Boston Scientific",
    "title": "MBA Marketing, Intern",
@@ -21737,6 +22554,31 @@
    "under_floor": false,
    "source": "Notify",
    "first_seen": "2026-10-22T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:cadence-solutions:30645a13af272a82",
+   "company": "Cadence Solutions",
+   "title": "Growth Marketing Intern",
+   "url": "https://job-boards.greenhouse.io/solutions/jobs/4723696006",
+   "location": "Remote",
+   "remote_only": false,
+   "posted_at": "2026-10-21T12:39:14+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": "$7.25/hr",
+   "pay_currency": "USD",
+   "pay_min_hourly": 7.25,
+   "pay_max_hourly": 7.25,
+   "under_floor": true,
+   "source": "InternScout",
+   "first_seen": "2026-10-21T12:39:14+00:00",
    "remote_spring": false,
    "duties": [],
    "fit": null,
@@ -22140,6 +22982,31 @@
    "pay_max_hourly": null,
    "under_floor": false,
    "source": "Notify",
+   "first_seen": "2026-10-14T00:00:00+00:00",
+   "remote_spring": false,
+   "duties": [],
+   "fit": null,
+   "fit_label": "No description",
+   "fit_why": [],
+   "found_by": "title"
+  },
+  {
+   "id": "internscout:sony:3f9df7654fb70de6",
+   "company": "Sony",
+   "title": "Research Intern - Generative and Protective AI for Content Creation",
+   "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyJapanCareers/job/Tokyo---Osaki/XMLNAME--Sony-Research-Research-Intern-on-Generative-AI-for-Content-Creation_JR-116768",
+   "location": "NYC",
+   "remote_only": false,
+   "posted_at": "2026-10-14T00:00:00+00:00",
+   "season": null,
+   "tags": [],
+   "grad_only": false,
+   "pay": null,
+   "pay_currency": null,
+   "pay_min_hourly": null,
+   "pay_max_hourly": null,
+   "under_floor": false,
+   "source": "InternScout",
    "first_seen": "2026-10-14T00:00:00+00:00",
    "remote_spring": false,
    "duties": [],
